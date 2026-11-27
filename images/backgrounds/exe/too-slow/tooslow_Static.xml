@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="tooslow_Static.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="staticexport0000" x="0" y="0" width="1341" height="727"/>
+	<SubTexture name="staticexport0001" x="1346" y="0" width="1341" height="727"/>
+	<SubTexture name="staticexport0002" x="2692" y="0" width="1341" height="727"/>
+	<SubTexture name="staticexport0003" x="0" y="732" width="1341" height="727"/>
+	<SubTexture name="staticexport0004" x="1346" y="732" width="1341" height="727"/>
+	<SubTexture name="staticexport0005" x="2692" y="732" width="1341" height="727"/>
+</TextureAtlas>

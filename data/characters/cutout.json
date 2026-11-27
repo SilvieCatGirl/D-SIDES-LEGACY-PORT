@@ -1,52 +1,53 @@
 {
 	"animations": [
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				507,
 				147
 			],
-			"anim": "pop",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "DDCutout",
+			"anim": "pop",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "DDCutout"
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				507,
 				147
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "idle",
-			"flipX": false,
+			"fps": 24,
+			"name": "DDCutout",
 			"indices": [
 				0,
 				0
 			],
-			"name": "DDCutout"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				507,
 				147
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "idle-alt",
-			"flipX": false,
+			"fps": 24,
+			"name": "DDCutout",
 			"indices": [
 				12,
 				13
 			],
-			"name": "DDCutout"
+			"flipX": false
 		}
 	],
 	"no_antialiasing": false,
+	"ghosts_enabled": false,
 	"image": "characters/dad/Cutout",
 	"position": [
 		490,

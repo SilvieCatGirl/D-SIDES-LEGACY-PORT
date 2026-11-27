@@ -1,0 +1,119 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "start",
+			"loop": false,
+			"name": "Firework TrailEnd"
+		},
+		{
+			"offsets": [
+				128,
+				278
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "bf",
+			"loop": false,
+			"name": "BFEXPLOSION"
+		},
+		{
+			"offsets": [
+				200,
+				278
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "mom",
+			"loop": false,
+			"name": "MMEXPLOSION"
+		},
+		{
+			"offsets": [
+				122,
+				278
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "1",
+			"loop": false,
+			"name": "FWEXPLOSION_1"
+		},
+		{
+			"offsets": [
+				121,
+				278
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "2",
+			"loop": false,
+			"name": "FWEXPLOSION_2"
+		},
+		{
+			"offsets": [
+				122,
+				278
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "3",
+			"loop": false,
+			"name": "FWEXPLOSION_3"
+		},
+		{
+			"offsets": [
+				121,
+				278
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "4",
+			"loop": false,
+			"name": "FWEXPLOSION_4"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": true,
+	"image": "backgrounds/week4/fireworks",
+	"position": [
+		0,
+		0
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": true,
+	"gameover_confirm_sound": null,
+	"healthicon": "face",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -8355712,
+	"camera_position": [
+		0,
+		0
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

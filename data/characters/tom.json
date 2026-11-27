@@ -1,0 +1,431 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				15,
+				26
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "shoot1",
+			"flipX": false,
+			"indices": [],
+			"name": "tomShoot"
+		},
+		{
+			"offsets": [
+				8,
+				4
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "shoot2",
+			"flipX": false,
+			"indices": [],
+			"name": "tomShootReact"
+		},
+		{
+			"offsets": [
+				77,
+				32
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "getShot",
+			"flipX": false,
+			"indices": [],
+			"name": "tomGetsShot"
+		},
+		{
+			"offsets": [
+				27,
+				-17
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singDOWN-lol-loop",
+			"flipX": false,
+			"indices": [],
+			"name": "noGun/tomDown-Loop"
+		},
+		{
+			"offsets": [
+				31,
+				-25
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "singDOWN-lol",
+			"flipX": false,
+			"indices": [],
+			"name": "noGun/tomDown-Init"
+		},
+		{
+			"offsets": [
+				-23,
+				-35
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singDOWN-loop",
+			"flipX": false,
+			"indices": [],
+			"name": "gun/tomDown-Loop"
+		},
+		{
+			"offsets": [
+				-21,
+				-40
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "singDOWN",
+			"flipX": false,
+			"indices": [],
+			"name": "gun/tomDown-Init"
+		},
+		{
+			"offsets": [
+				51,
+				-3
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singLEFT-lol-loop",
+			"flipX": false,
+			"indices": [],
+			"name": "noGun/tomLeft-Loop"
+		},
+		{
+			"offsets": [
+				54,
+				-5
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "singLEFT-lol",
+			"flipX": false,
+			"indices": [],
+			"name": "noGun/tomLeft-Init"
+		},
+		{
+			"offsets": [
+				50,
+				1
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singLEFT-loop",
+			"flipX": false,
+			"indices": [],
+			"name": "gun/tomLeft-Loop"
+		},
+		{
+			"offsets": [
+				62,
+				-6
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "singLEFT",
+			"flipX": false,
+			"indices": [],
+			"name": "gun/tomLeft-Init"
+		},
+		{
+			"offsets": [
+				-32,
+				5
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singRIGHT-lol-loop",
+			"flipX": false,
+			"indices": [],
+			"name": "noGun/tomRight-Loop"
+		},
+		{
+			"offsets": [
+				-37,
+				4
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "singRIGHT-lol",
+			"flipX": false,
+			"indices": [],
+			"name": "noGun/tomRight-Init"
+		},
+		{
+			"offsets": [
+				-21,
+				-8
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singRIGHT-loop",
+			"flipX": false,
+			"indices": [],
+			"name": "gun/tomRight-Loop"
+		},
+		{
+			"offsets": [
+				-23,
+				-10
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "singRIGHT",
+			"flipX": false,
+			"indices": [],
+			"name": "gun/tomRight-Init"
+		},
+		{
+			"offsets": [
+				-5,
+				15
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singUP-lol-loop",
+			"flipX": false,
+			"indices": [],
+			"name": "noGun/tomUp-Loop"
+		},
+		{
+			"offsets": [
+				-10,
+				20
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "singUP-lol",
+			"flipX": false,
+			"indices": [],
+			"name": "noGun/tomUp-Init"
+		},
+		{
+			"offsets": [
+				26,
+				17
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singUP-loop",
+			"flipX": false,
+			"indices": [],
+			"name": "gun/tomUp-Loop"
+		},
+		{
+			"offsets": [
+				26,
+				22
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [],
+			"name": "gun/tomUp-Init"
+		},
+		{
+			"offsets": [
+				-4,
+				5
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "which",
+			"flipX": false,
+			"indices": [],
+			"name": "tomWhichOne"
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle-lol",
+			"fps": 30,
+			"name": "noGun/tomIdle-noGun",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle-eyes",
+			"fps": 30,
+			"name": "tomIdle-withEyes",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				-7,
+				0
+			],
+			"anim": "idle",
+			"fps": 30,
+			"name": "gun/tomIdle",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				28,
+				24
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "gun/tomUp-Miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				61,
+				1
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "gun/tomLeft-Miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-24,
+				-9
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "gun/tomRight-Miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-21,
+				-41
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "gun/tomDown-Miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-4,
+				22
+			],
+			"anim": "singUPmiss-lol",
+			"fps": 24,
+			"name": "noGun/tomUp-Miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				63,
+				-2
+			],
+			"anim": "singLEFTmiss-lol",
+			"fps": 24,
+			"name": "noGun/tomLeft-Miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-31,
+				5
+			],
+			"anim": "singRIGHTmiss-lol",
+			"fps": 24,
+			"name": "noGun/tomRight-Miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				30,
+				-25
+			],
+			"anim": "singDOWNmiss-lol",
+			"fps": 24,
+			"name": "noGun/tomDown-Miss",
+			"indices": [],
+			"flipX": false
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/Zanta/tom",
+	"position": [
+		80,
+		300
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": true,
+	"gameover_confirm_sound": null,
+	"healthicon": "tom",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colour": -16764264,
+	"camera_position": [
+		-57,
+		-35
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

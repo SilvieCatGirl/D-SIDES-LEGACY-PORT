@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ntb dance.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Dance0000" x="0" y="0" width="211" height="261"/>
+	<SubTexture name="Dance0001" x="216" y="0" width="211" height="261"/>
+	<SubTexture name="Dance0002" x="0" y="266" width="211" height="261"/>
+	<SubTexture name="Dance0003" x="216" y="266" width="211" height="261"/>
+	<SubTexture name="Dance0004" x="0" y="532" width="211" height="261"/>
+</TextureAtlas>

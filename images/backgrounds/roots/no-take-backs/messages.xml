@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="NTB didy.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Delete0000" x="0" y="618" width="547" height="297" frameX="-42" frameY="0" frameWidth="622" frameHeight="297"/>
+	<SubTexture name="Delete0001" x="0" y="618" width="547" height="297" frameX="-42" frameY="0" frameWidth="622" frameHeight="297"/>
+	<SubTexture name="Delete0002" x="552" y="880" width="557" height="249" frameX="-36" frameY="-23" frameWidth="622" frameHeight="297"/>
+	<SubTexture name="Delete0003" x="552" y="880" width="557" height="249" frameX="-36" frameY="-23" frameWidth="622" frameHeight="297"/>
+	<SubTexture name="Delete0004" x="1114" y="912" width="622" height="53" frameX="0" frameY="-120" frameWidth="622" frameHeight="297"/>
+	<SubTexture name="Delete0005" x="1114" y="912" width="622" height="53" frameX="0" frameY="-120" frameWidth="622" frameHeight="297"/>
+	<SubTexture name="Intro0000" x="1114" y="970" width="788" height="15" frameX="0" frameY="-244" frameWidth="788" frameHeight="500"/>
+	<SubTexture name="Intro0001" x="1644" y="0" width="328" height="500" frameX="-255" frameY="0" frameWidth="788" frameHeight="500"/>
+	<SubTexture name="Intro0002" x="552" y="618" width="585" height="257" frameX="-113" frameY="-122" frameWidth="788" frameHeight="500"/>
+	<SubTexture name="Intro0003" x="1142" y="618" width="509" height="289" frameX="-155" frameY="-106" frameWidth="788" frameHeight="500"/>
+	<SubTexture name="Message10000" x="1096" y="309" width="543" height="304"/>
+	<SubTexture name="Message20000" x="548" y="0" width="543" height="304"/>
+	<SubTexture name="Message30000" x="1096" y="0" width="543" height="304"/>
+	<SubTexture name="Message40000" x="0" y="309" width="543" height="304"/>
+	<SubTexture name="Message50000" x="548" y="309" width="543" height="304"/>
+	<SubTexture name="Message60000" x="0" y="0" width="543" height="304"/>
+</TextureAtlas>

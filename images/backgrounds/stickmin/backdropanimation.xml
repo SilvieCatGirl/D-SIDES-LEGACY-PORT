@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="backdropanimation.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="bushsway0000" x="20" y="20" width="1395" height="800" frameX="0" frameY="0" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0001" x="20" y="20" width="1395" height="800" frameX="0" frameY="0" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0002" x="20" y="20" width="1395" height="800" frameX="0" frameY="0" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0003" x="20" y="20" width="1395" height="800" frameX="0" frameY="0" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0004" x="20" y="20" width="1395" height="800" frameX="0" frameY="0" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0005" x="20" y="20" width="1395" height="800" frameX="0" frameY="0" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0006" x="20" y="20" width="1395" height="800" frameX="0" frameY="0" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0007" x="20" y="20" width="1395" height="800" frameX="0" frameY="0" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0008" x="20" y="840" width="1387" height="799" frameX="-20" frameY="-1" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0009" x="20" y="840" width="1387" height="799" frameX="-20" frameY="-1" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0010" x="20" y="840" width="1387" height="799" frameX="-20" frameY="-1" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0011" x="20" y="840" width="1387" height="799" frameX="-20" frameY="-1" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0012" x="20" y="840" width="1387" height="799" frameX="-20" frameY="-1" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0013" x="20" y="840" width="1387" height="799" frameX="-20" frameY="-1" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0014" x="20" y="840" width="1387" height="799" frameX="-20" frameY="-1" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="bushsway0015" x="20" y="840" width="1387" height="799" frameX="-20" frameY="-1" frameWidth="1407" frameHeight="800"/>
+	<SubTexture name="seawindmills0000" x="1427" y="840" width="63" height="47" frameX="-2" frameY="0" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0001" x="1427" y="840" width="63" height="47" frameX="-2" frameY="0" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0002" x="1427" y="840" width="63" height="47" frameX="-2" frameY="0" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0003" x="1427" y="840" width="63" height="47" frameX="-2" frameY="0" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0004" x="1427" y="840" width="63" height="47" frameX="-2" frameY="0" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0005" x="1435" y="85" width="62" height="46" frameX="0" frameY="-1" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0006" x="1435" y="85" width="62" height="46" frameX="0" frameY="-1" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0007" x="1435" y="85" width="62" height="46" frameX="0" frameY="-1" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0008" x="1435" y="85" width="62" height="46" frameX="0" frameY="-1" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0009" x="1435" y="85" width="62" height="46" frameX="0" frameY="-1" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0010" x="1435" y="20" width="64" height="45" frameX="0" frameY="-2" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0011" x="1435" y="20" width="64" height="45" frameX="0" frameY="-2" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0012" x="1435" y="20" width="64" height="45" frameX="0" frameY="-2" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0013" x="1435" y="20" width="64" height="45" frameX="0" frameY="-2" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0014" x="1435" y="20" width="64" height="45" frameX="0" frameY="-2" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0015" x="1435" y="151" width="65" height="43" frameX="0" frameY="-4" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0016" x="1435" y="151" width="65" height="43" frameX="0" frameY="-4" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0017" x="1435" y="151" width="65" height="43" frameX="0" frameY="-4" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0018" x="1435" y="151" width="65" height="43" frameX="0" frameY="-4" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0019" x="1435" y="151" width="65" height="43" frameX="0" frameY="-4" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0020" x="1517" y="85" width="65" height="43" frameX="-3" frameY="-4" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0021" x="1517" y="85" width="65" height="43" frameX="-3" frameY="-4" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0022" x="1517" y="85" width="65" height="43" frameX="-3" frameY="-4" frameWidth="68" frameHeight="47"/>
+	<SubTexture name="seawindmills0023" x="1517" y="85" width="65" height="43" frameX="-3" frameY="-4" frameWidth="68" frameHeight="47"/>
+</TextureAtlas>

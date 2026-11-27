@@ -1,0 +1,67 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				1058,
+				333
+			],
+			"anim": "firstDeath",
+			"fps": 24,
+			"name": "death1",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				925,
+				-101
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "deathLoop",
+			"flipX": false,
+			"indices": [],
+			"name": "death2"
+		},
+		{
+			"offsets": [
+				925,
+				-96
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "deathConfirm",
+			"flipX": false,
+			"indices": [],
+			"name": "death3"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/exe/amy/GameOver",
+	"position": [
+		30,
+		450
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "bf",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colour": -1813032,
+	"camera_position": [
+		950,
+		-274
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 4,
+	"scale": 0.9,
+	"_editor_isPlayer": true
+}

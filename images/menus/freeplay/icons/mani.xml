@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="spritesheet.png">
+	<SubTexture name="Select0000" x="0" y="0" width="53" height="50" frameX="0" frameY="0" frameWidth="53" frameHeight="50" />
+	<SubTexture name="Select0001" x="0" y="0" width="53" height="50" frameX="0" frameY="0" frameWidth="53" frameHeight="50" />
+	<SubTexture name="Select0002" x="53" y="0" width="53" height="50" frameX="0" frameY="0" frameWidth="53" frameHeight="50" />
+	<SubTexture name="Select0003" x="53" y="0" width="53" height="50" frameX="0" frameY="0" frameWidth="53" frameHeight="50" />
+	<SubTexture name="Select0004" x="106" y="0" width="53" height="50" frameX="0" frameY="0" frameWidth="53" frameHeight="50" />
+	<SubTexture name="Select0005" x="106" y="0" width="53" height="50" frameX="0" frameY="0" frameWidth="53" frameHeight="50" />
+	<SubTexture name="Select0006" x="0" y="50" width="53" height="50" frameX="0" frameY="0" frameWidth="53" frameHeight="50" />
+	<SubTexture name="Select0007" x="0" y="50" width="53" height="50" frameX="0" frameY="0" frameWidth="53" frameHeight="50" />
+	<SubTexture name="Select0008" x="0" y="50" width="53" height="50" frameX="0" frameY="0" frameWidth="53" frameHeight="50" />
+	<SubTexture name="Select0009" x="0" y="50" width="53" height="50" frameX="0" frameY="0" frameWidth="53" frameHeight="50" />
+	<SubTexture name="Select0010" x="0" y="50" width="53" height="50" frameX="0" frameY="0" frameWidth="53" frameHeight="50" />
+</TextureAtlas>

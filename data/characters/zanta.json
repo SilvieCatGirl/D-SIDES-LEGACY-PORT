@@ -1,0 +1,251 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				45,
+				-107
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "normalHat/zantaDown-Init",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-21,
+				41
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "normalHat/zantaLeft-Init",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-60,
+				-9
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "normalHat/zantaRight-Init",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-62,
+				23
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "normalHat/zantaUp-Init",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				0,
+				10
+			],
+			"anim": "swaphats",
+			"fps": 30,
+			"name": "zantaHatSwap",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				-8,
+				10
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "intro-hearts",
+			"flipX": false,
+			"indices": [],
+			"name": "zantaIntro/zantaIntro-heartsDesire"
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 30,
+			"name": "normalHat/zantaIdle",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				-39,
+				10
+			],
+			"anim": "idle-intro",
+			"fps": 30,
+			"name": "zantaIntro/zantaIntro-Loop",
+			"indices": [
+				0,
+				1,
+				2,
+				3
+			],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				14,
+				14
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "intro-glance",
+			"flipX": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				12,
+				13,
+				14,
+				15,
+				12,
+				13,
+				14,
+				15,
+				12,
+				13,
+				14,
+				15
+			],
+			"name": "zantaIntro/zantaIntro-Glance"
+		},
+		{
+			"offsets": [
+				-31,
+				35
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singLEFT-loop",
+			"flipX": false,
+			"indices": [
+				2,
+				3,
+				4,
+				5
+			],
+			"name": "normalHat/zantaLeft-Loop"
+		},
+		{
+			"offsets": [
+				-43,
+				-6
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singRIGHT-loop",
+			"flipX": false,
+			"indices": [
+				2,
+				3,
+				4,
+				5
+			],
+			"name": "normalHat/zantaRight-Loop"
+		},
+		{
+			"offsets": [
+				-53,
+				15
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singUP-loop",
+			"flipX": false,
+			"indices": [
+				2,
+				3,
+				4,
+				5
+			],
+			"name": "normalHat/zantaUp-Loop"
+		},
+		{
+			"offsets": [
+				23,
+				-97
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singDOWN-loop",
+			"flipX": false,
+			"indices": [
+				2,
+				3,
+				4,
+				5
+			],
+			"name": "normalHat/zantaDown-Loop"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/Zanta/zanta",
+	"position": [
+		80,
+		300
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": true,
+	"gameover_confirm_sound": null,
+	"healthicon": "zanta",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -51,
+	"camera_position": [
+		-350,
+		-61
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

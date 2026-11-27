@@ -1,105 +1,106 @@
 {
 	"animations": [
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 35,
 			"anim": "break",
-			"flipX": false,
+			"fps": 35,
+			"name": "BreakIn",
 			"indices": [],
-			"name": "BreakIn"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "idle",
-			"flipX": false,
+			"fps": 24,
+			"name": "Idle",
 			"indices": [],
-			"name": "Idle"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "singDOWN",
-			"flipX": false,
+			"fps": 24,
+			"name": "Down",
 			"indices": [],
-			"name": "Down"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "singLEFT",
-			"flipX": false,
+			"fps": 24,
+			"name": "Left",
 			"indices": [],
-			"name": "Left"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "singRIGHT",
-			"flipX": false,
+			"fps": 24,
+			"name": "Right",
 			"indices": [],
-			"name": "Right"
+			"flipX": false
 		},
 		{
-			"offsets": [
-				0,
-				0
-			],
-			"flipY": false,
 			"loop": false,
-			"fps": 24,
-			"anim": "singUP",
-			"flipX": false,
-			"indices": [],
-			"name": "Up"
-		},
-		{
+			"flipY": false,
 			"offsets": [
 				0,
 				0
 			],
-			"flipY": false,
-			"loop": true,
+			"anim": "singUP",
 			"fps": 24,
+			"name": "Up",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
 			"anim": "approach",
-			"flipX": false,
+			"fps": 24,
+			"name": "BreakIn",
 			"indices": [
 				0,
 				0
 			],
-			"name": "BreakIn"
+			"flipX": false
 		}
 	],
 	"no_antialiasing": true,
+	"ghosts_enabled": false,
 	"image": "characters/ourple/phone",
 	"position": [
-		460,
-		90
+		-110,
+		-360
 	],
 	"dance_every": 1,
 	"gameover_intial_sound": null,
@@ -111,8 +112,8 @@
 	"flip_x": false,
 	"healthbar_colour": -6184543,
 	"camera_position": [
-		-768,
-		-493
+		-108,
+		-46
 	],
 	"gameover_loop_sound": null,
 	"sing_duration": 6.1,

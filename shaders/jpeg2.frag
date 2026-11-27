@@ -10,8 +10,8 @@
 // end of ShadertoyToFlixel header
 
 // Parameters to control compression quality and strength
-float uQuality = 0.75;   // Compression quality (higher is worse)
-float uStrength = 0.5;  // Compression strength (higher means more artifacts)
+uniform float uQuality;   // Compression quality (higher is worse)
+uniform float uStrength;  // Compression strength (higher means more artifacts)
 
 // Helper functions for DCT and IDCT
 float dctCoefficient(int u, int v, float block[64]) {

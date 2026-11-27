@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="firewall-caution.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="caution0000" x="32" y="32" width="71" height="55" frameX="0" frameY="0" frameWidth="71" frameHeight="103"/>
+	<SubTexture name="caution0001" x="32" y="32" width="71" height="55" frameX="0" frameY="0" frameWidth="71" frameHeight="103"/>
+	<SubTexture name="caution0002" x="135" y="32" width="69" height="54" frameX="-1" frameY="-1" frameWidth="71" frameHeight="103"/>
+	<SubTexture name="caution0003" x="135" y="32" width="69" height="54" frameX="-1" frameY="-1" frameWidth="71" frameHeight="103"/>
+	<SubTexture name="caution0004" x="236" y="32" width="62" height="49" frameX="-4" frameY="-3" frameWidth="71" frameHeight="103"/>
+	<SubTexture name="caution0005" x="236" y="32" width="62" height="49" frameX="-4" frameY="-3" frameWidth="71" frameHeight="103"/>
+	<SubTexture name="caution0006" x="330" y="32" width="47" height="94" frameX="-10" frameY="-9" frameWidth="71" frameHeight="103"/>
+	<SubTexture name="caution0007" x="330" y="32" width="47" height="94" frameX="-10" frameY="-9" frameWidth="71" frameHeight="103"/>
+	<SubTexture name="caution0008" x="409" y="32" width="49" height="40" frameX="-10" frameY="-7" frameWidth="71" frameHeight="103"/>
+	<SubTexture name="caution0009" x="409" y="32" width="49" height="40" frameX="-10" frameY="-7" frameWidth="71" frameHeight="103"/>
+	<SubTexture name="caution0010" x="409" y="32" width="49" height="40" frameX="-10" frameY="-7" frameWidth="71" frameHeight="103"/>
+	<SubTexture name="caution0011" x="409" y="32" width="49" height="40" frameX="-10" frameY="-7" frameWidth="71" frameHeight="103"/>
+	<SubTexture name="caution0012" x="409" y="32" width="49" height="40" frameX="-10" frameY="-7" frameWidth="71" frameHeight="103"/>
+	<SubTexture name="caution0013" x="409" y="32" width="49" height="40" frameX="-10" frameY="-7" frameWidth="71" frameHeight="103"/>
+	<SubTexture name="caution0014" x="409" y="32" width="49" height="40" frameX="-10" frameY="-7" frameWidth="71" frameHeight="103"/>
+</TextureAtlas>

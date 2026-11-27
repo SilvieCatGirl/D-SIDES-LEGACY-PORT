@@ -1,218 +1,219 @@
 {
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
 				-10,
 				-10
 			],
+			"loop": false,
+			"fps": 24,
 			"anim": "firstDeath",
-			"fps": 24,
-			"name": "Boyfriend/BFGameOver",
-			"indices": []
+			"indices": [],
+			"name": "Boyfriend/BFGameOver"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-10,
 				-10
 			],
+			"loop": false,
+			"fps": 24,
 			"anim": "deathLoop",
-			"fps": 24,
-			"name": "Boyfriend/BFRetryLoop",
-			"indices": []
+			"indices": [],
+			"name": "Boyfriend/BFRetryLoop"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-10,
 				-10
 			],
-			"anim": "deathConfirm",
+			"loop": false,
 			"fps": 24,
-			"name": "Boyfriend/BFRetryConfirm",
-			"indices": []
+			"anim": "deathConfirm",
+			"indices": [],
+			"name": "Boyfriend/BFRetryConfirm"
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-4,
 				0
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "idle",
-			"indices": [],
-			"name": "Idle"
+			"fps": 24,
+			"name": "Idle",
+			"indices": []
 		},
 		{
-			"loop": false,
 			"offsets": [
 				54,
 				18
 			],
-			"anim": "singLEFT",
+			"loop": false,
 			"fps": 24,
-			"name": "Left",
-			"indices": []
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				39,
 				-66
 			],
-			"anim": "singDOWN",
+			"loop": false,
 			"fps": 24,
-			"name": "Down",
-			"indices": []
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				56,
 				3
 			],
-			"anim": "singRIGHT",
+			"loop": false,
 			"fps": 24,
-			"name": "Right",
-			"indices": []
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-1,
 				50
 			],
-			"anim": "singUP",
+			"loop": false,
 			"fps": 24,
-			"name": "Up",
-			"indices": []
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				54,
 				18
 			],
-			"anim": "singLEFTmiss",
+			"loop": false,
 			"fps": 24,
-			"name": "LeftMISS",
-			"indices": []
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "LeftMISS"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				40,
 				-65
 			],
-			"anim": "singDOWNmiss",
+			"loop": false,
 			"fps": 24,
-			"name": "DownMISS",
-			"indices": []
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "DownMISS"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-2,
 				51
 			],
-			"anim": "singUPmiss",
+			"loop": false,
 			"fps": 24,
-			"name": "UpMISS",
-			"indices": []
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "UpMISS"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				57,
 				3
 			],
-			"anim": "singRIGHTmiss",
+			"loop": false,
 			"fps": 24,
-			"name": "RightMISS",
-			"indices": []
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "RightMISS"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				97,
 				7
 			],
-			"anim": "sing_dodgeRIGHT",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "BFDodgeLeft",
+			"anim": "sing_dodgeRIGHT",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "BFDodgeLeft"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				-40,
 				-146
 			],
-			"anim": "sing_dodgeLEFT",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "BFDodgeRight",
+			"anim": "sing_dodgeLEFT",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "BFDodgeRight"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				65,
 				173
 			],
-			"anim": "sing_dodgeUP",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "BFDodgeUp",
+			"anim": "sing_dodgeUP",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "BFDodgeUp"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				76,
 				-130
 			],
-			"anim": "sing_dodgeDOWN",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "BFDodgeDown",
+			"anim": "sing_dodgeDOWN",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "BFDodgeDown"
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				40,
 				35
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "scene",
-			"flipX": false,
+			"fps": 24,
+			"name": "BFTrickyEntrance",
 			"indices": [],
-			"name": "BFTrickyEntrance"
+			"flipX": false
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				91,
 				14
 			],
-			"anim": "end",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "BFend",
+			"anim": "end",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "BFend"
 		}
 	],
 	"no_antialiasing": false,
-	"image": "characters\\BF/grunt",
+	"ghosts_enabled": false,
+	"image": "characters/BF/grunt",
 	"position": [
 		20,
 		320

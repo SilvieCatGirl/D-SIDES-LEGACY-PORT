@@ -1,0 +1,281 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				69,
+				-92
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"flipX": false,
+			"indices": [],
+			"name": "Gf/down"
+		},
+		{
+			"offsets": [
+				55,
+				-7
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"flipX": false,
+			"indices": [],
+			"name": "Gf/left"
+		},
+		{
+			"offsets": [
+				-34,
+				36
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"flipX": false,
+			"indices": [],
+			"name": "Gf/right"
+		},
+		{
+			"offsets": [
+				-48,
+				47
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [],
+			"name": "Gf/up"
+		},
+		{
+			"offsets": [
+				69,
+				-93
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"flipX": false,
+			"indices": [],
+			"name": "Gf/downMISS"
+		},
+		{
+			"offsets": [
+				64,
+				-8
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"flipX": false,
+			"indices": [],
+			"name": "Gf/leftMISS"
+		},
+		{
+			"offsets": [
+				-33,
+				36
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"flipX": false,
+			"indices": [],
+			"name": "Gf/rightMISS"
+		},
+		{
+			"offsets": [
+				-48,
+				47
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"flipX": false,
+			"indices": [],
+			"name": "Gf/upMISS"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-4,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Gf/Idle",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10
+			],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "intro",
+			"fps": 24,
+			"name": "GFintro",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				75,
+				-250
+			],
+			"anim": "idle-intro",
+			"fps": 24,
+			"name": "Gf/introidle",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				168,
+				-93
+			],
+			"anim": "intro-thumb",
+			"fps": 24,
+			"name": "Gf/introthumbsup",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				-37,
+				-6
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "block",
+			"flipX": false,
+			"indices": [],
+			"name": "Gf/block"
+		},
+		{
+			"offsets": [
+				-76,
+				32
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "hit",
+			"flipX": false,
+			"indices": [],
+			"name": "Gf/hit"
+		},
+		{
+			"offsets": [
+				13,
+				4
+			],
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				12,
+				12,
+				12,
+				12,
+				12,
+				12,
+				12,
+				12,
+				12,
+				12,
+				12,
+				12,
+				12,
+				12,
+				12,
+				12,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "end",
+			"loop": false,
+			"name": "Gf/ending"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/madness/LockjawBFnGF",
+	"position": [
+		20,
+		320
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "gfgrunt",
+	"gameover_character": "grunt_bf-dead",
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colour": -362400,
+	"camera_position": [
+		287,
+		-96
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

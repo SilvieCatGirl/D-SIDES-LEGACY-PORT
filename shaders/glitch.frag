@@ -3,7 +3,6 @@
 #define iResolution vec3(openfl_TextureSize, 0.)
 uniform float iTime;
 #define iChannel0 bitmap
-uniform sampler2D iChannel1;
 #define texture flixel_texture2D
 uniform float GlitchAmount;
 
@@ -17,13 +16,8 @@ vec2 quantize(vec2 v, float steps)
     return floor(v * steps) / steps;
 }
 
-float dist(vec2 a, vec2 b)
-{
-    return sqrt(pow(b.x - a.x, 2.0) + pow(b.y - a.y, 2.0));
-}
-
 void main()
-{   
+{ 
     vec2 uv = openfl_TextureCoordv;
     float amount = pow(GlitchAmount, 2.0);
     vec2 pixel = 1.0 / iResolution.xy;    
@@ -33,9 +27,12 @@ void main()
     vec4 a = posterize(flixel_texture2D(bitmap, quantize(uv, 64.0 * t) + pixel * (postColor.rb - vec2(.5)) * 100.0), 5.0).rbga;
     vec4 b = posterize(flixel_texture2D(bitmap, quantize(uv, 32.0 - t) + pixel * (postColor.rg - vec2(.5)) * 1000.0), 4.0).gbra;
     vec4 c = posterize(flixel_texture2D(bitmap, quantize(uv, 16.0 + t) + pixel * (postColor.rg - vec2(.5)) * 20.0), 16.0).bgra;
+    
+    // Explicit vector/scalar separation to keep strict AMD/OpenGL compilers happy
+    vec2 glitchOffset = quantize((a * t - b + c).rg - vec2((t + t / 2.0) / 10.0), 16.0) - vec2(.5);
+    
     gl_FragColor = mix(
-                    flixel_texture2D(bitmap, 
-                            uv + amount * (quantize((a * t - b + c - (t + t / 2.0) / 10.0).rg, 16.0) - vec2(.5)) * pixel * 100.0),
+                    flixel_texture2D(bitmap, uv + amount * glitchOffset * pixel * 100.0),
                     (a + b + c) / 3.0,
                     (0.5 - (dot(color, postColor) - 1.5)) * amount);
 }

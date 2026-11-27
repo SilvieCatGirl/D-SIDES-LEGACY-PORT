@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="TitularLeafTransition.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="leaftransition0000" x="1973" y="1225" width="12" height="10" frameX="-492" frameY="-756" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0001" x="1973" y="1225" width="12" height="10" frameX="-492" frameY="-756" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0002" x="1973" y="1190" width="34" height="15" frameX="-497" frameY="-758" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0003" x="1973" y="1190" width="34" height="15" frameX="-497" frameY="-758" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0004" x="1891" y="1190" width="62" height="38" frameX="-536" frameY="-748" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0005" x="1891" y="1190" width="62" height="38" frameX="-536" frameY="-748" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0006" x="1683" y="1551" width="108" height="95" frameX="-559" frameY="-729" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0007" x="1683" y="1551" width="108" height="95" frameX="-559" frameY="-729" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0008" x="2249" y="1256" width="217" height="222" frameX="-613" frameY="-627" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0009" x="2249" y="1256" width="217" height="222" frameX="-613" frameY="-627" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0010" x="2249" y="1256" width="217" height="222" frameX="-613" frameY="-627" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0011" x="1441" y="1551" width="222" height="339" frameX="-684" frameY="-496" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0012" x="1441" y="1551" width="222" height="339" frameX="-684" frameY="-496" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0013" x="1441" y="1551" width="222" height="339" frameX="-684" frameY="-496" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0014" x="1891" y="1256" width="338" height="364" frameX="-619" frameY="-377" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0015" x="1891" y="1256" width="338" height="364" frameX="-619" frameY="-377" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0016" x="1891" y="1256" width="338" height="364" frameX="-619" frameY="-377" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0017" x="1441" y="1190" width="430" height="341" frameX="-360" frameY="-321" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0018" x="1441" y="1190" width="430" height="341" frameX="-360" frameY="-321" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0019" x="864" y="1190" width="557" height="564" frameX="-29" frameY="-405" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0020" x="864" y="1190" width="557" height="564" frameX="-29" frameY="-405" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0021" x="20" y="1190" width="824" height="739" frameX="0" frameY="-473" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0022" x="20" y="1190" width="824" height="739" frameX="0" frameY="-473" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0023" x="20" y="20" width="1998" height="1150" frameX="-81" frameY="0" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0024" x="20" y="20" width="1998" height="1150" frameX="-81" frameY="0" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0025" x="2038" y="20" width="1103" height="1216" frameX="-983" frameY="-7" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0026" x="20" y="20" width="0" height="0" frameX="-492" frameY="-756" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0027" x="20" y="20" width="0" height="0" frameX="-492" frameY="-756" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0028" x="20" y="20" width="0" height="0" frameX="-492" frameY="-756" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0029" x="20" y="20" width="0" height="0" frameX="-492" frameY="-756" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0030" x="20" y="20" width="0" height="0" frameX="-492" frameY="-756" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0031" x="20" y="20" width="0" height="0" frameX="-492" frameY="-756" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0032" x="20" y="20" width="0" height="0" frameX="-492" frameY="-756" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0033" x="20" y="20" width="0" height="0" frameX="-492" frameY="-756" frameWidth="2086" frameHeight="1223"/>
+	<SubTexture name="leaftransition0034" x="20" y="20" width="0" height="0" frameX="-492" frameY="-756" frameWidth="2086" frameHeight="1223"/>
+</TextureAtlas>

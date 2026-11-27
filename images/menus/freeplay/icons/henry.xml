@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="henry.png" width="72" height="86">
+	<SubTexture name="Select0000" x="37" y="46" width="31" height="38" frameX="-1" frameY="-5" frameWidth="34" frameHeight="44"/>
+	<SubTexture name="Select0001" x="2" y="2" width="34" height="38" frameX="-0" frameY="-6" frameWidth="34" frameHeight="44"/>
+	<SubTexture name="Select0002" x="39" y="2" width="31" height="41" frameX="-1" frameY="-0" frameWidth="34" frameHeight="44"/>
+	<SubTexture name="Select0003" x="2" y="43" width="32" height="38" frameX="-0" frameY="-3" frameWidth="34" frameHeight="44"/>
+</TextureAtlas>

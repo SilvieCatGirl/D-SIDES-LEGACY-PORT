@@ -1,0 +1,249 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				134,
+				86
+			],
+			"anim": "idle-alt",
+			"fps": 24,
+			"name": "HankPhase2Idle",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-214,
+				-104
+			],
+			"anim": "intro-flash",
+			"fps": 28,
+			"name": "HankIntroFlash",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				205,
+				240
+			],
+			"anim": "intro-loop",
+			"fps": 24,
+			"name": "HankIntro loop",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				133,
+				49
+			],
+			"anim": "singDOWN-alt",
+			"fps": 24,
+			"name": "HankPhase2Down",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				75,
+				108
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "HankDown",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				327,
+				362
+			],
+			"anim": "singLEFT-alt",
+			"fps": 24,
+			"name": "HankPhase2Left",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				130,
+				231
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "HankLeft",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-132,
+				82
+			],
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"name": "HankPhase2Right",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-43,
+				196
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "HankRight",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				286,
+				578
+			],
+			"anim": "singUP-alt",
+			"fps": 24,
+			"name": "HankPhase2Up",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				101,
+				267
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "HankUp",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				263,
+				307
+			],
+			"anim": "swing2",
+			"fps": 24,
+			"name": "HankSwingPhase2",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				262,
+				309
+			],
+			"anim": "swing",
+			"fps": 24,
+			"name": "HankSwing",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				543,
+				99
+			],
+			"anim": "trans",
+			"fps": 24,
+			"name": "HankTransition",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				43,
+				99
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 22,
+			"anim": "idle",
+			"flipX": false,
+			"indices": [],
+			"name": "HankIdle"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				213,
+				112
+			],
+			"anim": "end",
+			"fps": 24,
+			"name": "HankEnding",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				213,
+				115
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "end-loop",
+			"loop": true,
+			"name": "HankEndingLoop"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/madness/HankLockjaw",
+	"position": [
+		-140,
+		240
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "jawhank",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -65536,
+	"camera_position": [
+		-459,
+		-373
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 6,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

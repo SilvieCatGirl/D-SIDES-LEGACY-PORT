@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Tex-Packer-EX v0.7.1 https://kitzsh.github.io/tex-packer-ex
+-->
+<TextureAtlas imagePath="notitgNotes.png" width="1968" height="646">
+  <SubTexture name="friend0000" x="997" y="5"  width="966" height="636" frameX="-23" frameY="-233" frameWidth="1000" frameHeight="1000"/>
+  <SubTexture name="friend0001" x="5" y="5"  width="982" height="544" frameX="-10" frameY="-322" frameWidth="1000" frameHeight="1000"/>
+</TextureAtlas>

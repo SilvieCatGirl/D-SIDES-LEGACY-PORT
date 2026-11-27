@@ -1,7 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
--->
 <TextureAtlas imagePath="phone.png" width="760" height="815">
 	<SubTexture name="BreakIn0000" x="366" y="782" width="21" height="29" frameX="-158" frameY="-120" frameWidth="342" frameHeight="267"/>
 	<SubTexture name="BreakIn0001" x="366" y="782" width="21" height="29" frameX="-158" frameY="-120" frameWidth="342" frameHeight="267"/>

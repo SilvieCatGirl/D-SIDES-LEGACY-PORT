@@ -1,0 +1,397 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "mattIdle",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-20,
+				-33
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "mattDown-Init",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				131,
+				-2
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "mattLeft-Init",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				-22,
+				-26
+			],
+			"anim": "singDOWN-loop",
+			"fps": 24,
+			"name": "mattDown-Loop",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				120,
+				-1
+			],
+			"anim": "singLEFT-loop",
+			"fps": 24,
+			"name": "mattLeft-Loop",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				-22,
+				8
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "turn-tom",
+			"flipX": false,
+			"indices": [],
+			"name": "matt-TurnToTom"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-51,
+				9
+			],
+			"anim": "gun",
+			"fps": 30,
+			"name": "matt-whereGun",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				-51,
+				8
+			],
+			"anim": "gun-loop",
+			"fps": 30,
+			"name": "matt-whereGun-Loop",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-51,
+				9
+			],
+			"anim": "gun-to-tom",
+			"fps": 30,
+			"name": "matt-whereGun-toTom",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				-51,
+				6
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "idle-tom",
+			"flipX": false,
+			"indices": [],
+			"name": "matt-LookTom"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-31,
+				24
+			],
+			"anim": "react1",
+			"fps": 24,
+			"name": "matt-shootReact",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				-39,
+				-12
+			],
+			"anim": "react1-loop",
+			"fps": 24,
+			"name": "matt-shootReact-Loop",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-34,
+				9
+			],
+			"anim": "react2",
+			"fps": 30,
+			"name": "matt-LookSanta",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-36,
+				12
+			],
+			"anim": "react3",
+			"fps": 30,
+			"name": "matt-SantaToTom",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				-34,
+				10
+			],
+			"anim": "react2-loop",
+			"fps": 30,
+			"name": "matt-LookSanta-Loop",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-55,
+				7
+			],
+			"anim": "react4",
+			"fps": 30,
+			"name": "matt-watchTomFall",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				-66,
+				7
+			],
+			"anim": "react3-loop",
+			"fps": 30,
+			"name": "matt-SantaToTom-Loop",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				-58,
+				7
+			],
+			"anim": "react4-loop",
+			"fps": 30,
+			"name": "matt-watchTomFall-Loop",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				34,
+				8
+			],
+			"anim": "react5",
+			"fps": 30,
+			"name": "matt-tomFalltoIdle",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				-14,
+				-6
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singRIGHT-loop",
+			"flipX": false,
+			"indices": [],
+			"name": "mattRight-Loop"
+		},
+		{
+			"offsets": [
+				-12,
+				-3
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "singRIGHT",
+			"flipX": false,
+			"indices": [],
+			"name": "mattRight-Init"
+		},
+		{
+			"offsets": [
+				-29,
+				20
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singUP-loop",
+			"flipX": false,
+			"indices": [],
+			"name": "mattUp-Loop"
+		},
+		{
+			"offsets": [
+				-24,
+				30
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [],
+			"name": "mattUp-Init"
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle-alt",
+			"fps": 24,
+			"name": "mattIdle",
+			"indices": [
+				89,
+				89,
+				90,
+				90
+			],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-25,
+				30
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "mattUp-Miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				132,
+				-1
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "mattLeft-Miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-12,
+				-3
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "mattRight-Miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-20,
+				-33
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "mattDown-Miss",
+			"indices": [],
+			"flipX": false
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/Zanta/matt",
+	"position": [
+		80,
+		330
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": true,
+	"gameover_confirm_sound": null,
+	"healthicon": "matt",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colour": -6723687,
+	"camera_position": [
+		-146,
+		-20
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

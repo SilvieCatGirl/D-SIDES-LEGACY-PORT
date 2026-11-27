@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="spritesheet.png">
+	<SubTexture name="Appear0000" x="0" y="0" width="147" height="69" frameX="0" frameY="0" frameWidth="147" frameHeight="69" />
+	<SubTexture name="Appear0001" x="0" y="0" width="147" height="69" frameX="0" frameY="0" frameWidth="147" frameHeight="69" />
+	<SubTexture name="Appear0002" x="147" y="0" width="147" height="69" frameX="0" frameY="0" frameWidth="147" frameHeight="69" />
+	<SubTexture name="Appear0003" x="147" y="0" width="147" height="69" frameX="0" frameY="0" frameWidth="147" frameHeight="69" />
+	<SubTexture name="Variant10000" x="294" y="0" width="147" height="69" frameX="0" frameY="0" frameWidth="147" frameHeight="69" />
+	<SubTexture name="Variant20000" x="0" y="69" width="147" height="69" frameX="0" frameY="0" frameWidth="147" frameHeight="69" />
+	<SubTexture name="Variant30000" x="147" y="69" width="147" height="69" frameX="0" frameY="0" frameWidth="147" frameHeight="69" />
+	<SubTexture name="Variant40000" x="294" y="69" width="147" height="69" frameX="0" frameY="0" frameWidth="147" frameHeight="69" />
+	<SubTexture name="Variant50000" x="0" y="138" width="147" height="69" frameX="0" frameY="0" frameWidth="147" frameHeight="69" />
+	<SubTexture name="Variant60000" x="147" y="138" width="147" height="69" frameX="0" frameY="0" frameWidth="147" frameHeight="69" />
+	<SubTexture name="Variant70000" x="294" y="138" width="147" height="69" frameX="0" frameY="0" frameWidth="147" frameHeight="69" />
+</TextureAtlas>

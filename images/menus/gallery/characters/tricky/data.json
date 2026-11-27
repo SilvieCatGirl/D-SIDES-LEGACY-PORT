@@ -19,9 +19,11 @@
         {"dir": "tricky/concepts/", "path": "son", "desc": "Deimos & Sanford Concept Art by EllisBros", "scale": 0.600},
         {"dir": "tricky/concepts/", "path": "grunts", "desc": "D-Grunts Concept Art by EllisBros", "scale": 0.550},
         {"dir": "tricky/concepts/", "path": "lubi", "desc": "Lubifer (D-Jebus) Concept Art by FifLeo & EllisBros", "scale": 0.900},
-         {"dir": "tricky/concepts/", "path": "scrape", "desc": "D-Scrapeface Concept Art by Weedeet", "scale": 0.900},
+         {"dir": "tricky/concepts/", "path": "scrape", "desc": "D-Scrapeface Concept Art by weedeet", "scale": 0.900},
         {"dir": "tricky/concepts/", "path": "madness", "desc": "Scrapped Madness BF & GF Designs by Offbi", "scale": 0.600},
-         {"dir": "tricky/concepts/", "path": "party", "desc": "BG Concept by Dieg & Offbi", "scale": 0.600}
+         {"dir": "tricky/concepts/", "path": "party", "desc": "BG Concept by Dieg & Offbi", "scale": 0.600},
+		{"dir": "tricky/concepts/", "path": "lockjaw", "desc": "Lockjaw Pitch by weedeet", "scale": 0.600},
+		{"dir": "tricky/concepts/", "path": "warning", "desc": "Lockjaw Warning Concept Art by weedeet", "scale": 0.900}
 
     
     ]

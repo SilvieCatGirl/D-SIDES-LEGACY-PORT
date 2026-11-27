@@ -1,0 +1,329 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				22,
+				6
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "turn",
+			"flipX": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5
+			],
+			"name": "eddTurn"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				31,
+				12
+			],
+			"anim": "wince-to-idiot",
+			"fps": 30,
+			"name": "eddWince-to-YouIdiot",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				71,
+				7
+			],
+			"anim": "dunno",
+			"fps": 30,
+			"name": "eddDunno",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				69,
+				7
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "dunno-to-look",
+			"flipX": false,
+			"indices": [],
+			"name": "eddDunno-to-eddLook"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "idle-alt",
+			"flipX": false,
+			"indices": [
+				95,
+				95,
+				96,
+				96
+			],
+			"name": "eddIdle"
+		},
+		{
+			"offsets": [
+				17,
+				7
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "idle-gun",
+			"flipX": false,
+			"indices": [],
+			"name": "eddLookGun-Left"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "idle",
+			"flipX": false,
+			"indices": [],
+			"name": "eddIdle"
+		},
+		{
+			"offsets": [
+				-13,
+				-40
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singDOWN-loop",
+			"flipX": false,
+			"indices": [],
+			"name": "eddDown-Loop"
+		},
+		{
+			"offsets": [
+				-16,
+				-45
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "singDOWN",
+			"flipX": false,
+			"indices": [],
+			"name": "eddDown-Init"
+		},
+		{
+			"offsets": [
+				63,
+				-3
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singLEFT-loop",
+			"flipX": false,
+			"indices": [],
+			"name": "eddLeft-Loop"
+		},
+		{
+			"offsets": [
+				72,
+				-4
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "singLEFT",
+			"flipX": false,
+			"indices": [],
+			"name": "eddLeft-Init"
+		},
+		{
+			"offsets": [
+				-37,
+				-4
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singRIGHT-loop",
+			"flipX": false,
+			"indices": [],
+			"name": "eddRight-Loop"
+		},
+		{
+			"offsets": [
+				-44,
+				-5
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "singRIGHT",
+			"flipX": false,
+			"indices": [],
+			"name": "eddRight-Init"
+		},
+		{
+			"offsets": [
+				1,
+				18
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 30,
+			"anim": "singUP-loop",
+			"flipX": false,
+			"indices": [],
+			"name": "eddUp-Loop"
+		},
+		{
+			"offsets": [
+				-1,
+				24
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [],
+			"name": "eddUp-Init"
+		},
+		{
+			"offsets": [
+				29,
+				12
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 30,
+			"anim": "wince",
+			"flipX": false,
+			"indices": [],
+			"name": "eddWince"
+		},
+		{
+			"offsets": [
+				94,
+				19
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 28,
+			"anim": "idiot",
+			"flipX": false,
+			"indices": [],
+			"name": "eddYouIdiot"
+		},
+		{
+			"offsets": [
+				-13,
+				-45
+			],
+			"indices": [],
+			"fps": 30,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singDOWNmiss",
+			"loop": false,
+			"name": "eddDown-Miss"
+		},
+		{
+			"offsets": [
+				72,
+				-3
+			],
+			"indices": [],
+			"fps": 30,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singLEFTmiss",
+			"loop": false,
+			"name": "eddLeft-Miss"
+		},
+		{
+			"offsets": [
+				-38,
+				-3
+			],
+			"indices": [],
+			"fps": 30,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singRIGHTmiss",
+			"loop": false,
+			"name": "eddRight-Miss"
+		},
+		{
+			"offsets": [
+				6,
+				24
+			],
+			"indices": [],
+			"fps": 30,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singUPmiss",
+			"loop": false,
+			"name": "eddUp-Miss"
+		},
+		{
+			"offsets": [
+				94,
+				19
+			],
+			"indices": [
+				102,
+				102
+			],
+			"fps": 30,
+			"flipX": false,
+			"flipY": false,
+			"anim": "idiot-loop",
+			"loop": true,
+			"name": "eddYouIdiot"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/Zanta/edd",
+	"position": [
+		80,
+		310
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": true,
+	"gameover_confirm_sound": null,
+	"healthicon": "edd",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colour": -16737997,
+	"camera_position": [
+		-131,
+		-26
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

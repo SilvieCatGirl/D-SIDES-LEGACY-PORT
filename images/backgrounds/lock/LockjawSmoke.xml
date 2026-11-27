@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="LockjawSmoke.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="smoke10000" x="2131" y="20" width="1020" height="1155" frameX="-31" frameY="-15" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10001" x="2131" y="20" width="1020" height="1155" frameX="-31" frameY="-15" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10002" x="2131" y="20" width="1020" height="1155" frameX="-31" frameY="-15" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10003" x="2131" y="20" width="1020" height="1155" frameX="-31" frameY="-15" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10004" x="1044" y="1203" width="1013" height="1145" frameX="-24" frameY="-21" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10005" x="1044" y="1203" width="1013" height="1145" frameX="-24" frameY="-21" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10006" x="1044" y="1203" width="1013" height="1145" frameX="-24" frameY="-21" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10007" x="1044" y="1203" width="1013" height="1145" frameX="-24" frameY="-21" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10008" x="1089" y="20" width="1022" height="1155" frameX="-27" frameY="-16" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10009" x="1089" y="20" width="1022" height="1155" frameX="-27" frameY="-16" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10010" x="1089" y="20" width="1022" height="1155" frameX="-27" frameY="-16" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10011" x="1089" y="20" width="1022" height="1155" frameX="-27" frameY="-16" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10012" x="20" y="20" width="1049" height="1163" frameX="0" frameY="-16" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10013" x="20" y="20" width="1049" height="1163" frameX="0" frameY="-16" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10014" x="20" y="20" width="1049" height="1163" frameX="0" frameY="-16" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10015" x="20" y="20" width="1049" height="1163" frameX="0" frameY="-16" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10016" x="20" y="1203" width="1004" height="1176" frameX="-14" frameY="0" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10017" x="20" y="1203" width="1004" height="1176" frameX="-14" frameY="0" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10018" x="20" y="1203" width="1004" height="1176" frameX="-14" frameY="0" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke10019" x="20" y="1203" width="1004" height="1176" frameX="-14" frameY="0" frameWidth="1051" frameHeight="1179"/>
+	<SubTexture name="smoke20000" x="2900" y="2110" width="739" height="907" frameX="-9" frameY="0" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20001" x="2900" y="2110" width="739" height="907" frameX="-9" frameY="0" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20002" x="2900" y="2110" width="739" height="907" frameX="-9" frameY="0" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20003" x="2900" y="2110" width="739" height="907" frameX="-9" frameY="0" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20004" x="2077" y="1195" width="830" height="864" frameX="0" frameY="-15" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20005" x="2077" y="1195" width="830" height="864" frameX="0" frameY="-15" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20006" x="2077" y="1195" width="830" height="864" frameX="0" frameY="-15" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20007" x="2077" y="1195" width="830" height="864" frameX="0" frameY="-15" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20008" x="3171" y="20" width="868" height="862" frameX="-11" frameY="-11" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20009" x="3171" y="20" width="868" height="862" frameX="-11" frameY="-11" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20010" x="3171" y="20" width="868" height="862" frameX="-11" frameY="-11" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20011" x="3171" y="20" width="868" height="862" frameX="-11" frameY="-11" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20012" x="2077" y="2079" width="803" height="841" frameX="-17" frameY="-13" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20013" x="2077" y="2079" width="803" height="841" frameX="-17" frameY="-13" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20014" x="2077" y="2079" width="803" height="841" frameX="-17" frameY="-13" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20015" x="2077" y="2079" width="803" height="841" frameX="-17" frameY="-13" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20016" x="2927" y="1195" width="793" height="895" frameX="-22" frameY="-17" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20017" x="2927" y="1195" width="793" height="895" frameX="-22" frameY="-17" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20018" x="2927" y="1195" width="793" height="895" frameX="-22" frameY="-17" frameWidth="879" frameHeight="912"/>
+	<SubTexture name="smoke20019" x="2927" y="1195" width="793" height="895" frameX="-22" frameY="-17" frameWidth="879" frameHeight="912"/>
+</TextureAtlas>

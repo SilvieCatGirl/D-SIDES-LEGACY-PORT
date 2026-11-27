@@ -1,59 +1,59 @@
 {
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
 				18,
 				0
 			],
-			"anim": "singLEFT",
+			"loop": false,
 			"fps": 24,
-			"name": "Left",
-			"indices": []
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-11,
 				-36
 			],
-			"anim": "singDOWN",
+			"loop": false,
 			"fps": 24,
-			"name": "Down",
-			"indices": []
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-2,
 				16
 			],
-			"anim": "singUP",
+			"loop": false,
 			"fps": 24,
-			"name": "Up",
-			"indices": []
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-21,
 				20
 			],
-			"anim": "singRIGHT",
+			"loop": false,
 			"fps": 24,
-			"name": "Right",
-			"indices": []
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right"
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				0,
 				-10
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "danceLeft",
-			"flipX": false,
+			"fps": 24,
+			"name": "IdleS",
 			"indices": [
 				30,
 				0,
@@ -70,18 +70,18 @@
 				11,
 				12
 			],
-			"name": "IdleS"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				0,
 				-10
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "danceRight",
-			"flipX": false,
+			"fps": 24,
+			"name": "IdleS",
 			"indices": [
 				15,
 				16,
@@ -96,75 +96,76 @@
 				25,
 				26
 			],
-			"name": "IdleS"
+			"flipX": false
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				18,
 				-1
 			],
-			"anim": "singLEFT-alt",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Left_Alt",
+			"anim": "singLEFT-alt",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Left_Alt"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				-21,
 				19
 			],
-			"anim": "singRIGHT-alt",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Right_Alt",
+			"anim": "singRIGHT-alt",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Right_Alt"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				16
 			],
-			"anim": "singUP-alt",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Up_Alt",
+			"anim": "singUP-alt",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Up_Alt"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				-10,
 				-36
 			],
-			"anim": "singDOWN-alt",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "Down_Alt",
+			"anim": "singDOWN-alt",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "Down_Alt"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				107,
 				-26
 			],
-			"anim": "spaghetti",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "GetUp",
+			"anim": "spaghetti",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "GetUp"
 		}
 	],
 	"no_antialiasing": false,
+	"ghosts_enabled": false,
 	"image": "characters/GF/spag",
 	"position": [
 		-20,
@@ -180,8 +181,8 @@
 	"flip_x": false,
 	"healthbar_colour": -35256,
 	"camera_position": [
-		-478,
-		84
+		-493,
+		201
 	],
 	"gameover_loop_sound": null,
 	"sing_duration": 4,

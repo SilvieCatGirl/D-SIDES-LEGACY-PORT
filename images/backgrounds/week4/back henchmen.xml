@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Heroic Packer v0.1.6 https://heroicpacker.heroeyad.dev/
+-->
+<TextureAtlas imagePath="back henchmen.png" width="2404" height="1600" spritePadding="3" borderPadding="1">
+	<SubTexture name="HenchmanIdle20000" x="381" y="1233" width="381" height="331" rotated="true" frameX="-5" frameY="-37" frameWidth="343" frameHeight="418"/>
+	<SubTexture name="HenchmanIdle20001" x="1" y="1219" width="377" height="331" rotated="true" frameX="-5" frameY="-41" frameWidth="343" frameHeight="418"/>
+	<SubTexture name="HenchmanIdle20002" x="381" y="1233" width="381" height="331" rotated="true" frameX="-5" frameY="-37" frameWidth="343" frameHeight="418"/>
+	<SubTexture name="HenchmanIdle20003" x="1" y="890" width="379" height="326" rotated="true" frameX="-6" frameY="-39" frameWidth="343" frameHeight="418"/>
+	<SubTexture name="HenchmanIdle20004" x="765" y="910" width="383" height="326" rotated="true" frameX="-6" frameY="-35" frameWidth="343" frameHeight="418"/>
+	<SubTexture name="HenchmanIdle20005" x="1" y="578" width="416" height="309" rotated="true" frameX="-11" frameY="0" frameWidth="343" frameHeight="418"/>
+	<SubTexture name="HenchmanIdle20006" x="420" y="592" width="414" height="309" rotated="true" frameX="-11" frameY="-2" frameWidth="343" frameHeight="418"/>
+	<SubTexture name="HenchmanIdle20007" x="1532" y="599" width="401" height="323" rotated="true" frameX="-8" frameY="-15" frameWidth="343" frameHeight="418"/>
+	<SubTexture name="HenchmanIdle20008" x="1936" y="599" width="400" height="323" rotated="true" frameX="-8" frameY="-16" frameWidth="343" frameHeight="418"/>
+	<SubTexture name="HenchmanIdle20009" x="1532" y="599" width="401" height="323" rotated="true" frameX="-8" frameY="-15" frameWidth="343" frameHeight="418"/>
+	<SubTexture name="HenchmanIdle20010" x="1531" y="925" width="399" height="328" rotated="true" frameX="-5" frameY="-17" frameWidth="343" frameHeight="418"/>
+	<SubTexture name="HenchmanIdle20011" x="1933" y="925" width="398" height="328" rotated="true" frameX="-5" frameY="-18" frameWidth="343" frameHeight="418"/>
+	<SubTexture name="HenchmanIdle20012" x="1531" y="1256" width="399" height="343" rotated="true" frameX="0" frameY="-17" frameWidth="343" frameHeight="418"/>
+	<SubTexture name="HenchmanIdle20013" x="1933" y="1256" width="397" height="343" rotated="true" frameX="0" frameY="-19" frameWidth="343" frameHeight="418"/>
+	<SubTexture name="HenchmanOh20000" x="1149" y="1244" width="379" height="331" rotated="true" frameX="0" frameY="-2" frameWidth="331" frameHeight="381"/>
+	<SubTexture name="HenchmanOh20001" x="765" y="1239" width="381" height="331" rotated="true" frameX="0" frameY="0" frameWidth="331" frameHeight="381"/>
+	<SubTexture name="HenchmanOh20002" x="383" y="904" width="379" height="326" rotated="true" frameX="-1" frameY="-2" frameWidth="331" frameHeight="381"/>
+	<SubTexture name="HenchmanOh20003" x="1151" y="915" width="377" height="326" rotated="true" frameX="-1" frameY="-4" frameWidth="331" frameHeight="381"/>
+	<SubTexture name="HenchmanOh20004" x="383" y="904" width="379" height="326" rotated="true" frameX="-1" frameY="-2" frameWidth="331" frameHeight="381"/>
+	<SubTexture name="HenchmanOh20005" x="1151" y="915" width="377" height="326" rotated="true" frameX="-1" frameY="-4" frameWidth="331" frameHeight="381"/>
+	<SubTexture name="HenchmanIdle10000" x="1030" y="291" width="314" height="300" rotated="true" frameX="-9" frameY="-48" frameWidth="313" frameHeight="366"/>
+	<SubTexture name="HenchmanIdle10001" x="1347" y="296" width="312" height="300" rotated="true" frameX="-9" frameY="-50" frameWidth="313" frameHeight="366"/>
+	<SubTexture name="HenchmanIdle10002" x="1030" y="291" width="314" height="300" rotated="true" frameX="-9" frameY="-48" frameWidth="313" frameHeight="366"/>
+	<SubTexture name="HenchmanIdle10003" x="1449" y="1" width="316" height="292" rotated="true" frameX="-16" frameY="-46" frameWidth="313" frameHeight="366"/>
+	<SubTexture name="HenchmanIdle10004" x="1768" y="1" width="316" height="292" rotated="true" frameX="-16" frameY="-46" frameWidth="313" frameHeight="366"/>
+	<SubTexture name="HenchmanIdle10005" x="1" y="1" width="365" height="273" rotated="true" frameX="-23" frameY="0" frameWidth="313" frameHeight="366"/>
+	<SubTexture name="HenchmanIdle10006" x="369" y="1" width="365" height="273" rotated="true" frameX="-23" frameY="0" frameWidth="313" frameHeight="366"/>
+	<SubTexture name="HenchmanIdle10007" x="737" y="1" width="353" height="287" rotated="true" frameX="-12" frameY="-12" frameWidth="313" frameHeight="366"/>
+	<SubTexture name="HenchmanIdle10008" x="1093" y="1" width="353" height="287" rotated="true" frameX="-12" frameY="-12" frameWidth="313" frameHeight="366"/>
+	<SubTexture name="HenchmanIdle10009" x="737" y="1" width="353" height="287" rotated="true" frameX="-12" frameY="-12" frameWidth="313" frameHeight="366"/>
+	<SubTexture name="HenchmanIdle10010" x="320" y="277" width="352" height="298" rotated="true" frameX="-6" frameY="-13" frameWidth="313" frameHeight="366"/>
+	<SubTexture name="HenchmanIdle10011" x="675" y="291" width="352" height="298" rotated="true" frameX="-6" frameY="-13" frameWidth="313" frameHeight="366"/>
+	<SubTexture name="HenchmanIdle10012" x="837" y="594" width="345" height="313" rotated="true" frameX="0" frameY="-20" frameWidth="313" frameHeight="366"/>
+	<SubTexture name="HenchmanIdle10013" x="1185" y="599" width="344" height="313" rotated="true" frameX="0" frameY="-21" frameWidth="313" frameHeight="366"/>
+	<SubTexture name="HenchmanOh10000" x="1662" y="296" width="312" height="300" rotated="true" frameX="0" frameY="-4" frameWidth="301" frameHeight="317"/>
+	<SubTexture name="HenchmanOh10001" x="1977" y="296" width="311" height="300" rotated="true" frameX="0" frameY="-5" frameWidth="301" frameHeight="317"/>
+	<SubTexture name="HenchmanOh10002" x="2087" y="1" width="316" height="292" rotated="true" frameX="-7" frameY="0" frameWidth="301" frameHeight="317"/>
+	<SubTexture name="HenchmanOh10003" x="1" y="277" width="316" height="292" rotated="true" frameX="-7" frameY="0" frameWidth="301" frameHeight="317"/>
+	<SubTexture name="HenchmanOh10004" x="2087" y="1" width="316" height="292" rotated="true" frameX="-7" frameY="0" frameWidth="301" frameHeight="317"/>
+	<SubTexture name="HenchmanOh10005" x="1" y="277" width="316" height="292" rotated="true" frameX="-7" frameY="0" frameWidth="301" frameHeight="317"/>
+	<SubTexture name="HenchmanOh10006" x="2087" y="1" width="316" height="292" rotated="true" frameX="-7" frameY="0" frameWidth="301" frameHeight="317"/>
+</TextureAtlas>

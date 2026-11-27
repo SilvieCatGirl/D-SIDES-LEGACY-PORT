@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "fingers",
+			"flipX": false,
+			"indices": [],
+			"name": "Fingers0"
+		},
+		{
+			"offsets": [
+				11,
+				77
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "close fingers",
+			"flipX": false,
+			"indices": [],
+			"name": "Fingers Close"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "palm close",
+			"flipX": false,
+			"indices": [],
+			"name": "palm im gay"
+		},
+		{
+			"offsets": [
+				-17,
+				-77
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "palm",
+			"flipX": false,
+			"indices": [],
+			"name": "Palm Close"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": true,
+	"image": "backgrounds/crunchin/legacy/end/fat",
+	"position": [
+		0,
+		0
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": true,
+	"gameover_confirm_sound": null,
+	"healthicon": "face",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -8355712,
+	"camera_position": [
+		0,
+		0
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 6.1,
+	"scale": 1.5,
+	"_editor_isPlayer": false
+}

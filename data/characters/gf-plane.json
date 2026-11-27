@@ -104,9 +104,138 @@
 			"name": "GFCheer",
 			"indices": [],
 			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				0,
+				-10
+			],
+			"anim": "danceRight-loop",
+			"fps": 20,
+			"name": "GFIdle",
+			"indices": [
+				25,
+				26
+			],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				0,
+				-10
+			],
+			"anim": "danceLeft-loop",
+			"fps": 20,
+			"name": "GFIdle",
+			"indices": [
+				10,
+				11
+			],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				-17,
+				36
+			],
+			"anim": "hey-loop",
+			"fps": 24,
+			"name": "GFCheer",
+			"indices": [
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20
+			],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				1,
+				-20
+			],
+			"anim": "sad-loop",
+			"fps": 24,
+			"name": "GFSad",
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12
+			],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				1,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "fail",
+			"loop": false,
+			"name": "GFMomFail"
+		},
+		{
+			"offsets": [
+				-4,
+				-17
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "mad",
+			"loop": true,
+			"name": "GFMadatBF"
+		},
+		{
+			"offsets": [
+				-3,
+				-11
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "end",
+			"loop": false,
+			"name": "GFEndSong"
 		}
 	],
 	"no_antialiasing": false,
+	"ghosts_enabled": false,
 	"image": "characters/GF/plane",
 	"position": [
 		0,

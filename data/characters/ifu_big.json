@@ -1,0 +1,128 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				435,
+				91
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Down",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				928,
+				162
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Left",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				520,
+				135
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Right",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				616,
+				466
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Up",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				520,
+				135
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "singRIGHT-loop",
+			"flipX": false,
+			"indices": [
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				13
+			],
+			"name": "Right"
+		},
+		{
+			"offsets": [
+				490,
+				185
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "smile",
+			"flipX": false,
+			"indices": [],
+			"name": "Smile"
+		},
+		{
+			"offsets": [
+				486,
+				184
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"flipX": false,
+			"indices": [],
+			"name": "Idle"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/Crunchin/BigIfu",
+	"position": [
+		450,
+		10
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": true,
+	"gameover_confirm_sound": null,
+	"healthicon": "ifu",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -814581,
+	"camera_position": [
+		-1615,
+		-986
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 3.8,
+	"scale": 2,
+	"_editor_isPlayer": false
+}

@@ -1,0 +1,223 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				16,
+				-225
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"flipX": false,
+			"indices": [],
+			"name": "Left0"
+		},
+		{
+			"offsets": [
+				-8,
+				-215
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"flipX": false,
+			"indices": [],
+			"name": "Right0"
+		},
+		{
+			"offsets": [
+				5,
+				-221
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"flipX": false,
+			"indices": [],
+			"name": "Down0"
+		},
+		{
+			"offsets": [
+				-6,
+				-208
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [],
+			"name": "Up0"
+		},
+		{
+			"offsets": [
+				-1,
+				-218
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"flipX": false,
+			"indices": [],
+			"name": "Idle0"
+		},
+		{
+			"offsets": [
+				-1,
+				-218
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "idle-2",
+			"flipX": false,
+			"indices": [],
+			"name": "Idle2"
+		},
+		{
+			"offsets": [
+				-1,
+				-218
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "idle-3",
+			"flipX": false,
+			"indices": [],
+			"name": "Idle3"
+		},
+		{
+			"offsets": [
+				5,
+				-221
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-2",
+			"flipX": false,
+			"indices": [],
+			"name": "Down2"
+		},
+		{
+			"offsets": [
+				5,
+				-221
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-3",
+			"flipX": false,
+			"indices": [],
+			"name": "Down3"
+		},
+		{
+			"offsets": [
+				16,
+				-225
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-2",
+			"flipX": false,
+			"indices": [],
+			"name": "Left2"
+		},
+		{
+			"offsets": [
+				16,
+				-225
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-3",
+			"flipX": false,
+			"indices": [],
+			"name": "Left3"
+		},
+		{
+			"offsets": [
+				-8,
+				-215
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-3",
+			"flipX": false,
+			"indices": [],
+			"name": "Right3"
+		},
+		{
+			"offsets": [
+				-8,
+				-215
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-2",
+			"flipX": false,
+			"indices": [],
+			"name": "Right2"
+		},
+		{
+			"offsets": [
+				-6,
+				-208
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-2",
+			"flipX": false,
+			"indices": [],
+			"name": "Up2"
+		},
+		{
+			"offsets": [
+				-6,
+				-208
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-3",
+			"flipX": false,
+			"indices": [],
+			"name": "Up3"
+		}
+	],
+	"no_antialiasing": true,
+	"ghosts_enabled": false,
+	"image": "characters/roots/S0NIC3",
+	"position": [
+		550,
+		-420
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "deputy",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -8126332,
+	"camera_position": [
+		-94,
+		324
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

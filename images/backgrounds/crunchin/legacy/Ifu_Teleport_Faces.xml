@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Ifu_Teleport_Faces.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Teleport Face 10000" x="5" y="5" width="202" height="202"/>
+	<SubTexture name="Teleport Face 10001" x="5" y="5" width="202" height="202"/>
+	<SubTexture name="Teleport Face 10002" x="5" y="217" width="202" height="202"/>
+	<SubTexture name="Teleport Face 10003" x="5" y="217" width="202" height="202"/>
+	<SubTexture name="Teleport Face 20000" x="5" y="429" width="202" height="202"/>
+	<SubTexture name="Teleport Face 20001" x="5" y="429" width="202" height="202"/>
+	<SubTexture name="Teleport Face 20002" x="5" y="641" width="202" height="202"/>
+	<SubTexture name="Teleport Face 20003" x="5" y="641" width="202" height="202"/>
+	<SubTexture name="Teleport Face 30000" x="217" y="5" width="202" height="202"/>
+	<SubTexture name="Teleport Face 30001" x="217" y="5" width="202" height="202"/>
+	<SubTexture name="Teleport Face 30002" x="217" y="217" width="202" height="202"/>
+	<SubTexture name="Teleport Face 30003" x="217" y="217" width="202" height="202"/>
+	<SubTexture name="Teleport Face 40000" x="217" y="429" width="202" height="202"/>
+	<SubTexture name="Teleport Face 40001" x="217" y="429" width="202" height="202"/>
+	<SubTexture name="Teleport Face 40002" x="217" y="641" width="202" height="202"/>
+	<SubTexture name="Teleport Face 40003" x="217" y="641" width="202" height="202"/>
+	<SubTexture name="Teleport Face 50000" x="429" y="5" width="202" height="202"/>
+	<SubTexture name="Teleport Face 50001" x="429" y="5" width="202" height="202"/>
+	<SubTexture name="Teleport Face 50002" x="429" y="217" width="202" height="202"/>
+	<SubTexture name="Teleport Face 50003" x="429" y="217" width="202" height="202"/>
+</TextureAtlas>

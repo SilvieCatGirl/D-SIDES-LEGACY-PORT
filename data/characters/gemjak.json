@@ -1,0 +1,170 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"flipX": false,
+			"indices": [],
+			"name": "Idle"
+		},
+		{
+			"offsets": [
+				0,
+				-50
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"flipX": false,
+			"indices": [],
+			"name": "Down"
+		},
+		{
+			"offsets": [
+				224,
+				59
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"flipX": false,
+			"indices": [],
+			"name": "Left"
+		},
+		{
+			"offsets": [
+				-182,
+				58
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"flipX": false,
+			"indices": [],
+			"name": "Right"
+		},
+		{
+			"offsets": [
+				108,
+				269
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				0,
+				-50
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 15,
+			"anim": "singDOWN-hold",
+			"flipX": false,
+			"indices": [
+				0,
+				1
+			],
+			"name": "Down"
+		},
+		{
+			"offsets": [
+				224,
+				59
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 14,
+			"anim": "singLEFT-hold",
+			"flipX": false,
+			"indices": [
+				0,
+				1
+			],
+			"name": "Left"
+		},
+		{
+			"offsets": [
+				-182,
+				58
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 15,
+			"anim": "singRIGHT-hold",
+			"flipX": false,
+			"indices": [
+				0,
+				1
+			],
+			"name": "Right"
+		},
+		{
+			"offsets": [
+				108,
+				269
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 15,
+			"anim": "singUP-hold",
+			"flipX": false,
+			"indices": [
+				0,
+				1
+			],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				444,
+				381
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "slash",
+			"flipX": false,
+			"indices": [],
+			"name": "Slash"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/Crunchin/gemjak, characters/Crunchin/GemjakSlash",
+	"position": [
+		0,
+		0
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": true,
+	"gameover_confirm_sound": null,
+	"healthicon": "gem",
+	"gameover_character": null,
+	"vslice_sustains": true,
+	"flip_x": false,
+	"healthbar_colour": -3413761,
+	"camera_position": [
+		-222,
+		-127
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 3.8,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

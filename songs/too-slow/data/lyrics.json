@@ -1,0 +1,13 @@
+{
+    "stuff": [
+        {"lyric": "Oh Sonic!", "timestamp": 425, "color": "0xff82D9FF"},
+        {"lyric": "You scared me!", "timestamp": 440, "color": "0xff82D9FF"},
+        {"lyric": "", "timestamp": 464, "color": "0xff82D9FF"},
+        {"lyric": "*Unintelligible gibberish*", "timestamp": 1622, "color": "0xffFF9717"},
+        {"lyric": "Uh...", "timestamp": 1736, "color": "0xff82D9FF"},
+        {"lyric": "Uh... What?", "timestamp": 1744, "color": "0xff82D9FF","skip":true},
+        {"lyric": "", "timestamp": 1760, "color": "0xff82D9FF"}
+
+
+    ]
+}

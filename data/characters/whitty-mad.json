@@ -1,0 +1,190 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Whitty/WhittyMadIdle",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				143,
+				-80
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Whitty/WhittyMadDown",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				175,
+				-28
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Whitty/WhittyMadLeft",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-5,
+				41
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Whitty/WhittyMadRight",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				60,
+				89
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Whitty/WhittyMadUp",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				60,
+				89
+			],
+			"anim": "singUP-loop",
+			"fps": 22,
+			"name": "Whitty/WhittyMadUp",
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8
+			],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				143,
+				-80
+			],
+			"anim": "singDOWN-loop",
+			"fps": 22,
+			"name": "Whitty/WhittyMadDown",
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8
+			],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				175,
+				-28
+			],
+			"anim": "singLEFT-loop",
+			"fps": 22,
+			"name": "Whitty/WhittyMadLeft",
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8
+			],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				-5,
+				41
+			],
+			"anim": "singRIGHT-loop",
+			"fps": 22,
+			"name": "Whitty/WhittyMadRight",
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8
+			],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				527,
+				249
+			],
+			"indices": [],
+			"fps": 25,
+			"flipX": false,
+			"flipY": false,
+			"anim": "mad",
+			"loop": false,
+			"name": "Whitty/WhittyGlassThrow"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/Whitty_Mad",
+	"position": [
+		-18,
+		-149
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "whitty",
+	"gameover_character": null,
+	"vslice_sustains": true,
+	"flip_x": false,
+	"healthbar_colour": -5308416,
+	"camera_position": [
+		-310,
+		-124
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 4,
+	"scale": 0.9,
+	"_editor_isPlayer": false
+}

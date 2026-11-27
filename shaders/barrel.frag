@@ -1,12 +1,15 @@
 #pragma header
 uniform float dis1;
 uniform float dis2;
+uniform float zoom = 1.0;
 
 vec2 brownConradyDistortion(vec2 uv)
 {
     // positive values of K1 give barrel distortion, negative give pincushion
+
+    float zoomfinal = 1.0 - zoom;
     float r2 = uv.x*uv.x + uv.y*uv.y;
-    uv *= 1.0 + dis1 * r2 + dis2 * r2 * r2;
+    uv *= zoomfinal + dis1 * r2 + dis2 * r2 * r2;
     
     // tangential distortion (due to off center lens elements)
     // is not modeled in this function, but if it was, the terms would go here

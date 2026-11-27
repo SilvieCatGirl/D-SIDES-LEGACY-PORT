@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="grillEnd.png" width="6298" height="6224">
+	<SubTexture name="grillEnd0000" x="4520" y="4695" width="420" height="761" frameX="-122" frameY="-172" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0001" x="5346" y="5458" width="757" height="420" rotated="true" frameX="-122" frameY="-176" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0002" x="5346" y="5458" width="757" height="420" rotated="true" frameX="-122" frameY="-176" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0003" x="5819" y="4594" width="420" height="755" frameX="-122" frameY="-178" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0004" x="5819" y="4594" width="420" height="755" frameX="-122" frameY="-178" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0005" x="2296" y="5083" width="762" height="420" rotated="true" frameX="-122" frameY="-171" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0006" x="5051" y="1537" width="420" height="765" frameX="-122" frameY="-168" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0007" x="5051" y="0" width="420" height="767" frameX="-122" frameY="-166" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0008" x="5051" y="769" width="420" height="766" frameX="-122" frameY="-167" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0009" x="5040" y="2304" width="422" height="764" frameX="-120" frameY="-169" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0010" x="5040" y="2304" width="422" height="764" frameX="-120" frameY="-169" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0011" x="4942" y="4695" width="426" height="761" frameX="-116" frameY="-172" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0012" x="4942" y="4695" width="426" height="761" frameX="-116" frameY="-172" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0013" x="5456" y="3070" width="428" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0014" x="5464" y="2304" width="419" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0015" x="5456" y="3832" width="419" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0016" x="5456" y="3832" width="419" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0017" x="5401" y="4594" width="416" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0018" x="5401" y="4594" width="416" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0019" x="5473" y="1526" width="404" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0020" x="0" y="5506" width="760" height="404" rotated="true" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0021" x="1531" y="5501" width="760" height="398" rotated="true" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0022" x="766" y="5504" width="760" height="372" rotated="true" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0023" x="3824" y="4744" width="348" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0024" x="3060" y="5493" width="760" height="348" rotated="true" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0025" x="2293" y="5505" width="760" height="359" rotated="true" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0026" x="2293" y="5505" width="760" height="359" rotated="true" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0027" x="2293" y="5505" width="760" height="359" rotated="true" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0028" x="3822" y="5506" width="760" height="395" rotated="true" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0029" x="3822" y="5506" width="760" height="395" rotated="true" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0030" x="3822" y="5506" width="760" height="395" rotated="true" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0031" x="4584" y="5458" width="760" height="412" rotated="true" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0032" x="5886" y="0" width="412" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0033" x="5886" y="0" width="412" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0034" x="5861" y="763" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0035" x="5861" y="763" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0036" x="5886" y="1525" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0037" x="5886" y="1525" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0038" x="5886" y="1525" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0039" x="5886" y="1525" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0040" x="5861" y="763" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0041" x="5861" y="763" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0042" x="5861" y="763" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0043" x="5861" y="763" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0044" x="5886" y="1525" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0045" x="5886" y="1525" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0046" x="5886" y="1525" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0047" x="5886" y="1525" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0048" x="5861" y="763" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0049" x="5861" y="763" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0050" x="5861" y="763" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0051" x="5861" y="763" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0052" x="5886" y="1525" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0053" x="5886" y="1525" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0054" x="5886" y="1525" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0055" x="5886" y="1525" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0056" x="5861" y="763" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0057" x="5861" y="763" width="410" height="760" frameX="-114" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0058" x="5473" y="0" width="411" height="761" frameX="-113" frameY="-172" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0059" x="5473" y="0" width="411" height="761" frameX="-113" frameY="-172" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0060" x="5473" y="0" width="411" height="761" frameX="-113" frameY="-172" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0061" x="3060" y="5079" width="762" height="412" rotated="true" frameX="-112" frameY="-171" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0062" x="3060" y="5079" width="762" height="412" rotated="true" frameX="-112" frameY="-171" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0063" x="766" y="5089" width="763" height="413" rotated="true" frameX="-111" frameY="-170" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0064" x="766" y="5089" width="763" height="413" rotated="true" frameX="-111" frameY="-170" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0065" x="5040" y="3070" width="414" height="764" frameX="-110" frameY="-169" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0066" x="4985" y="3836" width="414" height="764" frameX="-110" frameY="-169" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0067" x="5040" y="3070" width="414" height="764" frameX="-110" frameY="-169" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0068" x="4985" y="3836" width="414" height="764" frameX="-110" frameY="-169" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0069" x="5040" y="3070" width="414" height="764" frameX="-110" frameY="-169" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0070" x="4985" y="3836" width="414" height="764" frameX="-110" frameY="-169" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0071" x="0" y="5089" width="764" height="415" rotated="true" frameX="-109" frameY="-169" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0072" x="1531" y="5083" width="763" height="416" rotated="true" frameX="-108" frameY="-170" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0073" x="1531" y="5083" width="763" height="416" rotated="true" frameX="-108" frameY="-170" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0074" x="5877" y="3832" width="417" height="760" frameX="-107" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0075" x="5473" y="763" width="386" height="761" frameX="-107" frameY="-173" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0076" x="5885" y="2287" width="377" height="754" frameX="-116" frameY="-180" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0077" x="5886" y="3043" width="342" height="754" frameX="-119" frameY="-180" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0078" x="0" y="5912" width="750" height="312" rotated="true" frameX="-152" frameY="-185" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0079" x="1734" y="1732" width="777" height="298" rotated="true" frameX="-164" frameY="-158" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0080" x="4699" y="824" width="350" height="817" frameX="-169" frameY="-118" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0081" x="1690" y="4384" width="840" height="364" rotated="true" frameX="-138" frameY="-94" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0082" x="0" y="0" width="379" height="867" frameX="-107" frameY="-67" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0083" x="381" y="0" width="392" height="867" frameX="-80" frameY="-66" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0084" x="775" y="0" width="393" height="867" frameX="-79" frameY="-66" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0085" x="0" y="869" width="867" height="396" rotated="true" frameX="-76" frameY="-66" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0086" x="1170" y="0" width="388" height="865" frameX="-69" frameY="-68" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0087" x="0" y="1267" width="865" height="388" rotated="true" frameX="-69" frameY="-68" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0088" x="1560" y="0" width="392" height="865" frameX="-65" frameY="-68" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0089" x="869" y="869" width="865" height="389" rotated="true" frameX="-68" frameY="-68" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0090" x="869" y="1260" width="865" height="389" rotated="true" frameX="-68" frameY="-68" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0091" x="0" y="1657" width="865" height="387" rotated="true" frameX="-66" frameY="-68" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0092" x="867" y="1651" width="865" height="387" rotated="true" frameX="-66" frameY="-68" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0093" x="1954" y="0" width="389" height="864" frameX="-64" frameY="-69" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0094" x="1954" y="866" width="389" height="864" frameX="-64" frameY="-69" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0095" x="0" y="2046" width="864" height="387" rotated="true" frameX="-66" frameY="-69" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0096" x="866" y="2046" width="864" height="387" rotated="true" frameX="-66" frameY="-69" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0097" x="2345" y="0" width="390" height="864" frameX="-63" frameY="-69" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0098" x="2345" y="866" width="390" height="864" frameX="-63" frameY="-69" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0099" x="1732" y="2040" width="864" height="382" rotated="true" frameX="-61" frameY="-69" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0100" x="0" y="2435" width="864" height="380" rotated="true" frameX="-63" frameY="-69" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0101" x="866" y="2435" width="864" height="380" rotated="true" frameX="-63" frameY="-69" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0102" x="1732" y="2424" width="863" height="382" rotated="true" frameX="-61" frameY="-70" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0103" x="2737" y="0" width="386" height="863" frameX="-57" frameY="-70" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0104" x="2737" y="865" width="382" height="863" frameX="-61" frameY="-70" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0105" x="2737" y="1730" width="386" height="863" frameX="-57" frameY="-70" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0106" x="0" y="2817" width="862" height="383" rotated="true" frameX="-60" frameY="-71" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0107" x="1732" y="2808" width="862" height="387" rotated="true" frameX="-56" frameY="-71" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0108" x="864" y="2817" width="862" height="383" rotated="true" frameX="-60" frameY="-71" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0109" x="3125" y="0" width="387" height="862" frameX="-56" frameY="-71" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0110" x="3125" y="864" width="385" height="860" frameX="-58" frameY="-73" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0111" x="2596" y="2808" width="860" height="389" rotated="true" frameX="-54" frameY="-73" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0112" x="3125" y="1726" width="385" height="860" frameX="-58" frameY="-73" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0113" x="0" y="3202" width="860" height="389" rotated="true" frameX="-54" frameY="-73" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0114" x="1728" y="3197" width="860" height="379" rotated="true" frameX="-64" frameY="-73" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0115" x="3514" y="0" width="393" height="860" frameX="-50" frameY="-73" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0116" x="862" y="3202" width="860" height="376" rotated="true" frameX="-67" frameY="-73" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0117" x="2590" y="3199" width="860" height="390" rotated="true" frameX="-53" frameY="-73" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0118" x="3514" y="862" width="374" height="860" frameX="-69" frameY="-73" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0119" x="3512" y="1724" width="386" height="860" frameX="-57" frameY="-73" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0120" x="3512" y="2586" width="372" height="860" frameX="-71" frameY="-73" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0121" x="0" y="3593" width="860" height="392" rotated="true" frameX="-51" frameY="-73" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0122" x="1724" y="3578" width="860" height="380" rotated="true" frameX="-63" frameY="-73" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0123" x="2590" y="3199" width="860" height="390" rotated="true" frameX="-53" frameY="-73" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0124" x="862" y="3580" width="859" height="388" rotated="true" frameX="-55" frameY="-74" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0125" x="2586" y="3591" width="859" height="394" rotated="true" frameX="-49" frameY="-74" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0126" x="3909" y="0" width="394" height="859" frameX="-49" frameY="-74" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0127" x="3890" y="862" width="390" height="859" frameX="-53" frameY="-74" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0128" x="3900" y="1723" width="390" height="859" frameX="-53" frameY="-74" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0129" x="3900" y="2584" width="396" height="859" frameX="-47" frameY="-74" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0130" x="0" y="3987" width="859" height="396" rotated="true" frameX="-47" frameY="-74" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0131" x="1723" y="3960" width="857" height="391" rotated="true" frameX="-52" frameY="-76" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0132" x="862" y="3970" width="857" height="391" rotated="true" frameX="-52" frameY="-76" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0133" x="2582" y="3987" width="857" height="395" rotated="true" frameX="-48" frameY="-76" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0134" x="3441" y="3987" width="857" height="395" rotated="true" frameX="-48" frameY="-76" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0135" x="4305" y="0" width="392" height="857" frameX="-52" frameY="-76" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0136" x="4300" y="861" width="397" height="854" frameX="-47" frameY="-79" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0137" x="4300" y="1717" width="397" height="854" frameX="-47" frameY="-79" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0138" x="3447" y="3591" width="850" height="374" rotated="true" frameX="-70" frameY="-83" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0139" x="4300" y="2573" width="368" height="845" frameX="-76" frameY="-88" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0140" x="4300" y="3420" width="368" height="845" frameX="-76" frameY="-88" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0141" x="0" y="4385" width="843" height="378" rotated="true" frameX="-83" frameY="-90" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0142" x="845" y="4385" width="843" height="378" rotated="true" frameX="-83" frameY="-90" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0143" x="2532" y="4384" width="837" height="368" rotated="true" frameX="-93" frameY="-96" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0144" x="3371" y="4384" width="831" height="358" rotated="true" frameX="-103" frameY="-102" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0145" x="4699" y="0" width="350" height="822" frameX="-118" frameY="-112" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0146" x="4699" y="1643" width="334" height="807" frameX="-134" frameY="-127" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0147" x="4699" y="2452" width="339" height="791" frameX="-156" frameY="-142" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0148" x="0" y="4765" width="778" height="322" rotated="true" frameX="-173" frameY="-155" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0149" x="4204" y="4695" width="314" height="764" frameX="-193" frameY="-169" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0150" x="2465" y="4754" width="771" height="323" rotated="true" frameX="-184" frameY="-162" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0151" x="1690" y="4754" width="773" height="327" rotated="true" frameX="-180" frameY="-160" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0152" x="780" y="4765" width="777" height="312" rotated="true" frameX="-188" frameY="-156" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0153" x="4204" y="4384" width="779" height="309" rotated="true" frameX="-191" frameY="-154" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0154" x="4204" y="4384" width="779" height="309" rotated="true" frameX="-191" frameY="-154" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0155" x="4670" y="3245" width="308" height="779" frameX="-192" frameY="-154" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0156" x="4670" y="3245" width="308" height="779" frameX="-192" frameY="-154" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0157" x="4670" y="3245" width="308" height="779" frameX="-192" frameY="-154" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0158" x="4670" y="3245" width="308" height="779" frameX="-192" frameY="-154" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0159" x="4670" y="3245" width="308" height="779" frameX="-192" frameY="-154" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0160" x="4670" y="3245" width="308" height="779" frameX="-192" frameY="-154" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0161" x="4670" y="3245" width="308" height="779" frameX="-192" frameY="-154" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0162" x="4670" y="3245" width="308" height="779" frameX="-192" frameY="-154" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0163" x="4670" y="3245" width="308" height="779" frameX="-192" frameY="-154" frameWidth="897" frameHeight="1033"/>
+	<SubTexture name="grillEnd0164" x="4670" y="3245" width="308" height="779" frameX="-192" frameY="-154" frameWidth="897" frameHeight="1033"/>
+</TextureAtlas>

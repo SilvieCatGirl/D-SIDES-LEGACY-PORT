@@ -1,0 +1,67 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				427,
+				259
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "intro",
+			"flipX": false,
+			"indices": [],
+			"name": "idicoverintro"
+		},
+		{
+			"offsets": [
+				218,
+				77
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "outro",
+			"flipX": false,
+			"indices": [],
+			"name": "idicoveroutro"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 16,
+			"anim": "idle",
+			"flipX": false,
+			"indices": [],
+			"name": "idicoverloop"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": true,
+	"image": "backgrounds/crunchin/legacy/idi",
+	"position": [
+		0,
+		0
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": true,
+	"gameover_confirm_sound": null,
+	"healthicon": "ifu",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -814581,
+	"camera_position": [
+		-1673,
+		-559
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 6.1,
+	"scale": 0.666,
+	"_editor_isPlayer": false
+}

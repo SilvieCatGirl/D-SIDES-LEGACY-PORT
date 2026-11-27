@@ -1,73 +1,74 @@
 {
 	"animations": [
 		{
+			"loop": true,
+			"flipY": false,
 			"offsets": [
-				94,
+				96,
 				138
 			],
-			"flipY": false,
-			"loop": true,
-			"fps": 24,
 			"anim": "idle",
-			"flipX": false,
+			"fps": 24,
+			"name": "ZephIdle",
 			"indices": [],
-			"name": "ZephIdle"
+			"flipX": false
 		},
 		{
-			"offsets": [
-				254,
-				-96
-			],
-			"flipY": false,
 			"loop": false,
-			"fps": 24,
+			"flipY": false,
+			"offsets": [
+				269,
+				-78
+			],
 			"anim": "singDOWN",
-			"flipX": false,
+			"fps": 24,
+			"name": "DownAlt",
 			"indices": [],
-			"name": "DownAlt"
+			"flipX": false
 		},
 		{
-			"offsets": [
-				319,
-				183
-			],
-			"flipY": false,
 			"loop": false,
-			"fps": 24,
+			"flipY": false,
+			"offsets": [
+				328,
+				220
+			],
 			"anim": "singLEFT",
-			"flipX": false,
+			"fps": 24,
+			"name": "LeftAlt",
 			"indices": [],
-			"name": "LeftAlt"
+			"flipX": false
 		},
 		{
-			"offsets": [
-				97,
-				122
-			],
-			"flipY": false,
 			"loop": false,
-			"fps": 24,
+			"flipY": false,
+			"offsets": [
+				130,
+				145
+			],
 			"anim": "singRIGHT",
-			"flipX": false,
+			"fps": 24,
+			"name": "RightAlt",
 			"indices": [],
-			"name": "RightAlt"
+			"flipX": false
 		},
 		{
-			"offsets": [
-				83,
-				290
-			],
-			"flipY": false,
 			"loop": false,
-			"fps": 24,
+			"flipY": false,
+			"offsets": [
+				99,
+				306
+			],
 			"anim": "singUP",
-			"flipX": false,
+			"fps": 24,
+			"name": "UpAlt",
 			"indices": [],
-			"name": "UpAlt"
+			"flipX": false
 		}
 	],
 	"no_antialiasing": false,
-	"image": "characters/exe/Zeph/rot",
+	"ghosts_enabled": false,
+	"image": "characters/exe/Zeph/try_harder/rot",
 	"position": [
 		180,
 		169
@@ -82,8 +83,8 @@
 	"flip_x": false,
 	"healthbar_colour": -13552488,
 	"camera_position": [
-		-132,
-		30
+		-234,
+		-234
 	],
 	"gameover_loop_sound": null,
 	"sing_duration": 8,

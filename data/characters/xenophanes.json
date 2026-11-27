@@ -1,0 +1,315 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				480,
+				110
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Idle",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				530,
+				127
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "laugh",
+			"flipX": false,
+			"indices": [],
+			"name": "Laugh"
+		},
+		{
+			"offsets": [
+				554,
+				5
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"flipX": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			],
+			"name": "Down"
+		},
+		{
+			"offsets": [
+				423,
+				30
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"flipX": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			],
+			"name": "Right"
+		},
+		{
+			"offsets": [
+				674,
+				173
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"flipX": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
+			"name": "Left"
+		},
+		{
+			"offsets": [
+				674,
+				173
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-return",
+			"flipX": false,
+			"indices": [
+				14,
+				15,
+				16,
+				17,
+				18,
+				19
+			],
+			"name": "Left"
+		},
+		{
+			"offsets": [
+				423,
+				30
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-return",
+			"flipX": false,
+			"indices": [
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20
+			],
+			"name": "Right"
+		},
+		{
+			"offsets": [
+				434,
+				293
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5
+			],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				434,
+				293
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "singUP-loop",
+			"flipX": false,
+			"indices": [
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				434,
+				293
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-return",
+			"flipX": false,
+			"indices": [
+				15,
+				16,
+				17,
+				18,
+				19,
+				20
+			],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				554,
+				5
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-return",
+			"flipX": false,
+			"indices": [
+				15,
+				16,
+				17,
+				18,
+				19,
+				20
+			],
+			"name": "Down"
+		},
+		{
+			"offsets": [
+				476,
+				-68
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "idle-alt",
+			"flipX": false,
+			"indices": [],
+			"name": "FakeIdle"
+		},
+		{
+			"offsets": [
+				475,
+				-58
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "turn",
+			"flipX": false,
+			"indices": [],
+			"name": "Turn"
+		},
+		{
+			"offsets": [
+				490,
+				172
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "jumpscare",
+			"flipX": false,
+			"indices": [],
+			"name": "JumpscareBody"
+		},
+		{
+			"offsets": [
+				693,
+				153
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "dialogue",
+			"flipX": false,
+			"indices": [],
+			"name": "Dialogue"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/exe/xenophanes",
+	"position": [
+		410,
+		100
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "dxeno",
+	"gameover_character": null,
+	"vslice_sustains": true,
+	"flip_x": false,
+	"healthbar_colour": -6469428,
+	"camera_position": [
+		-948,
+		-262
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

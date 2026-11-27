@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="pixel-gf.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="gf idle0000" x="32" y="32" width="124" height="139" frameX="-4" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0001" x="32" y="32" width="124" height="139" frameX="-4" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0002" x="188" y="32" width="120" height="137" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0003" x="188" y="32" width="120" height="137" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0004" x="340" y="32" width="124" height="143" frameX="-2" frameY="-4" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0005" x="340" y="32" width="124" height="143" frameX="-2" frameY="-4" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0006" x="496" y="32" width="136" height="156" frameX="0" frameY="-5" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0007" x="496" y="32" width="136" height="156" frameX="0" frameY="-5" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0008" x="664" y="32" width="120" height="138" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0009" x="664" y="32" width="120" height="138" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0010" x="664" y="32" width="120" height="138" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0011" x="664" y="32" width="120" height="138" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0012" x="664" y="32" width="120" height="138" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0013" x="664" y="32" width="120" height="138" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0014" x="664" y="32" width="120" height="138" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0015" x="816" y="32" width="131" height="154" frameX="0" frameY="0" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0016" x="816" y="32" width="131" height="154" frameX="0" frameY="0" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0017" x="32" y="220" width="136" height="151" frameX="0" frameY="0" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0018" x="32" y="220" width="136" height="151" frameX="0" frameY="0" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0019" x="200" y="220" width="127" height="146" frameX="-1" frameY="-4" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0020" x="200" y="220" width="127" height="146" frameX="-1" frameY="-4" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0021" x="359" y="220" width="121" height="145" frameX="-5" frameY="-5" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0022" x="359" y="220" width="121" height="145" frameX="-5" frameY="-5" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0023" x="664" y="32" width="120" height="138" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0024" x="664" y="32" width="120" height="138" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0025" x="664" y="32" width="120" height="138" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0026" x="664" y="32" width="120" height="138" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0027" x="664" y="32" width="120" height="138" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0028" x="664" y="32" width="120" height="138" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+	<SubTexture name="gf idle0029" x="664" y="32" width="120" height="138" frameX="-5" frameY="-7" frameWidth="136" frameHeight="161"/>
+</TextureAtlas>

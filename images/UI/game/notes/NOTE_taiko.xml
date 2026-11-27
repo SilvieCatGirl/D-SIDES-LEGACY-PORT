@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Tex-Packer-EX v0.7.2 https://kitzsh.github.io/tex-packer-ex
+-->
+<TextureAtlas imagePath="NOTE_taiko" width="737" height="699">
+  <SubTexture name="arrow static down0000" x="175" y="371"  width="159" height="157" frameX="-0" frameY="-0" frameWidth="160" frameHeight="157"/>
+  <SubTexture name="arrow static left0000" x="344" y="371"  width="159" height="157" frameX="-0" frameY="-0" frameWidth="160" frameHeight="157"/>
+  <SubTexture name="arrow static right0000" x="5" y="365"  width="160" height="157" frameX="-0" frameY="-0" frameWidth="160" frameHeight="157"/>
+  <SubTexture name="arrow static up0000" x="367" y="188" width="157" height="159" rotated="true"  frameX="-0" frameY="-0" frameWidth="160" frameHeight="157"/>
+  <SubTexture name="blue hold end0000" x="678" y="524"  width="50" height="64" frameX="-0" frameY="-0" frameWidth="50" frameHeight="64"/>
+  <SubTexture name="blue hold piece0000" x="682" y="343"  width="50" height="44" frameX="-0" frameY="-0" frameWidth="50" frameHeight="44"/>
+  <SubTexture name="down0000" x="170" y="538"  width="155" height="156" frameX="-0" frameY="-1" frameWidth="155" frameHeight="157"/>
+  <SubTexture name="down confirm0000" x="5" y="186"  width="173" height="169" frameX="-0" frameY="-0" frameWidth="173" frameHeight="170"/>
+  <SubTexture name="down press0000" x="368" y="5" width="157" height="159" rotated="true"  frameX="-0" frameY="-0" frameWidth="160" frameHeight="157"/>
+  <SubTexture name="up0000" x="335" y="538"  width="155" height="156" frameX="-0" frameY="-1" frameWidth="155" frameHeight="157"/>
+  <SubTexture name="left confirm0000" x="5" y="5"  width="174" height="171" frameX="-0" frameY="-0" frameWidth="174" frameHeight="171"/>
+  <SubTexture name="left press0000" x="513" y="357"  width="159" height="157" frameX="-0" frameY="-0" frameWidth="160" frameHeight="157"/>
+  <SubTexture name="left0000" x="5" y="532"  width="155" height="157" frameX="-0" frameY="-0" frameWidth="155" frameHeight="157"/>
+  <SubTexture name="red hold end0000" x="678" y="598"  width="50" height="64" frameX="-0" frameY="-0" frameWidth="50" frameHeight="64"/>
+  <SubTexture name="red hold piece0000" x="682" y="397"  width="50" height="44" frameX="-0" frameY="-0" frameWidth="50" frameHeight="44"/>
+  <SubTexture name="right0000" x="513" y="524"  width="155" height="157" frameX="-0" frameY="-0" frameWidth="155" frameHeight="157"/>
+  <SubTexture name="right confirm0000" x="189" y="5" width="169" height="173" rotated="true"  frameX="-0" frameY="-0" frameWidth="173" frameHeight="170"/>
+  <SubTexture name="right press0000" x="534" y="174" width="157" height="159" rotated="true"  frameX="-0" frameY="-0" frameWidth="160" frameHeight="157"/>
+  <SubTexture name="up confirm0000" x="188" y="188" width="169" height="173" rotated="true"  frameX="-0" frameY="-0" frameWidth="173" frameHeight="170"/>
+  <SubTexture name="up press0000" x="535" y="5" width="157" height="159" rotated="true"  frameX="-0" frameY="-0" frameWidth="160" frameHeight="157"/>
+</TextureAtlas>

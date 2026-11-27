@@ -148,7 +148,7 @@
 	"image": "characters/and/new_d_bf",
 	"position": [
 		0,
-		350
+		300
 	],
 	"healthicon": "bfshit",
 	"flip_x": true,

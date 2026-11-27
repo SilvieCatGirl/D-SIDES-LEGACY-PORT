@@ -86,7 +86,7 @@ void main()
     }
 
     vec3 hueShifted = vec3(rgbP.x + m, rgbP.y + m, rgbP.z + m);
-    vec3 finalColor = mix(outCol.rgb, hueShifted, clamp(hueBlend, 0.0, 1.0));
+    vec3 finalColor = mix(outCol.rgb, hueShifted, hueBlend);
 
     gl_FragColor = vec4(finalColor, outCol.a);
 

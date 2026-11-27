@@ -1,0 +1,200 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-2,
+				20
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"flipX": false,
+			"indices": [],
+			"name": "bf idle"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				10,
+				27
+			],
+			"anim": "firstDeath",
+			"fps": 24,
+			"name": "bf dies",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				-9,
+				45
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "deathConfirm",
+			"flipX": false,
+			"indices": [],
+			"name": "bf death confirm"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-14,
+				13
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "bf down miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-14,
+				12
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "bf down0",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-6,
+				19
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "bf left0",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-16,
+				25
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "bf right0",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-12,
+				34
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "bf up0",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-5,
+				19
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "bf left miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-21,
+				11
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "bf right miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-4,
+				39
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "bf up miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				-21,
+				27
+			],
+			"anim": "deathLoop",
+			"fps": 24,
+			"name": "bf death loop",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				5,
+				5,
+				5,
+				5,
+				5,
+				5,
+				5,
+				5,
+				5
+			],
+			"flipX": false
+		}
+	],
+	"no_antialiasing": true,
+	"ghosts_enabled": true,
+	"image": "characters/Troubleshootin/bf-troubleshoot",
+	"position": [
+		-60,
+		250
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": true,
+	"gameover_confirm_sound": "tr_confirm",
+	"healthicon": "virusbf",
+	"gameover_character": "bf-troubleshoot",
+	"vslice_sustains": false,
+	"flip_x": true,
+	"healthbar_colour": -2336028,
+	"camera_position": [
+		-45,
+		48
+	],
+	"gameover_loop_sound": "tr_loop",
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

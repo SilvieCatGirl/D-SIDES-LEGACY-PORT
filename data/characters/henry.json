@@ -1,0 +1,171 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"flipX": false,
+			"indices": [],
+			"name": "henryidle"
+		},
+		{
+			"offsets": [
+				-116,
+				-118
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"flipX": false,
+			"indices": [],
+			"name": "henrydown"
+		},
+		{
+			"offsets": [
+				273,
+				-49
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"flipX": false,
+			"indices": [],
+			"name": "henryleft"
+		},
+		{
+			"offsets": [
+				-118,
+				6
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"flipX": false,
+			"indices": [],
+			"name": "henryright"
+		},
+		{
+			"offsets": [
+				6,
+				59
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [],
+			"name": "henryup"
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				21,
+				-14
+			],
+			"anim": "idle-intro",
+			"fps": 24,
+			"name": "henryintroidle",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				395,
+				402
+			],
+			"anim": "intro",
+			"fps": 24,
+			"name": "henryintro",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				24,
+				-20
+			],
+			"anim": "gameover",
+			"fps": 24,
+			"name": "henrygameover",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				5,
+				26
+			],
+			"anim": "outro",
+			"fps": 24,
+			"name": "henryoutro",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				-27,
+				-14
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "teaching",
+			"loop": false,
+			"name": "henryteaching"
+		},
+		{
+			"offsets": [
+				-6,
+				5
+			],
+			"indices": [],
+			"fps": 23,
+			"flipX": false,
+			"flipY": false,
+			"anim": "dance",
+			"loop": true,
+			"name": "henrydistractiondance"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/Stickmin/Henry",
+	"position": [
+		-120,
+		-20
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "henry",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -2174,
+	"camera_position": [
+		-788,
+		-251
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

@@ -5,6 +5,9 @@
     "sex": "Female",
     "charScale": 0.18,
     "cData": [
+	    {"dir": "mom/concepts/", "path": "final", "desc": "MM Revamp Sketch by EllisBros", "scale": 0.55},
+		{"dir": "mom/concepts/", "path": "djs", "desc": "DJ Henchmen Designs by EllisBros", "scale": 0.80},
+		{"dir": "mom/concepts/", "path": "laugh", "desc": "Satin Panties Event Concept by Marco Antonio", "scale": 0.55},
         {"dir": "mom/concepts/", "path": "concept1", "desc": "Original MM design by DastardlyDeacon", "scale": 0.55},
         {"dir": "mom/concepts/", "path": "stage", "desc": "Original Week 4 concept by DastardlyDeacon", "scale": 0.325},
         {"dir": "mom/concepts/", "path": "oldart", "desc": "Old MM Key Art by EllisBros", "scale": 0.140},

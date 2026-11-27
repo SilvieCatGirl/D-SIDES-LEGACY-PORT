@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="NTB_shit2.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Close0000" x="39" y="0" width="34" height="33" frameX="0" frameY="-2" frameWidth="34" frameHeight="35"/>
+	<SubTexture name="Close0001" x="39" y="0" width="34" height="33" frameX="0" frameY="-2" frameWidth="34" frameHeight="35"/>
+	<SubTexture name="Close0002" x="78" y="0" width="34" height="33" frameX="0" frameY="-2" frameWidth="34" frameHeight="35"/>
+	<SubTexture name="Close0003" x="78" y="0" width="34" height="33" frameX="0" frameY="-2" frameWidth="34" frameHeight="35"/>
+	<SubTexture name="Close0004" x="39" y="38" width="34" height="33" frameX="0" frameY="0" frameWidth="34" frameHeight="35"/>
+	<SubTexture name="Close0005" x="39" y="38" width="34" height="33" frameX="0" frameY="0" frameWidth="34" frameHeight="35"/>
+	<SubTexture name="Intro0000" x="0" y="0" width="34" height="34" frameX="0" frameY="-3" frameWidth="34" frameHeight="37"/>
+	<SubTexture name="Intro0001" x="0" y="0" width="34" height="34" frameX="0" frameY="-3" frameWidth="34" frameHeight="37"/>
+	<SubTexture name="Intro0002" x="0" y="39" width="34" height="33" frameX="0" frameY="0" frameWidth="34" frameHeight="37"/>
+	<SubTexture name="Intro0003" x="0" y="39" width="34" height="33" frameX="0" frameY="0" frameWidth="34" frameHeight="37"/>
+	<SubTexture name="Intro0004" x="78" y="38" width="34" height="33" frameX="0" frameY="0" frameWidth="34" frameHeight="37"/>
+	<SubTexture name="Intro0005" x="78" y="38" width="34" height="33" frameX="0" frameY="0" frameWidth="34" frameHeight="37"/>
+	<SubTexture name="Loop10000" x="39" y="76" width="34" height="33"/>
+	<SubTexture name="Loop10001" x="39" y="76" width="34" height="33"/>
+	<SubTexture name="Loop10002" x="0" y="77" width="34" height="33"/>
+	<SubTexture name="Loop10003" x="0" y="77" width="34" height="33"/>
+	<SubTexture name="Loop10004" x="78" y="76" width="34" height="33"/>
+	<SubTexture name="Loop10005" x="78" y="76" width="34" height="33"/>
+	<SubTexture name="Loop20000" x="39" y="114" width="34" height="33"/>
+	<SubTexture name="Loop20001" x="39" y="114" width="34" height="33"/>
+	<SubTexture name="Loop20002" x="0" y="115" width="34" height="33"/>
+	<SubTexture name="Loop20003" x="0" y="115" width="34" height="33"/>
+	<SubTexture name="Loop20004" x="78" y="114" width="34" height="33"/>
+	<SubTexture name="Loop20005" x="78" y="114" width="34" height="33"/>
+	<SubTexture name="Loop40000" x="39" y="152" width="34" height="33"/>
+	<SubTexture name="Loop40001" x="39" y="152" width="34" height="33"/>
+	<SubTexture name="Loop40002" x="0" y="153" width="34" height="33"/>
+	<SubTexture name="Loop40003" x="0" y="153" width="34" height="33"/>
+	<SubTexture name="Loop40004" x="78" y="152" width="34" height="33"/>
+	<SubTexture name="Loop40005" x="78" y="152" width="34" height="33"/>
+</TextureAtlas>

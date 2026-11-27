@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<TextureAtlas imagePath="beach.png" width="3010" height="5395">
-	<SubTexture name="whittyfloor" x="5" y="5" width="3000" height="1708" frameX="-0" frameY="-0" frameWidth="3000" frameHeight="1708"/>
-	<SubTexture name="whittysand" x="5" y="3431" width="3000" height="1231" frameX="-0" frameY="-477" frameWidth="3000" frameHeight="1708"/>
-	<SubTexture name="whittysky" x="5" y="1718" width="3000" height="1708" frameX="-0" frameY="-0" frameWidth="3000" frameHeight="1708"/>
-	<SubTexture name="whittyumbrella" x="5" y="4667" width="3000" height="723" frameX="-0" frameY="-498" frameWidth="3000" frameHeight="1708"/>
+<!--
+Created with Tex-Packer-EX v0.7.2 https://kitzsh.github.io/tex-packer-ex
+-->
+<TextureAtlas imagePath="splashes" width="3010" height="7434">
+  <SubTexture name="whittysky" x="5" y="5"  width="3000" height="1708" frameX="-0" frameY="-0" frameWidth="3000" frameHeight="1708"/>
+  <SubTexture name="sun" x="5" y="6877"  width="569" height="552" frameX="-0" frameY="-0" frameWidth="569" frameHeight="552"/>
+  <SubTexture name="whittyfloor" x="5" y="1723"  width="3000" height="1708" frameX="-0" frameY="-0" frameWidth="3000" frameHeight="1708"/>
+  <SubTexture name="whittysand" x="5" y="3441"  width="3000" height="1708" frameX="-0" frameY="-0" frameWidth="3000" frameHeight="1708"/>
+  <SubTexture name="whittyumbrella" x="5" y="5159"  width="3000" height="1708" frameX="-0" frameY="-0" frameWidth="3000" frameHeight="1708"/>
 </TextureAtlas>

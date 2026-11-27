@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="legacy_animated_assets.png" width="1848" height="2100">
+	<SubTexture name="Toast Pop Out0000" x="893" y="678" width="226" height="200" frameX="-5" frameY="-140" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0001" x="893" y="678" width="226" height="200" frameX="-5" frameY="-140" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0002" x="893" y="678" width="226" height="200" frameX="-5" frameY="-140" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0003" x="893" y="678" width="226" height="200" frameX="-5" frameY="-140" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0004" x="1383" y="977" width="218" height="298" frameX="-9" frameY="-43" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0005" x="1383" y="977" width="218" height="298" frameX="-9" frameY="-43" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0006" x="1383" y="332" width="230" height="323" frameX="-3" frameY="-17" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0007" x="1383" y="332" width="230" height="323" frameX="-3" frameY="-17" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0008" x="1616" y="332" width="226" height="326" frameX="-5" frameY="-14" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0009" x="1616" y="332" width="226" height="326" frameX="-5" frameY="-14" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0010" x="1383" y="658" width="226" height="316" frameX="-5" frameY="-24" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0011" x="1383" y="658" width="226" height="316" frameX="-5" frameY="-24" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0012" x="1310" y="1656" width="226" height="246" frameX="-5" frameY="-94" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0013" x="1310" y="1656" width="226" height="246" frameX="-5" frameY="-94" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0014" x="1612" y="661" width="226" height="255" frameX="-5" frameY="-85" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0015" x="1612" y="661" width="226" height="255" frameX="-5" frameY="-85" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="Toast Pop Out0016" x="1612" y="919" width="226" height="254" frameX="-5" frameY="-86" frameWidth="242" frameHeight="348"/>
+	<SubTexture name="BonzoImp0000" x="1" y="779" width="411" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0001" x="1" y="779" width="411" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0002" x="1" y="779" width="411" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0003" x="1" y="779" width="411" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0004" x="1" y="779" width="411" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0005" x="1" y="1671" width="418" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0006" x="1" y="1671" width="418" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0007" x="1" y="1671" width="418" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0008" x="1" y="1671" width="418" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0009" x="1" y="1671" width="418" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0010" x="1383" y="1" width="464" height="328" frameX="-0" frameY="-111" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0011" x="1383" y="1" width="464" height="328" frameX="-0" frameY="-111" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0012" x="1383" y="1" width="464" height="328" frameX="-0" frameY="-111" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0013" x="1383" y="1" width="464" height="328" frameX="-0" frameY="-111" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0014" x="1383" y="1" width="464" height="328" frameX="-0" frameY="-111" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0015" x="911" y="1" width="469" height="337" frameX="-5" frameY="-106" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0016" x="911" y="1" width="469" height="337" frameX="-5" frameY="-106" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0017" x="911" y="1" width="469" height="337" frameX="-5" frameY="-106" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0018" x="911" y="1" width="469" height="337" frameX="-5" frameY="-106" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="BonzoImp0019" x="911" y="1" width="469" height="337" frameX="-5" frameY="-106" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0000" x="1" y="1225" width="411" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0001" x="1" y="1225" width="411" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0002" x="1" y="1225" width="411" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0003" x="1" y="1225" width="411" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0004" x="1" y="1225" width="411" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0005" x="422" y="1663" width="418" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0006" x="422" y="1663" width="418" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0007" x="422" y="1663" width="418" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0008" x="422" y="1663" width="418" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0009" x="422" y="1663" width="418" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0010" x="1310" y="1314" width="464" height="339" frameX="-0" frameY="-100" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0011" x="1310" y="1314" width="464" height="339" frameX="-0" frameY="-100" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0012" x="1310" y="1314" width="464" height="339" frameX="-0" frameY="-100" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0013" x="1310" y="1314" width="464" height="339" frameX="-0" frameY="-100" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0014" x="1310" y="1314" width="464" height="339" frameX="-0" frameY="-100" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0015" x="415" y="883" width="469" height="346" frameX="-5" frameY="-97" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0016" x="415" y="883" width="469" height="346" frameX="-5" frameY="-97" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0017" x="415" y="883" width="469" height="346" frameX="-5" frameY="-97" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0018" x="415" y="883" width="469" height="346" frameX="-5" frameY="-97" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ClippyImp0019" x="415" y="883" width="469" height="346" frameX="-5" frameY="-97" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0000" x="476" y="437" width="414" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0001" x="476" y="437" width="414" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0002" x="476" y="437" width="414" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0003" x="476" y="437" width="414" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0004" x="476" y="437" width="414" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0005" x="415" y="1232" width="425" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0006" x="415" y="1232" width="425" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0007" x="415" y="1232" width="425" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0008" x="415" y="1232" width="425" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0009" x="415" y="1232" width="425" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0010" x="843" y="1314" width="464" height="413" frameX="-0" frameY="-26" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0011" x="843" y="1314" width="464" height="413" frameX="-0" frameY="-26" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0012" x="843" y="1314" width="464" height="413" frameX="-0" frameY="-26" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0013" x="843" y="1314" width="464" height="413" frameX="-0" frameY="-26" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0014" x="843" y="1314" width="464" height="413" frameX="-0" frameY="-26" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0015" x="439" y="1" width="469" height="433" frameX="-5" frameY="-10" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0016" x="439" y="1" width="469" height="433" frameX="-5" frameY="-10" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0017" x="439" y="1" width="469" height="433" frameX="-5" frameY="-10" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0018" x="439" y="1" width="469" height="433" frameX="-5" frameY="-10" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="ForeverImp0019" x="439" y="1" width="469" height="433" frameX="-5" frameY="-10" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0000" x="1" y="1" width="435" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0001" x="1" y="1" width="435" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0002" x="1" y="1" width="435" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0003" x="1" y="1" width="435" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0004" x="1" y="1" width="435" height="443" frameX="-36" frameY="-0" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0005" x="887" y="883" width="443" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0006" x="887" y="883" width="443" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0007" x="887" y="883" width="443" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0008" x="887" y="883" width="443" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0009" x="887" y="883" width="443" height="428" frameX="-28" frameY="-17" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0010" x="1" y="447" width="472" height="329" frameX="-0" frameY="-110" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0011" x="1" y="447" width="472" height="329" frameX="-0" frameY="-110" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0012" x="1" y="447" width="472" height="329" frameX="-0" frameY="-110" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0013" x="1" y="447" width="472" height="329" frameX="-0" frameY="-110" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0014" x="1" y="447" width="472" height="329" frameX="-0" frameY="-110" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0015" x="911" y="341" width="469" height="334" frameX="-5" frameY="-109" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0016" x="911" y="341" width="469" height="334" frameX="-5" frameY="-109" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0017" x="911" y="341" width="469" height="334" frameX="-5" frameY="-109" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0018" x="911" y="341" width="469" height="334" frameX="-5" frameY="-109" frameWidth="475" frameHeight="446"/>
+	<SubTexture name="NyanImp0019" x="911" y="341" width="469" height="334" frameX="-5" frameY="-109" frameWidth="475" frameHeight="446"/>
+</TextureAtlas>
