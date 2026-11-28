@@ -23,13 +23,14 @@ function onCreatePost() {
 	add(noteWarning);
 
 	warning = new FlxSprite().setFrames(Paths.getSparrowAtlas('UI/game/NoteWarnings'));
-	warning.animation.addByPrefix(char, char, 24, true);
+	warning.animation.addByPrefix(char, '${char}0', 24, true);
 	warning.animation.play(char);
 
 	decoyNote = new FlxSprite().setFrames(Paths.getSparrowAtlas('UI/game/notes/' + note));
 	decoyNote.animation.addByPrefix('idle', 'green', 24, true);
 	decoyNote.animation.play('idle');
 	decoyNote.setPosition((warning.width - decoyNote.width) / 2, warning.y);
+	if(char == 'hank2') decoyNote.x -= 45;
 	decoyNote.y += 100;
 	decoyNote.alpha = 0;
 	noteWarning.add(decoyNote);
@@ -48,8 +49,12 @@ function getChar() {
 			fuck = 'mitee';
 		case 'accelerant':
 			fuck = 'hank';
+		case 'lockjaw':
+			fuck = 'hank2';
 		case 'try harder':
 			fuck = 'mighty';
+		case 'too slow':
+			fuck = 'xeno';
 		default:
 			fuck = 'pico';
 	}
@@ -62,12 +67,16 @@ function getNote() {
 	switch (char) {
 		case 'hank':
 			fuck = 'accel/NOTE_assets';
+		case 'hank2':
+			fuck = 'axe/NOTE_assets';
 		case 'mitee':
 			fuck = 'gum/NOTE_assets';
 		case 'pico':
 			fuck = 'bullet/NOTE_assets';
 		case 'mighty':
 			fuck = 'ice/NOTE_assets';
+		case 'xeno':
+			fuck = 'egg/NOTE_assets';
 	}
 
 	return fuck;
@@ -77,10 +86,14 @@ function getDelay() {
 	var del = 0;
 
 	switch (char) {
+		case 'hank2':
+			del = 10;
 		case 'mighty':
 			del = 26;
 		case 'mitee':
 			del = 15;
+		case 'xeno':
+			del = 57;
 		default:
 			del = 0;
 	}

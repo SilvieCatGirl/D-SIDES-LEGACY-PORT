@@ -28,8 +28,6 @@ function makeScreen(anim:String)
 }
 
 function onLoad() {
-	camGame.bgColor = 0xFF5F5F5F;
-
 	var bg = new Bopper(-620, 60);
 	bg.loadAtlas('backgrounds/zanta/bg');
 	bg.addAnimByPrefix('idle', 'zantabg', 30, true);
@@ -104,6 +102,9 @@ function onLoad() {
 }
 
 function onCreatePost() {
+	modManager.setValue("opponentSwap", 1, 1);
+	modManager.setValue("opponentSwap", 1, 0);
+
 	if (doIntro) {
 		camGame.visible = false;
 		camHUD.alpha = 0;

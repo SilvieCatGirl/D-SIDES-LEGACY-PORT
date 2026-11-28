@@ -7,12 +7,12 @@ var canInput = false;
 function onLoad() {
 	banner = new FlxSprite().loadGraphic(Paths.image("backgrounds/zanta/thumb"));
 	banner.camera = CameraUtil.lastCamera;
-	banner.setScale(0.5, 0.5);
+	banner.scale.set(0.5, 0.5);
 	banner.screenCenter();
 
 	logo = new FlxSprite().loadGraphic(Paths.image('backgrounds/zanta/icon'));
 	logo.camera = CameraUtil.lastCamera;
-	logo.setScale(0.5, 0.5);
+	logo.scale.set(0.5, 0.5);
 	logo.screenCenter();
 
 	banner.visible = logo.visible = false;

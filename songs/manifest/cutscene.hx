@@ -22,7 +22,7 @@ function onCreatePost() {
 	cream = new FlxSprite(700, -60).loadFromSheet('backgrounds/dusk/dusk', 'skycreampng');
 	cream.scale.set(0.9, 0.9);
 
-	uber = new Bopper(1200, 196);
+	uber = new Bopper(1250, 226);
 	uber.loadAtlas('backgrounds/dusk/uberkid');
 	uber.addAnimByPrefix('idle', 'uberkid', 22, true);
 	uber.playAnim('idle');
@@ -30,8 +30,8 @@ function onCreatePost() {
 	add(sky);
 	add(back);
 	add(floor);
-	add(uber);
 	add(cream);
+	add(uber);
 
 	black = new FlxSprite(-2000, -1700).makeGraphic(1280 * 4, 720 * 4, FlxColor.BLACK);
 	black.scrollFactor.set();

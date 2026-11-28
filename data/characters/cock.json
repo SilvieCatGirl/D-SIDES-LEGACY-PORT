@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				3,
+				-9
+			],
+			"anim": "danceLeft",
+			"fps": 24,
+			"name": "left",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				1,
+				-9
+			],
+			"anim": "danceRight",
+			"fps": 24,
+			"name": "right",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				1,
+				-12
+			],
+			"anim": "sad",
+			"fps": 24,
+			"name": "miss",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				4,
+				-10
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "hey",
+			"loop": false,
+			"name": "cheer"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/GF/cock",
+	"position": [
+		200,
+		-70
+	],
+	"dance_every": 1,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "gf",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -5963699,
+	"camera_position": [
+		-113,
+		-8
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 4,
+	"scale": 0.5,
+	"_editor_isPlayer": false
+}

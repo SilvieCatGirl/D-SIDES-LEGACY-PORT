@@ -43,7 +43,7 @@ function onLoad()
 	bgIfu.animation.addByPrefix('idle', 'Background Face', 24, true);
 	bgIfu.animation.addByPrefix('tele', 'Tele', 24, false);
 	bgIfu.animation.play('idle');
-	bgIfu.setScale(0.66,0.66);
+	bgIfu.scale.set(0.66,0.66);
 	bgIfu.scrollFactor.set(0.11,0.11);
 	bgIfu.centerOnObject(ifuCore);
 	bgIfu.y += 110;
@@ -79,7 +79,7 @@ function onLoad()
 		idi_small.addAnimByPrefix("idi", 'idismallfull', 16, false);
 		idi_small.playAnim('idi');
 		idi_small.alpha = 0;
-		idi_small.setScale(1.6, 1.6);
+		idi_small.scale.set(1.6, 1.6);
 		idi_small.scrollFactor.set(0.4,0.4);
 		add(idi_small);	
 	}
@@ -169,7 +169,7 @@ function onLoad()
 			face.ID = i;
 			teleporters.push(face);
 
-			face.setScale(sizes[i - 1], sizes[i - 1]);
+			face.scale.set(sizes[i - 1], sizes[i - 1]);
 			face.centerOnObject(bgIfu);
 			face.x += offsets[i - 1][0] * spread;
 			face.y += offsets[i - 1][1] * spread;
@@ -194,7 +194,7 @@ function onLoad()
 		idi_medium.setPosition(-1200, -450);
 		idi_medium.addAnimByPrefix("idi", 'idimeidumfull', 24, false);
 		idi_medium.playAnim('idi');
-		idi_medium.setScale(1.4, 1.4);
+		idi_medium.scale.set(1.4, 1.4);
 		idi_medium.scrollFactor.set(0.58,0.58);
 		idi_medium.alpha = 0;
 
@@ -216,7 +216,7 @@ function onLoad()
 		for(i in [idi_big, idi_big2, idi_big3]){
 			i.addAnimByPrefix("idi", 'idibig' + i.ID, 16, false);
 			i.playAnim('idi');
-			i.setScale(0.8, 0.8);
+			i.scale.set(0.8, 0.8);
 			i.zIndex = 100;
 			i.scrollFactor.set();
 			i.alpha = 0;
@@ -234,7 +234,7 @@ function onLoad()
 	if(!ClientPrefs.lowQuality)	add(idi_medium);
 
 	platform = new FlxSprite().loadGraphic(Paths.image('backgrounds/crunchin/legacy/platform'));
-	platform.setScale(1.2,1.2);
+	platform.scale.set(1.2,1.2);
 	platform.zIndex = 1;
 	add(platform);
 	boyfriendGroup.zIndex = 2;
@@ -264,7 +264,7 @@ function onLoad()
 	dress.frames = Paths.getSparrowAtlas('backgrounds/crunchin/legacy/end/fat');
 	dress.animation.addByPrefix('idle', 'Dress', 24, true);
 	dress.animation.play('idle');
-	dress.setScale(scale,scale);
+	dress.scale.set(scale,scale);
 
 	// palm = new FlxSprite(fatty.x + 850, fatty.y + 340);
 	palm = new Character(fatty.x + 880, fatty.y + 390, 'fingers');
@@ -333,7 +333,6 @@ var cutscene:FunkinVideoSprite;
 
 function onCreatePost()
 {
-	initScript('data/scripts/achievements/Misc');
 	initScript('data/scripts/crunchin_hud');
 
 	gfGroup.scrollFactor.set(0.4, 0.4);

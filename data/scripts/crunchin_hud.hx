@@ -3,14 +3,13 @@ function onLoad() {
 	introSoundsSuffix = '-crunchin';
 	countdownPrefix = 'backgrounds/crunchin/hud/countdown/';
 	playHUD.ratingPrefix = 'backgrounds/crunchin/hud/ratings/';
-    playHUD.comboPrefix = 'backgrounds/crunchin/hud/combo/';
 
 	black_bg = new FlxSprite().makeGraphic(FlxG.width * 1.1, FlxG.height * 1.1, FlxColor.BLACK);
 	black_bg.camera = camOther;
 	black_bg.alpha = 0;
 	add(black_bg);
 
-	die = new FlxSprite().loadGraphic(Paths.image('backgrounds/crunchin/hud/crunchin_game_over' + (!getOption("Jumpscares") ? '_noscary' : '')));
+	die = new FlxSprite().loadGraphic(Paths.image('backgrounds/crunchin/hud/crunchin_game_over'));
 	die.camera = camOther;
 	die.scale.set(0.5, 0.5);
 	die.updateHitbox();

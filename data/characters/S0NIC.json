@@ -1,0 +1,197 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				112,
+				-200
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Idle",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				296,
+				-273
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Left0",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-73,
+				-232
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Right0",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				145,
+				-293
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Down0",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-13,
+				-81
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Up0",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				82,
+				-232
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-ALT",
+			"flipX": false,
+			"indices": [],
+			"name": "DownAlt"
+		},
+		{
+			"offsets": [
+				169,
+				-209
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-ALT",
+			"flipX": false,
+			"indices": [],
+			"name": "LeftAlt"
+		},
+		{
+			"offsets": [
+				39,
+				-228
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-ALT",
+			"flipX": false,
+			"indices": [],
+			"name": "RightAlt"
+		},
+		{
+			"offsets": [
+				164,
+				-174
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-ALT",
+			"flipX": false,
+			"indices": [],
+			"name": "UpAlt"
+		},
+		{
+			"offsets": [
+				7,
+				-243
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-GLITCH",
+			"flipX": false,
+			"indices": [],
+			"name": "DownGlitch"
+		},
+		{
+			"offsets": [
+				-25,
+				-266
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-GLITCH",
+			"flipX": false,
+			"indices": [],
+			"name": "RightGlitch"
+		},
+		{
+			"offsets": [
+				45,
+				-54
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-GLITCH",
+			"flipX": false,
+			"indices": [],
+			"name": "UpGlitch"
+		},
+		{
+			"offsets": [
+				255,
+				-254
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-GLITCH",
+			"flipX": false,
+			"indices": [],
+			"name": "LeftGlitch"
+		}
+	],
+	"no_antialiasing": true,
+	"ghosts_enabled": false,
+	"image": "characters/roots/S0NIC",
+	"position": [
+		0,
+		0
+	],
+	"dance_every": 2,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "deputy",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -8126332,
+	"camera_position": [
+		34,
+		281
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

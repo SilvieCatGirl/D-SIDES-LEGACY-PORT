@@ -21,26 +21,9 @@ var curRating:String = "N/A";
 var clockAngle:Float = 0;
 var clockTuah:Float = 0;
 
-function onDestroy(){
-	ClientPrefs.timeBarType = 'Song Name';
-}
-
-function onEndSong(){
-	ClientPrefs.timeBarType = 'Song Name';
-}
-
-function onExitSong(){
-	ClientPrefs.timeBarType = 'Song Name';
-}
-
 function onCreatePost() {
-	// playHUD.showRating = false;
-	// playHUD.showRatingNum = false;
-
-	// playHUD.scoreTxt.visible = false;
-	// playHUD.healthBar.bg.visible = false;
-	// playHUD.timeBar.visible = false;
-	// playHUD.timeTxt.visible = false;
+	if (ClientPrefs.hideHud)
+		return;
 
 	playHUD.remove(playHUD.scoreTxt);
 	playHUD.remove(playHUD.healthBar.bg);
@@ -292,7 +275,7 @@ function onCreatePost() {
 }
 
 function onEvent(eventName, value1, value2) {
-	if (value2 == 'mobian_bf') {
+	if (value2 == 'mobian_bf' && !ClientPrefs.hideHud) {
 		final poop = [
 			barOverlay,
 			healthbarSonic,
@@ -332,131 +315,132 @@ function onEvent(eventName, value1, value2) {
 }
 
 function onLoad() {
-	ClientPrefs.timeBarType = 'Time Left';
 	// refreshZ(playHUD);
 }
 
 function onUpdate(elapsed) {
-	var acc = MathUtil.floorDecimal(ratingPercent * 100, 2);
+	if (!ClientPrefs.hideHud) {
+		var acc = MathUtil.floorDecimal(ratingPercent * 100, 2);
 
-	// FUCKKKKK
+		// FUCKKKKK
 
-	playHUD.showRating = false;
-	playHUD.showRatingNum = false;
+		playHUD.showRating = false;
+		playHUD.showRatingNum = false;
 
-	clock.angle = FlxMath.lerp(clock.angle, clockAngle, FlxMath.bound(elapsed * 5, 0, 1));
+		clock.angle = FlxMath.lerp(clock.angle, clockAngle, FlxMath.bound(elapsed * 5, 0, 1));
 
-	barOverlay.x = playHUD.healthBar.x;
-	barOverlay.y = playHUD.healthBar.y;
+		barOverlay.x = playHUD.healthBar.x;
+		barOverlay.y = playHUD.healthBar.y;
 
-	healthbarSonic.x = playHUD.healthBar.x - 187;
-	healthbarSonic.y = playHUD.healthBar.y - 50;
+		healthbarSonic.x = playHUD.healthBar.x - 187;
+		healthbarSonic.y = playHUD.healthBar.y - 50;
 
-	scoreGraphic.x = playHUD.healthBar.x + 30;
-	scoreGraphic.y = playHUD.healthBar.y + 37;
+		scoreGraphic.x = playHUD.healthBar.x + 30;
+		scoreGraphic.y = playHUD.healthBar.y + 37;
 
-	scoreTextA.x = scoreGraphic.x + 90;
-	scoreTextA.y = scoreGraphic.y - 5;
+		scoreTextA.x = scoreGraphic.x + 90;
+		scoreTextA.y = scoreGraphic.y - 5;
 
-	scoreTextB.x = scoreTextA.x + 2.5;
-	scoreTextB.y = scoreTextA.y + 2.5;
+		scoreTextB.x = scoreTextA.x + 2.5;
+		scoreTextB.y = scoreTextA.y + 2.5;
 
-	missGraphic.x = playHUD.healthBar.x + 200;
-	missGraphic.y = playHUD.healthBar.y + 37;
+		missGraphic.x = playHUD.healthBar.x + 200;
+		missGraphic.y = playHUD.healthBar.y + 37;
 
-	missTextA.x = missGraphic.x + 90;
-	missTextA.y = missGraphic.y - 5;
+		missTextA.x = missGraphic.x + 90;
+		missTextA.y = missGraphic.y - 5;
 
-	missTextB.x = missTextA.x + 2.5;
-	missTextB.y = missTextA.y + 2.5;
+		missTextB.x = missTextA.x + 2.5;
+		missTextB.y = missTextA.y + 2.5;
 
-	accGraphic.x = playHUD.healthBar.x + 330;
-	accGraphic.y = playHUD.healthBar.y + 37;
+		accGraphic.x = playHUD.healthBar.x + 330;
+		accGraphic.y = playHUD.healthBar.y + 37;
 
-	accTextA.x = accGraphic.x + 130;
-	accTextA.y = accGraphic.y - 5;
+		accTextA.x = accGraphic.x + 130;
+		accTextA.y = accGraphic.y - 5;
 
-	accTextB.x = accTextA.x + 2.5;
-	accTextB.y = accTextA.y + 2.5;
+		accTextB.x = accTextA.x + 2.5;
+		accTextB.y = accTextA.y + 2.5;
 
-	clock.x = (FlxG.width / 2) - (clock.width / 2);
-	clock.y = playHUD.timeTxt.y + (ClientPrefs.downScroll ? -130 : -10);
+		clock.x = (FlxG.width / 2) - (clock.width / 2);
+		clock.y = playHUD.timeTxt.y + (ClientPrefs.downScroll ? -130 : -10);
 
-	timeGraphic.x = clock.x + 25;
-	timeGraphic.y = clock.y + 17;
+		timeGraphic.x = clock.x + 25;
+		timeGraphic.y = clock.y + 17;
 
-	timeText.x = (FlxG.width / 2) - (timeText.width / 2);
-	timeText.y = timeGraphic.y + 30;
+		timeText.x = (FlxG.width / 2) - (timeText.width / 2);
+		timeText.y = timeGraphic.y + 30;
 
-	timeShadow.x = timeText.x + 4;
-	timeShadow.y = timeText.y + 4;
-	timeShadow.text = timeText.text;
+		timeShadow.x = timeText.x + 4;
+		timeShadow.y = timeText.y + 4;
+		timeShadow.text = timeText.text;
 
-	clockStick.x = clock.x + 61;
-	clockStick.y = clock.y + 40;
+		clockStick.x = clock.x + 61;
+		clockStick.y = clock.y + 40;
 
-	scoreTextA.color = scoreGraphic.color;
+		scoreTextA.color = scoreGraphic.color;
 
-	scoreTextA.text = scoreTextB.text = songScore;
-	missTextA.text = missTextB.text = songMisses;
+		scoreTextA.text = scoreTextB.text = songScore;
+		missTextA.text = missTextB.text = songMisses;
 
-	timeGraphic.alpha = timeText.alpha = timeShadow.alpha = clock.alpha = clockStick.alpha = playHUD.timeTxt.alpha;
-	timeText.text = playHUD.timeTxt.text + "\'\'";
+		timeGraphic.alpha = timeText.alpha = timeShadow.alpha = clock.alpha = clockStick.alpha = playHUD.timeTxt.alpha;
+		timeText.text = playHUD.timeTxt.text + "\'\'";
 
-	clockStick.angle = Conductor.songPosition / 50;
+		clockStick.angle = Conductor.songPosition / 50;
 
-	chud.x = ratingsText.x - 2;
-	chud.y = ratingsText.y + 14;
-	chud.updateHitbox();
-	chud.scale.set(ratingsText.width * 0.5, 1.2);
+		chud.x = ratingsText.x - 2;
+		chud.y = ratingsText.y + 14;
+		chud.updateHitbox();
+		chud.scale.set(ratingsText.width * 0.5, 1.2);
 
-	centerReference.scale.set(ratingsText.width + 1, ratingsText.height / 1.5);
-	centerReference.updateHitbox();
-	centerReference.x = ratingsText.x - 2;
-	centerReference.y = ratingsText.y + 13;
+		centerReference.scale.set(ratingsText.width + 1, ratingsText.height / 1.5);
+		centerReference.updateHitbox();
+		centerReference.x = ratingsText.x - 2;
+		centerReference.y = ratingsText.y + 13;
 
-	scorePenis.x = ratingsText.x;
-	scorePenis.text = combo;
+		scorePenis.x = ratingsText.x;
+		scorePenis.text = combo;
 
-	if (clockTuah == 0) {
-		clockAngle = -6;
-	}
+		if (clockTuah == 0) {
+			clockAngle = -6;
+		}
 
-	if (clockTuah == 1) {
-		clockAngle = 6;
-	}
+		if (clockTuah == 1) {
+			clockAngle = 6;
+		}
 
-	if (ratingFC != "") {
-		final acc = MathUtil.floorDecimal(ratingPercent * 100, 2);
+		if (ratingFC != "") {
+			final acc = MathUtil.floorDecimal(ratingPercent * 100, 2);
 
-		accTextA.text = accTextB.text = '$acc% - ($ratingFC)';
-	} else {
-		accTextA.text = accTextB.text = "N/A";
-	}
+			accTextA.text = accTextB.text = '$acc% - ($ratingFC)';
+		} else {
+			accTextA.text = accTextB.text = "N/A";
+		}
 
-	if (zeroScore == 0 && songScore == 0) {
-		scoreGraphic.color = FlxColor.RED;
-	} else if (zeroScore == 0 && songScore == 0 || songScore >= 0 || songScore <= 0) {
-		scoreGraphic.color = FlxColor.WHITE;
-	}
+		if (zeroScore == 0 && songScore <= 0) {
+			scoreGraphic.color = FlxColor.RED;
+		} else if (zeroScore > 0 && songScore <= 0 || songScore > 0) {
+			scoreGraphic.color = FlxColor.WHITE;
+		}
 
-	if (curRating == "epic") {
-		ratingsText.text = "SUSSY!!!";
-		chud.color = 0xffD461BF;
-	} else if (curRating == "sick") {
-		ratingsText.text = "COOL!!";
-		chud.color = 0xffC23AD6;
-	} else if (curRating == "good") {
-		ratingsText.text = "GOOD!";
-		chud.color = 0xff59FFD0;
-	} else {
-		ratingsText.text = curRating.toUpperCase();
-		chud.color = 0xffB7FF59;
+		if (curRating == "epic") {
+			ratingsText.text = "BADASS!!!";
+			chud.color = 0xffD461BF;
+		} else if (curRating == "sick") {
+			ratingsText.text = "COOL!!";
+			chud.color = 0xffC23AD6;
+		} else if (curRating == "good") {
+			ratingsText.text = "GOOD!";
+			chud.color = 0xff59FFD0;
+		} else {
+			ratingsText.text = curRating.toUpperCase();
+			chud.color = 0xffB7FF59;
+		}
 	}
 }
 
 function goodNoteHit(note) {
-	if (note.isSustainNote == false) {
+	if (note.isSustainNote == false && !ClientPrefs.hideHud) {
 		FlxTween.cancelTweensOf(chud);
 		chud.alpha = 0;
 		FlxTween.tween(chud, {alpha: 1}, 1, {ease: FlxEase.expoOut});
@@ -468,22 +452,25 @@ function goodNoteHit(note) {
 }
 
 function onBeatHit() {
-	if (curBeat % 1 == 0) {
-		zeroScore += 1;
-	}
+	if (!ClientPrefs.hideHud) {
+		if (curBeat % 1 == 0) {
+			zeroScore += 1;
+		}
 
-	if (zeroScore > 1) {
-		zeroScore = 0;
-	}
-	if (curBeat % 2 == 0) {
-		clockTuah += 1;
-	}
+		if (zeroScore > 1) {
+			zeroScore = 0;
+		}
+		if (curBeat % 2 == 0) {
+			clockTuah += 1;
+		}
 
-	if (clockTuah > 1) {
-		clockTuah = 0;
+		if (clockTuah > 1) {
+			clockTuah = 0;
+		}
 	}
 }
 
 function onPopUpScore(note, rating) {
-	curRating = rating.name;
+	if (!ClientPrefs.hideHud)
+		curRating = rating.name;
 }

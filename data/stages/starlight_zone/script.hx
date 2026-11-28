@@ -150,8 +150,6 @@ function onLoad()
 		add(staticEvil);
 	}
 	
-	if(getOption("Jumpscares"))
-	{
 		uiJumpscare = new Bopper(0, 0).loadAtlas('characters/exe/xenophanes');
 		uiJumpscare.addAnimByPrefix('ahh', 'JumpscareUI', 24, false);
 		uiJumpscare.scale.set(0.8, 0.8);
@@ -166,7 +164,6 @@ function onLoad()
 		xenoAhh.cameras = [camHUD];
 		xenoAhh.visible = false;
 		add(xenoAhh);
-	}
 
 	if(!ClientPrefs.lowQuality)
 	{
@@ -284,9 +281,6 @@ function onCreatePost()
 
 	opp.onNoteMiss.removeAll();
 	opp.autoPlayed = false;
-
-	opp.onNoteHit.removeAll();
-	opp.onNoteHit.add(notehitRep);
 }
 
 function notehitRep(note, field)
@@ -340,20 +334,14 @@ function onEvent(eventName, value1, value2)
 							dad.playAnim("turn", true);
 							dad.specialAnim = true;
 
-							if(!getOption("Jumpscares"))
-							{
 								FlxTween.tween(black, {alpha: 1}, 1.2);
 								FlxTween.tween(audio, {opponentVolume: 0.3}, 1.2);
-							}
 							
 						case 'xeno_jumpscare':
-							if(getOption("Jumpscares"))
-							{
 								dad.playAnim("jumpscare", true);
 								dad.specialAnim = true;
 								uiJumpscare.playAnim('ahh');
 								uiJumpscare.visible = true;
-							}
 							
 							introDone = true;
 							opp.autoPlayed = true;
@@ -385,11 +373,8 @@ function onEvent(eventName, value1, value2)
 							boyfriend.playAnim("scared", true);
 							boyfriend.specialAnim = true;
 
-							if(!getOption("Jumpscares"))
-							{
 								FlxTween.tween(black, {alpha: 0}, 1.2, {startDelay: 1});
 								FlxTween.tween(audio, {opponentVolume: 1}, 1.2, {startDelay: 0.8});
-							}
 
 							//gf.color = FlxColor.WIHTE;
 							gf.animSuffix = "-DIE";
@@ -432,8 +417,6 @@ function onEvent(eventName, value1, value2)
 								boyfriend.specialAnim = true;	
 							});
 						case "ui_jumpscare":
-							if(getOption("Jumpscares"))
-							{
 								staticCounter = true;
 								xenoAhh.visible = true;
 								FlxG.sound.play(Paths.sound('xenojumpscare'), 0.25);
@@ -441,7 +424,6 @@ function onEvent(eventName, value1, value2)
 									staticCounter = false;
 									xenoAhh.visible = false;
 								});
-							}
 					}
 			}
 	}

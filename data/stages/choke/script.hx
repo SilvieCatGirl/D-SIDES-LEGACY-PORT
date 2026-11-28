@@ -8,12 +8,12 @@ heat.setFloat('iTime', 0);
 function onLoad() {
 	var bg = new FlxSprite().loadGraphic(Paths.image('${pref}bg'));
 	bg.scrollFactor.set(0.2, 0.2);
-	bg.setScale(1.3, 1.3);
+	bg.scale.set(1.3, 1.3);
 	bg.screenCenter();
 	add(bg);
 
-	var fence = new FlxSprite(-550, 250).loadGraphic(Paths.image('${pref}floor'));
-	fence.setScale(1.8, 1.8);
+	var fence = new FlxSprite(0, 250).loadGraphic(Paths.image('${pref}floor'));
+	fence.scale.set(1.8, 1.8);
 	add(fence);
 
 	if(ClientPrefs.shaders)
@@ -29,7 +29,7 @@ function onLoad() {
 	add(blackBG);
 
 	grill = new FlxSprite().loadGraphic(Paths.image('characters/Crunchin/grill'));
-	grill.setScale(1.2,1.2);
+	grill.scale.set(1.2,1.2);
 	grill.setPosition(172,390);
 	grill.zIndex = 999;
 	dadGroup.add(grill);
@@ -43,13 +43,13 @@ function onLoad() {
 
 	var fg1 = new FlxSprite(-100, 540).loadGraphic(Paths.image('${pref}frontprops'));
 	fg1.scrollFactor.set(1.4, 1.1);
-	fg1.setScale(1.5, 1.5);
+	fg1.scale.set(1.5, 1.5);
 	fg1.zIndex = 999;
 	add(fg1);
 
 	var fg2 = new FlxSprite(2000, 700).loadGraphic(Paths.image('${pref}frontprops2'));
 	fg2.scrollFactor.set(1.2, 1.1);
-	fg2.setScale(1.25, 1.25);
+	fg2.scale.set(1.25, 1.25);
 	fg2.zIndex = 999;
 	add(fg2);
 

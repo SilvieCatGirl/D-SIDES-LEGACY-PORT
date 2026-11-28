@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "GoldenGF",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				9,
+				3
+			],
+			"indices": [],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "freedom",
+			"loop": false,
+			"name": "GFTurnsBack"
+		},
+		{
+			"offsets": [
+				9,
+				3
+			],
+			"indices": [
+				100,
+				101,
+				102,
+				103,
+				104,
+				105,
+				106,
+				107,
+				108,
+				109,
+				110,
+				111,
+				112,
+				113,
+				114,
+				115,
+				116,
+				117,
+				118,
+				119,
+				120
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "freedom-loop",
+			"loop": true,
+			"name": "GFTurnsBack"
+		}
+	],
+	"no_antialiasing": false,
+	"ghosts_enabled": false,
+	"image": "characters/GF/gold",
+	"position": [
+		300,
+		70
+	],
+	"dance_every": 1,
+	"gameover_intial_sound": null,
+	"scalableOffsets": false,
+	"gameover_confirm_sound": null,
+	"healthicon": "gf",
+	"gameover_character": null,
+	"vslice_sustains": false,
+	"flip_x": false,
+	"healthbar_colour": -23731,
+	"camera_position": [
+		-181,
+		12
+	],
+	"gameover_loop_sound": null,
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

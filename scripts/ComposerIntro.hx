@@ -15,7 +15,7 @@ import funkin.api.DiscordClient;
 import funkin.backend.Difficulty;
 
 import funkin.Mods;
-if (Mods.currentModDirectory != 'D-SIDES-LEGACY-PORT-main') return;
+if (Mods.currentModDirectory != modFolder) return;
 
 var cd:FlxSprite;
 var composer_list:String;

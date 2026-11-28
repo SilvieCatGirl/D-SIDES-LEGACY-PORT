@@ -3,9 +3,9 @@
 	"defaultZoom": 0.6,
 	"isPixelStage": false,
 
-	"boyfriend": [1100, 480],
-	"girlfriend": [290, 535],
-	"opponent": [120, 540],
+	"boyfriend": [800, 280],
+	"girlfriend": [190, 335],
+	"opponent": [-120, 340],
 	"hide_girlfriend": false,
 
 	"camera_boyfriend": [-10, -130],
