@@ -1,3 +1,10 @@
+import funkin.objects.Bopper;
+
+import openfl.filters.ShaderFilter;
+
+import funkin.game.shaders.ColorSwap;
+import funkin.game.shaders.DropShadowShader;
+
 var bgDoods = [];
 var colorcorrection = newShader('colorcorrection');
 var distort = newShader('distortion');
@@ -25,6 +32,14 @@ final dark = curSong == 'm.i.l.f';
 final darkPrefix = dark ? 'dark/' : 'light/';
 final offsetDancers = curSong == 'awooga' || curSong == 'satin-panties';
 final OVERLAYCOLORS = [FlxColor.fromRGB(248, 69, 88, 0.3), FlxColor.fromRGB(94, 71, 197, 0.3)];
+
+function fromHenchmen():Bopper
+{
+	var henchmen = new Bopper();
+	henchmen.loadAtlas('backgrounds/week4/henchmen');
+
+	return henchmen;
+}
 
 function onLoad()
 {
@@ -63,6 +78,7 @@ function onLoad()
 	cloud4.scrollFactor.set(0.1, 0.4);
 	cloud4.y = -80;
 	cloud4.scale.set(3, 2);
+	cloud4.updateHitbox();
 	cloud4.blend = BlendMode.ADD;
 	cloud4.alpha = 0.2;
 	cloud4.color = 0xffFFABB8;
@@ -95,13 +111,15 @@ function onLoad()
 		seat.setPosition(seat.x + 75, seat.y - 70);
 		seat.addAnimByPrefix('idle', 'SpeakerSeatBACK', 24, false);
 		seat.playAnim('idle');
-		seat.setScale(0.5,0.5);
+		seat.scale.set(0.5,0.5);
+		seat.updateHitbox();
 		bgHenchmen.add(seat);
 
 		speakers = fromHenchmen();
 		speakers.addAnimByPrefix("idle", "HenchmenBoomBoxBACK", 24, false);
 		speakers.playAnim('idle');
-		speakers.setScale(0.5, 0.5);
+		speakers.scale.set(0.5, 0.5);
+		speakers.updateHitbox();
 		bgHenchmen.add(speakers);
 		bgDoods.push(speakers);
 
@@ -110,7 +128,8 @@ function onLoad()
 		henchmen.addAnimByIndices(offsetDancers ? 'danceLeft' : 'danceRight', 'DJHENCHMENIDLE', [0, 1, 2, 3, 4], 24, false);
 		henchmen.addAnimByIndices(offsetDancers ? 'danceRight' : 'danceLeft', 'DJHENCHMENIDLE', [5, 6, 7, 8, 9], 24, false);
 		henchmen.addAnimByPrefix('ending', 'DJHENCHMENENDING', 24, false);
-		henchmen.setScale(0.75, 0.75);
+		henchmen.scale.set(0.75, 0.75);
+		henchmen.updateHitbox();
 		bgHenchmen.add(henchmen);
 		bgDoods.push(henchmen);
 
@@ -118,7 +137,8 @@ function onLoad()
 		screen.setPosition(screen.x + 137.5, screen.x + 65);
 		screen.addAnimByPrefix("idle", 'JUMBOTRON', 24, true);
 		screen.playAnim('idle');
-		screen.setScale(0.5,0.5);
+		screen.scale.set(0.5,0.5);
+		screen.updateHitbox();
 		bgHenchmen.add(screen);
 		
 		for(i in bgHenchmen.members)
@@ -170,6 +190,7 @@ function onLoad()
 			cloud3.scrollFactor.set(0.2, 0.6);
 			cloud3.y = 150;
 			cloud3.scale.set(2.7, 1.8);
+			cloud3.updateHitbox();
 			cloud3.alpha = 0.5;
 			cloud3.color = 0xffFF9280;
 			cloud3.velocity.x = 4000;
@@ -234,7 +255,8 @@ function onLoad()
 			{
 				var firework = new Character(0,0,'fireworks');
 				firework.screenCenter();
-				firework.setScale(1.5,1.5);
+				firework.scale.set(1.5,1.5);
+				firework.updateHitbox();
 				firework.x += -200 + (500 * i);
 				firework.y += 30;
 				firework.scrollFactor.set(0.3, 0.3);
@@ -277,6 +299,7 @@ function onLoad()
 	cloud1.zIndex = 998;
 	cloud1.y = 500;
 	cloud1.scale.set(2.7, 1.7);
+	cloud1.updateHitbox();
 	cloud1.blend = BlendMode.ADD;
 	cloud1.color = 0xff7D5550;
 	cloud1.velocity.x = 8000;
@@ -288,6 +311,7 @@ function onLoad()
 	cloud2.zIndex = 999;
 	cloud2.y = 700;
 	cloud2.scale.set(3.7, 2.7);
+	cloud2.updateHitbox();
 	cloud2.blend = BlendMode.ADD;
 	cloud2.color = 0xff73271E;
 	cloud2.velocity.x = 20005;
@@ -332,12 +356,44 @@ function onLoad()
 		
 		cloudBack.y -= 100;
 	}
+	
+	holdSubdivisions = ClientPrefs.lowQuality ? 1 : 2;
 }
 
 function onBeatHit()
 {
 	for (i in bgDoods)
 		i.dance(true);
+	if(curSong == 'm.i.l.f')
+	{
+		if(ClientPrefs.lowQuality) return;
+	if (bitchMode) {
+		stars.alpha = 1.0;
+		pix = 6;
+
+		if(ClientPrefs.shaders)
+		{
+			glitch.setFloat('GlitchAmount', 0.45);
+			chroma.setFloat('distortValue', 3);
+		}
+	} 
+	
+	if(canFirework && !STOPIT)
+	{
+		canFirework = false;
+		lastFirework = FlxG.random.int(0, fireworks.length - 1, [lastFirework]);
+		firework = fireworks[lastFirework];
+		
+		final choice = FlxG.random.int(0,3);
+		firework.visible = true;
+		firework.color = NoteUtil.defaultColors[choice].r;
+		firework.playAnim('start', true);
+		FlxTimer.wait(1.1, ()->{
+			firework.playAnim(choice+1, true);
+			FlxTimer.wait(0.3, ()->{canFirework = !STOPIT;});
+		});
+	}
+	}
 }
 
 function onCountdownTick()
@@ -539,12 +595,14 @@ function onCreatePost()
 			var spotlightmm = new FlxSprite(230, -300).loadGraphic(Paths.image('backgrounds/week4/awooga_flair/spotlightmm'));
 			spotlightmm.blend = BlendMode.ADD;
 			spotlightmm.scale.set(2.2, 2.2);
+			spotlightmm.updateHitbox();
 			spotlightmm.alpha = 0;
 			add(spotlightmm);
 
 			var spotlightbf = new FlxSprite(1470, -300).loadGraphic(Paths.image('backgrounds/week4/awooga_flair/spotlightbf'));
 			spotlightbf.blend = BlendMode.ADD;
 			spotlightbf.scale.set(2.2, 2.2);
+			spotlightbf.updateHitbox();
 			spotlightbf.alpha = 0;
 			add(spotlightbf);
 
@@ -552,6 +610,7 @@ function onCreatePost()
 				var flower = new FlxSprite(flower_data[i][0], flower_data[i][1]).loadGraphic(Paths.image('backgrounds/week4/awooga_flair/flowers' + Std.string(FlxG.random.int(1, 4))));
 				flower.camera = camHUD;
 				flower.scale.set(flower_data[i][2], flower_data[i][2]);
+				flower.updateHitbox();
 				flower.blend = BlendMode.ADD;
 				flower.angularVelocity = FlxG.random.int(10, 30) * (FlxG.random.bool(50) ? 1 : -1);
 				flower.alpha = 0;
@@ -617,22 +676,18 @@ function onCreatePost()
 	for (i in [gf, boyfriend, dad, frontDoods])
 	{
 		i.color = dark ? 0xffa06fa3 : 0xffD199B0;
-		
-		if(ClientPrefs.shaders){
-			var rim = new DropShadowShader();
-			rim.color = dark ? 0xFFFFFFFF : 0xffFF5500;
-			rim.distance = 10;
-			rim.attachedSprite = i;
-			rim.angle = 90;
-			// rim.uFrameBounds.value = [-0.2, -0.9, 2, 2];
-			rims.push(rim);
-			
-			i.shader = rim;
-			i.onAnimationFrameChange.add((anim)->{
-				rim.updateFrameInfo(i.frame);
-			});
-		}
+
+		var rim = new DropShadowShader();
+		rim.color = 0xffFF5500;
+		rim.distance = 10;
+		rim.attachedSprite = i;
+		rim.angle = 90;
+		rim.uFrameBounds.value = [-0.2, -0.9, 2, 2];
+		rims.push(rim);
+				
+		i.shader = rim;
 	}
+
 }
 
 final FADE_TIME = 100;
@@ -700,7 +755,8 @@ function makeAwoogaFade()
 function makeDupe(copy)
 {
 	var spr = copy.clone();
-	spr.setScale(spr.scale.x, spr.scale.y);
+	spr.scale.set(spr.scale.x, spr.scale.y);
+	spr.updateHitbox();
 	spr.scrollFactor.set(copy.scrollFactor.x, copy.scrollFactor.y);
 	spr.setPosition(copy.x, copy.y);
 	spr.zIndex = copy.zIndex + 1;

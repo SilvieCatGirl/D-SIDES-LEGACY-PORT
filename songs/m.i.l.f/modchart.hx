@@ -18,6 +18,10 @@ var glitch = null;
 var glitch2 = null;
 var chroma = null;
 var mosaic = null;
+var firework:Character;
+
+public var fireworks = [];
+public var canFirework = true;
 
 function setupShaders()
 {
@@ -75,7 +79,8 @@ function onCreatePost() {
 	stars.animation.play('idle');
 	stars.color = FlxColor.fromRGB(col[0], col[1], col[2]);
 	stars.camera = starCam;
-	stars.setScale(0.5, 0.5);
+	stars.scale.set(0.5, 0.5);
+	stars.updateHitbox();
 	stars.alpha = 0.3;
 	stars.velocity.set(90, 90);
 	add(stars);
@@ -340,35 +345,6 @@ function onUpdate(elapsed) {
 }
 
 var lastFirework = 0;
-function onBeatHit() {
-	if(ClientPrefs.lowQuality) return;
-	if (bitchMode) {
-		stars.alpha = 1.0;
-		pix = 6;
-
-		if(ClientPrefs.shaders)
-		{
-			glitch.setFloat('GlitchAmount', 0.45);
-			chroma.setFloat('distortValue', 3);
-		}
-	} 
-	
-	if(canFirework && !STOPIT)
-	{
-		canFirework = false;
-		lastFirework = FlxG.random.int(0, fireworks.length - 1, [lastFirework]);
-		firework = fireworks[lastFirework];
-		
-		final choice = FlxG.random.int(0,3);
-		firework.visible = true;
-		firework.color = NoteUtil.defaultColors[choice].r;
-		firework.playAnim('start', true);
-		FlxTimer.wait(1.1, ()->{
-			firework.playAnim(choice+1, true);
-			FlxTimer.wait(0.3, ()->{canFirework = !STOPIT;});
-		});
-	}
-}
 
 function loadModchart() {
 	modManager.setValue("suddenOffset", 1.3);

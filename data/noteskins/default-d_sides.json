@@ -413,6 +413,7 @@
 	"antialiasing": true,
 	"inGameColoring": true,
 	"isPixel": false,
+	"sustainSplashTexture": "UI/game/notes/sustainHold",
 	"sustainSuffix": "ENDS",
 	"susSplashOrigin": [-10, 15]
 }

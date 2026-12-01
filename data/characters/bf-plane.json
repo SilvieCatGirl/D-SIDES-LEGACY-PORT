@@ -1,80 +1,81 @@
 {
+	"pausePortrait": "",
 	"animations": [
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				-4,
 				0
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "idle",
-			"flipX": false,
+			"fps": 24,
+			"name": "BFIdle",
 			"indices": [],
-			"name": "BFIdle"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				-46,
 				44
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "singUP",
-			"flipX": false,
+			"fps": 24,
+			"name": "BfUp",
 			"indices": [],
-			"name": "BfUp"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				-23,
 				1
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "singRIGHT",
-			"flipX": false,
+			"fps": 24,
+			"name": "BFRight0",
 			"indices": [],
-			"name": "BFRight0"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				-7,
 				-48
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "singDOWN",
-			"flipX": false,
+			"fps": 24,
+			"name": "BFDown",
 			"indices": [],
-			"name": "BFDown"
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				43,
 				-3
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "singLEFT",
-			"flipX": false,
+			"fps": 24,
+			"name": "BFLeft",
 			"indices": [],
-			"name": "BFLeft"
+			"flipX": false
 		},
 		{
-			"loop": true,
-			"flipY": false,
 			"offsets": [
 				-4,
 				0
 			],
-			"anim": "idle-loop",
+			"flipY": false,
+			"loop": true,
 			"fps": 24,
-			"name": "BFIdle",
+			"anim": "idle-loop",
+			"flipX": false,
 			"indices": [
 				8,
 				9,
@@ -83,195 +84,130 @@
 				12,
 				13
 			],
-			"flipX": false
+			"name": "BFIdle"
 		},
 		{
-			"loop": true,
-			"flipY": false,
 			"offsets": [
 				-7,
 				-48
 			],
-			"anim": "singDOWN-loop",
+			"flipY": false,
+			"loop": true,
 			"fps": 24,
-			"name": "BFDown",
+			"anim": "singDOWN-loop",
+			"flipX": false,
 			"indices": [
 				5,
 				6,
 				7,
 				8
 			],
-			"flipX": false
+			"name": "BFDown"
 		},
 		{
-			"loop": true,
-			"flipY": false,
 			"offsets": [
 				43,
 				-3
 			],
-			"anim": "singLEFT-loop",
+			"flipY": false,
+			"loop": true,
 			"fps": 24,
-			"name": "BFLeft",
+			"anim": "singLEFT-loop",
+			"flipX": false,
 			"indices": [
 				4,
 				5,
 				6,
 				7
 			],
-			"flipX": false
+			"name": "BFLeft"
 		},
 		{
-			"loop": true,
-			"flipY": false,
 			"offsets": [
 				-23,
 				3
 			],
-			"anim": "singRIGHT-loop",
+			"flipY": false,
+			"loop": true,
 			"fps": 24,
-			"name": "BFRight0",
+			"anim": "singRIGHT-loop",
+			"flipX": false,
 			"indices": [
 				4,
 				5,
 				6,
 				7
 			],
-			"flipX": false
+			"name": "BFRight0"
 		},
 		{
-			"loop": true,
-			"flipY": false,
 			"offsets": [
 				-46,
 				44
 			],
-			"anim": "singUP-loop",
+			"flipY": false,
+			"loop": true,
 			"fps": 24,
-			"name": "BfUp",
+			"anim": "singUP-loop",
+			"flipX": false,
 			"indices": [
 				6,
 				7,
 				8,
 				9
 			],
-			"flipX": false
+			"name": "BfUp"
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				-23,
 				3
 			],
-			"flipY": false,
-			"loop": false,
-			"fps": 24,
 			"anim": "laugh",
-			"flipX": false,
+			"fps": 24,
+			"name": "BFLaugh",
 			"indices": [],
-			"name": "BFLaugh"
+			"flipX": false
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				62,
 				-23
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
 			"anim": "singLEFT-alt",
-			"fps": 24,
-			"name": "Left_Alt",
-			"indices": [],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				-46,
-				-8
-			],
-			"anim": "singRIGHT-alt",
-			"fps": 24,
-			"name": "Right_Alt",
-			"indices": [],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				-14,
-				-60
-			],
-			"anim": "singDOWN-alt",
-			"fps": 24,
-			"name": "Down_Alt",
-			"indices": [],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				-52,
-				56
-			],
-			"anim": "singUP-alt",
-			"fps": 24,
-			"name": "Up_Alt",
-			"indices": [],
-			"flipX": false
-		},
-		{
-			"offsets": [
-				62,
-				-23
-			],
-			"indices": [
-				5,
-				6,
-				7,
-				8,
-				9,
-				10,
-				11,
-				12,
-				13,
-				14,
-				15,
-				16
-			],
-			"fps": 24,
 			"flipX": false,
-			"flipY": false,
-			"anim": "singLEFT-alt-loop",
-			"loop": true,
+			"indices": [],
 			"name": "Left_Alt"
 		},
 		{
 			"offsets": [
+				-46,
+				-8
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"flipX": false,
+			"indices": [],
+			"name": "Right_Alt"
+		},
+		{
+			"offsets": [
 				-14,
 				-60
 			],
-			"indices": [
-				5,
-				6,
-				7,
-				8,
-				9,
-				10,
-				11,
-				12,
-				13,
-				14,
-				15,
-				16
-			],
-			"fps": 24,
-			"flipX": false,
 			"flipY": false,
-			"anim": "singDOWN-alt-loop",
-			"loop": true,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"flipX": false,
+			"indices": [],
 			"name": "Down_Alt"
 		},
 		{
@@ -279,6 +215,24 @@
 				-52,
 				56
 			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-alt",
+			"flipX": false,
+			"indices": [],
+			"name": "Up_Alt"
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				62,
+				-23
+			],
+			"anim": "singLEFT-alt-loop",
+			"fps": 24,
+			"name": "Left_Alt",
 			"indices": [
 				5,
 				6,
@@ -293,44 +247,92 @@
 				15,
 				16
 			],
-			"fps": 24,
-			"flipX": false,
-			"flipY": false,
-			"anim": "singUP-alt-loop",
-			"loop": true,
-			"name": "Up_Alt"
+			"flipX": false
 		},
 		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				-14,
+				-60
+			],
+			"anim": "singDOWN-alt-loop",
+			"fps": 24,
+			"name": "Down_Alt",
+			"indices": [
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16
+			],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				-52,
+				56
+			],
+			"anim": "singUP-alt-loop",
+			"fps": 24,
+			"name": "Up_Alt",
+			"indices": [
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16
+			],
+			"flipX": false
+		},
+		{
+			"loop": true,
+			"flipY": false,
 			"offsets": [
 				-46,
 				-8
 			],
+			"anim": "singRIGHT-alt-loop",
+			"fps": 24,
+			"name": "Right_Alt",
 			"indices": [
 				5,
 				6,
 				7,
 				8
 			],
-			"fps": 24,
-			"flipX": false,
-			"flipY": false,
-			"anim": "singRIGHT-alt-loop",
-			"loop": true,
-			"name": "Right_Alt"
+			"flipX": false
 		}
 	],
 	"no_antialiasing": false,
-	"ghosts_enabled": false,
 	"image": "characters/BF/w4",
 	"position": [
-		40,
-		340
+		10,
+		330
 	],
 	"dance_every": 2,
 	"gameover_intial_sound": null,
+	"flags": {},
 	"scalableOffsets": false,
 	"gameover_confirm_sound": null,
-	"healthicon": "bf",
+	"healthicon": "bfds",
+	"afterimages": true,
 	"gameover_character": null,
 	"vslice_sustains": true,
 	"flip_x": true,
