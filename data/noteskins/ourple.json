@@ -407,6 +407,7 @@
 	"noteSplashVariants": 2,
 	"antialiasing": true,
 	"inGameColoring": false,
+	"sustainSplashTexture": "UI/game/notes/sustainHold",
 	"noteScale": 0.7,
 	"splashScale": 1,
 	"susSplashScale": 0.7,
