@@ -21956,9 +21956,9 @@
 		"gfVersion": "ifu",
 		"events": [],
 		"arrowSkins": [
-			"default",
-			"default",
-			"default"
+			"default-d_sides",
+			"default-d_sides",
+			"default-d_sides"
 		],
 		"stage": "ifu",
 		"needsVoices": true,

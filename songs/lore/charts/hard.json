@@ -7820,7 +7820,7 @@
 		"keys": 4,
 		"song": "Lore",
 		"validScore": true,
-		"arrowSkins": ["ourple", "default"],
+		"arrowSkins": ["ourple", "default-d_sides"],
 		"lanes": 2,
 		"speed": 2.6,
 		"sectionLengths": [],

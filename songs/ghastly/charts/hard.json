@@ -6650,8 +6650,8 @@
 		"player2": "spooky",
 		"keys": 4,
 		"arrowSkins": [
-			"default",
-			"default"
+			"default-d_sides",
+			"default-d_sides"
 		],
 		"song": "Ghastly",
 		"validScore": true,

@@ -7297,8 +7297,8 @@
 		"keys": 4,
 		"song": "Awooga",
 		"arrowSkins": [
-			"default",
-			"default"
+			"default-d_sides",
+			"default-d_sides"
 		],
 		"validScore": true,
 		"needsVoices": true,

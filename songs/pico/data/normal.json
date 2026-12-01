@@ -4691,6 +4691,10 @@
 		],
 		"gfVersion": "gfds",
 		"events": [],
+		"arrowSkins": [
+			"default-d_sides",
+			"default-d_sides"
+		],
 		"player3": null,
 		"keys": 4,
 		"song": "Pico",

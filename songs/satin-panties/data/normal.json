@@ -4576,8 +4576,8 @@
 		"keys": 4,
 		"song": "Satin Panties",
 		"arrowSkins": [
-			"default",
-			"default"
+			"default-d_sides",
+			"default-d_sides"
 		],
 		"validScore": true,
 		"needsVoices": true,

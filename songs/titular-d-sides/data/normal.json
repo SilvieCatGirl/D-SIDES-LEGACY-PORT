@@ -7960,8 +7960,8 @@
 		"player2": "henry",
 		"keys": 4,
 		"arrowSkins": [
-			"default",
-			"default"
+			"default-d_sides",
+			"default-d_sides"
 		],
 		"song": "Titular D-Sides",
 		"stage": "stickmin",

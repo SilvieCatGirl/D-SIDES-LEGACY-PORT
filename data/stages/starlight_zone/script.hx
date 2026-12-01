@@ -281,6 +281,9 @@ function onCreatePost()
 
 	opp.onNoteMiss.removeAll();
 	opp.autoPlayed = false;
+
+	opp.onNoteHit.removeAll();
+	opp.onNoteHit.add(notehitRep);
 }
 
 function notehitRep(note, field)

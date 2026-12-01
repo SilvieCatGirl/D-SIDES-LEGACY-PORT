@@ -4363,8 +4363,8 @@
 		"gfVersion": "gf",
 		"events": [],
 		"arrowSkins": [
-			"default",
-			"default"
+			"default-d_sides",
+			"default-d_sides"
 		],
 		"needsVoices": true,
 		"stage": "jammer",

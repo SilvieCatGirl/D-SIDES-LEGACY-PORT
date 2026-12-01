@@ -5474,8 +5474,8 @@
 		"events": [],
 		"gfVersion": "gf",
 		"arrowSkins": [
-			"default",
-			"default"
+			"default-d_sides",
+			"default-d_sides"
 		],
 		"stage": "stage",
 		"needsVoices": true,

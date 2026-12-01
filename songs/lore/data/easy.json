@@ -1,6 +1,6 @@
 {
 	"song": {
-		"arrowSkins": ["ourple", "default"],
+		"arrowSkins": ["ourple", "default-d_sides"],
 		"player1": "vedplayable",
 		"sectionLengths": [],
 		"events": [],

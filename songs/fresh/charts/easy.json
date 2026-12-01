@@ -3351,8 +3351,8 @@
 		"player3": null,
 		"keys": 4,
 		"arrowSkins": [
-			"default",
-			"default"
+			"default-d_sides",
+			"default-d_sides"
 		],
 		"song": "Fresh",
 		"stage": "stage",

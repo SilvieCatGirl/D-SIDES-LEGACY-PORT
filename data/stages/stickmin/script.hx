@@ -450,6 +450,7 @@ function onEvent(eventName, value1, value2){
 								dad.idleSuffix = '-intro';
 								overlay.alpha = 0;
 								camGame.visible = true;
+								camHenry.visible = false;
 								FlxTween.tween(camFollow, {y: 500}, 4, {ease: FlxEase.quadInOut});
 								FlxTween.tween(camGame, {zoom: 0.6}, 3.5, {ease: FlxEase.quadInOut});
 								FlxTween.tween(overlay, {alpha: 0.33}, 1, {startDelay: 2.5, ease: FlxEase.quadInOut, onComplete: () -> {

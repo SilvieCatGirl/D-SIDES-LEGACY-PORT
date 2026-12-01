@@ -5697,7 +5697,10 @@
 		"song": "tutorial",
 		"validScore": true,
 		"needsVoices": true,
-		"arrowSkin": "",
+		"arrowSkins": [
+			"default-d_sides",
+			"default-d_sides"
+		],
 		"stage": "stage",
 		"speed": 2,
 		"bpm": 124,

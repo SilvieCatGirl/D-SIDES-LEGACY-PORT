@@ -7947,9 +7947,9 @@
 		"keys": 4,
 		"song": "Monster",
 		"arrowSkins": [
-			"default",
-			"default",
-			"default"
+			"default-d_sides",
+			"default-d_sides",
+			"default-d_sides"
 		],
 		"validScore": true,
 		"needsVoices": true,

@@ -8258,8 +8258,8 @@
 		"player2": "chef",
 		"keys": 4,
 		"arrowSkins": [
-			"default",
-			"default"
+			"default-d_sides",
+			"default-d_sides"
 		],
 		"song": "Spaghetti",
 		"stage": "spaghetti",

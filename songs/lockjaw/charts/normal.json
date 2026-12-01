@@ -9637,8 +9637,8 @@
 		"player2": "hank_lockjaw",
 		"keys": 4,
 		"arrowSkins": [
-			"default",
-			"default"
+			"default-d_sides",
+			"default-d_sides"
 		],
 		"song": "Lockjaw",
 		"validScore": true,
