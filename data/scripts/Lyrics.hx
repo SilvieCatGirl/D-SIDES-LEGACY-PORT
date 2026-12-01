@@ -2,7 +2,6 @@ import haxe.Json;
 import funkin.FunkinAssets;
 import flixel.text.FlxText;
 import funkin.backend.Conductor;
-import funkin.backend.plugins.ModPlugin;
 
 typedef LyricData = {
 	lyric:String,

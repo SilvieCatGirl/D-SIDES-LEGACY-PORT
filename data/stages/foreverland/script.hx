@@ -130,7 +130,7 @@ function onLoad()
 	overlayCam2.bgColor = 0x0;
 		
 	bg = new FlxSprite().loadGraphic(Paths.image('backgrounds/roots/no-take-backs/floor'));
-	bg.setScale(1.8, 1.8);
+	bg.scale.set(1.8, 1.8);
 	bg.screenCenter(FlxAxes.X);
 	bg.x += 80;
 	bg.y -= 600;
@@ -163,7 +163,7 @@ function onLoad()
 
 	door = new FlxSprite().loadGraphic(Paths.image('backgrounds/roots/no-take-backs/door'));
 	door.zIndex = -1;
-	door.setScale(1.8, 1.8);
+	door.scale.set(1.8, 1.8);
 	door.screenCenter(FlxAxes.X);
 	door.x += 80;
 	door.y -= 600;
@@ -171,7 +171,7 @@ function onLoad()
 	add(door);
 
 	for(i in housepoop){
-		i.setScale(1.8, 1.8);
+		i.scale.set(1.8, 1.8);
 		i.screenCenter(FlxAxes.X);
 		i.x += 80;
 		i.y -= 600;
@@ -219,7 +219,7 @@ function onLoad()
 	atem.zIndex = 11;
 	atem.alpha = 0;
 	// atem.color = FlxColor.BLACK;
-	// atem.setScale(0.5, 0.5);
+	// atem.scale.set(0.5, 0.5);
 	add(atem);
 	
 	logo = new FlxSprite().loadGraphic(Paths.image('backgrounds/roots/no-take-backs/intro/logo'));

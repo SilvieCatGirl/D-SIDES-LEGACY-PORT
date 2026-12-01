@@ -13,16 +13,15 @@ function onSongStart() {
 
     playHUD.healthBar.bg.visible = false;
 	playHUD.timeBar.bg.visible = false;
-
-	for(m in [playHUD.timeTxt, playHUD.scoreTxt]){
-		m.setFormat(Paths.font("mag.ttf"), 30,FlxColor = 0xffFFE44F, FlxTextAlign.CENTER, FlxTextBorderStyle.OUTLINE,FlxColor = 0xff000000);
-    	m.borderSize = 4;
+		playHUD.scoreTxt.setFormat(Paths.font('mag.ttf'), 30, 0xffFFE44F, FlxTextAlign.CENTER, FlxTextBorderStyle.OUTLINE, FlxColor.BLACK);
+		playHUD.timeTxt.setFormat(Paths.font('mag.ttf'), 30, 0xffFFE44F, FlxTextAlign.CENTER, FlxTextBorderStyle.OUTLINE, FlxColor.BLACK);
+    	playHUD.scoreTxt.borderSize = 4;
+    	playHUD.timeTxt.borderSize = 4;
 		//m.y -= 10;
 
 		playHUD.iconP1.zIndex = playHUD.iconP2.zIndex = playHUD.scoreTxt.zIndex = playHUD.timeTxt.zIndex = 3;
 
 		refreshZ(playHUD);
-    }
 }
 
 function onCreatePost(){
