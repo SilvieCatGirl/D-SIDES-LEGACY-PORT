@@ -172,6 +172,7 @@ function onUpdate(elapsed)
 		{
 			inputs = false;
 			FlxG.switchState(() -> new AwardsState());
+			FlxG.sound.play(Paths.sound('cancelMenu'));
 		}
 
 		for (i in overlaps) 

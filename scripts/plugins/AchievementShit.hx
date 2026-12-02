@@ -32,6 +32,7 @@ function onUpdate()
 			trace('it was clicked');
 			game.lockMovement = true;
 			Paths.overrideMode = PathsTestMode.LOOSE;
+			FlxG.sound.play(Paths.sound('confirmMenu'));
 			FlxG.switchState(() -> new ScriptedState('AchievementsState'));
 		}
 	}
