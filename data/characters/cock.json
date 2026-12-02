@@ -1,77 +1,79 @@
 {
+	"pausePortrait": "",
 	"animations": [
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				3,
 				-9
 			],
-			"anim": "danceLeft",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "left",
+			"anim": "danceLeft",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "left"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				1,
 				-9
 			],
-			"anim": "danceRight",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "right",
+			"anim": "danceRight",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "right"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				1,
 				-12
 			],
-			"anim": "sad",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "miss",
+			"anim": "sad",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "miss"
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				4,
 				-10
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
-			"flipY": false,
 			"anim": "hey",
-			"loop": false,
-			"name": "cheer"
+			"fps": 24,
+			"name": "cheer",
+			"indices": [],
+			"flipX": false
 		}
 	],
 	"no_antialiasing": false,
-	"ghosts_enabled": false,
 	"image": "characters/GF/cock",
 	"position": [
-		200,
-		-70
+		-150,
+		-350
 	],
 	"dance_every": 1,
 	"gameover_intial_sound": null,
+	"flags": {},
 	"scalableOffsets": false,
 	"gameover_confirm_sound": null,
 	"healthicon": "gf",
+	"afterimages": true,
 	"gameover_character": null,
 	"vslice_sustains": false,
 	"flip_x": false,
 	"healthbar_colour": -5963699,
 	"camera_position": [
-		-113,
-		-8
+		156,
+		484
 	],
 	"gameover_loop_sound": null,
 	"sing_duration": 4,

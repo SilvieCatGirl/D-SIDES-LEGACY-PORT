@@ -1,142 +1,144 @@
 {
+	"pausePortrait": "",
 	"animations": [
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				-7,
 				2
 			],
-			"anim": "idle",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "idle",
+			"anim": "idle",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "idle"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				-3,
 				-10
 			],
-			"anim": "singDOWN",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "down",
+			"anim": "singDOWN",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "down"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				15,
 				-6
 			],
-			"anim": "singRIGHT",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "right",
+			"anim": "singRIGHT",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "right"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				17,
 				-3
 			],
-			"anim": "singLEFT",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "l",
+			"anim": "singLEFT",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "l"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				-4,
 				3
 			],
-			"anim": "singUP",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "u",
+			"anim": "singUP",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "u"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				-7
 			],
-			"anim": "singUPmiss",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "missU",
+			"anim": "singUPmiss",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "missU"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				0,
 				-5
 			],
-			"anim": "singDOWNmiss",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "missD",
+			"anim": "singDOWNmiss",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "missD"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				24,
 				-12
 			],
-			"anim": "singRIGHTmiss",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "missR",
+			"anim": "singRIGHTmiss",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "missR"
 		},
 		{
-			"loop": false,
-			"flipY": false,
 			"offsets": [
 				8,
 				-3
 			],
-			"anim": "singLEFTmiss",
+			"flipY": false,
+			"loop": false,
 			"fps": 24,
-			"name": "missL",
+			"anim": "singLEFTmiss",
+			"flipX": false,
 			"indices": [],
-			"flipX": false
+			"name": "missL"
 		}
 	],
 	"no_antialiasing": false,
-	"ghosts_enabled": false,
 	"image": "characters/BF/Droach",
 	"position": [
-		-180,
-		130
+		-650,
+		-250
 	],
 	"dance_every": 2,
 	"gameover_intial_sound": null,
+	"flags": {},
 	"scalableOffsets": false,
 	"gameover_confirm_sound": null,
 	"healthicon": "roach",
+	"afterimages": true,
 	"gameover_character": null,
 	"vslice_sustains": false,
 	"flip_x": true,
 	"healthbar_colour": -1,
 	"camera_position": [
-		40,
-		9
+		-272,
+		412
 	],
 	"gameover_loop_sound": null,
 	"sing_duration": 4,

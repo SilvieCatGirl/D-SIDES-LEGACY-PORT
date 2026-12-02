@@ -3,6 +3,7 @@ function onLoad() {
 	introSoundsSuffix = '-crunchin';
 	countdownPrefix = 'backgrounds/crunchin/hud/countdown/';
 	playHUD.ratingPrefix = 'backgrounds/crunchin/hud/ratings/';
+	playHUD.comboPrefix = 'backgrounds/crunchin/hud/combo/';
 
 	black_bg = new FlxSprite().makeGraphic(FlxG.width * 1.1, FlxG.height * 1.1, FlxColor.BLACK);
 	black_bg.camera = camOther;

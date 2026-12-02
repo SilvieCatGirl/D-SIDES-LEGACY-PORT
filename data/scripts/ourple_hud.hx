@@ -5,7 +5,7 @@ function onLoad() {
 	introSoundsSuffix = '-ourple';
 	countdownPrefix = 'backgrounds/ourple/hud/countdown/';
 	playHUD.ratingPrefix = 'backgrounds/ourple/hud/ratings/';
-    // playHUD.comboPrefix = 'backgrounds/crunchin/hud/combo/';
+    	playHUD.comboPrefix = 'backgrounds/ourple/hud/combo/';
 
 
 	playHUD.healthBar.bg.loadGraphic(Paths.image('UI/game/ourple hud/healthBar'));

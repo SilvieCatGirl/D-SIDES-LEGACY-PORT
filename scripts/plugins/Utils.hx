@@ -270,6 +270,12 @@ function loadJson(name, song) {
 	return data;
 }
 
+function loadJsonAlt(name, song) {
+	var rawJson = File.getContent(Paths.modFolders(StringTools.replace('songs/' + song + '/' + name + '.json', ' ', '-')));
+	var data = Json.parse(rawJson);
+	return data;
+}
+
 /**
  * [setMouseGraphic(hovered)]
  * Sets the graphic of FlxG.mouse based on the hovered param.

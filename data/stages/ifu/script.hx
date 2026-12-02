@@ -338,9 +338,8 @@ function onCreatePost()
 	gfGroup.scrollFactor.set(0.4, 0.4);
 	gfGroup.visible = false;
 
-	platform.centerOnObject(boyfriend);
-	platform.x += 45;
-	platform.y += platform.height*1.1;
+	platform.x += 1200;
+	platform.y += platform.height*2.45;
 
 	if(ClientPrefs.shaders && !ClientPrefs.lowQuality)
 	{
@@ -609,6 +608,7 @@ function onCreatePost()
 		gf.playAnim('tele', true);
 		gf.specialAnim = true;
 		gfGroup.visible = true;
+		gfGroup.scrollFactor.set(0.75, 0.75);
 		if(!ClientPrefs.lowQuality) FlxG.sound.play(Paths.sound('crunchin/tele2'), 1.3);
 	});
 
@@ -694,7 +694,6 @@ function onCreatePost()
 	modManager.queueFuncOnce(2272, ()->{
 		dadGroup.visible = false;
 		boyfriendGroup.visible = true;
-		boyfriendGroup.x -= 240;
 		boyfriendGroup.y -= 50;
 
 		ifuCore.visible = true;

@@ -50,6 +50,10 @@ function onCreatePost() {
 
 	// loading the song metadata json
 	json = PluginsManager.callPluginFunc('Utils', 'loadJson', ['metadata', PlayState.SONG.song.toLowerCase()]);
+	if (json == null)
+	{
+		json = PluginsManager.callPluginFunc('Utils', 'loadJsonAlt', ['metadata', PlayState.SONG.song.toLowerCase()]);
+	}
 
 	defaultRPC();
 
