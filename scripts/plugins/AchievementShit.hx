@@ -39,11 +39,8 @@ function onUpdate()
 
 function unlockAchievement(achievement)
 {
-	if (!hasAchievement(achievement))
-	{
-		FlxG.save.data.d_achievements.set(achievement, true);
-		FlxG.save.flush();
-	}
+	FlxG.save.data.d_achievements.set(achievement, true);
+	FlxG.save.flush();
 }
 
 function hasAchievement(achievement)
@@ -80,4 +77,52 @@ function getSpecData(name)
 		desc: "This achievement does not exist. Check spelling!",
 		rating: 5
 	};
+}
+
+function makeCard(name:String, special:Bool = false, doTweenOut:Bool = true)
+{
+	FlxG.sound.play(Paths.sound("achievement"), 0.6);
+
+	var grp = new FlxSpriteGroup();
+	grp.camera = CameraUtil.lastCamera;
+
+	var box = new FlxSprite().loadGraphic(Paths.image('UI/Dachievment${special ? 2 : 1}'));
+	box.setScale(0.625, 0.625);
+	grp.add(box);
+
+	final data = getSpecData(name);
+
+	var icon = new FlxSprite(7, special ? 5 : 0).loadGraphic(Paths.image('menus/trophies/boxes/${data.file}'));
+	icon.setScale(0.55, 0.55);
+	grp.add(icon);
+
+	var rating = new FlxSprite().loadGraphic(Paths.image('menus/trophies/pico/pico${data.rating}'));
+	rating.setScale(0.225, 0.225);
+	rating.setPosition(box.width - rating.width * 2, box.height - rating.height - 5);
+	grp.add(rating);
+
+	var txtName = new FlxText();
+	txtName.setFormat(Paths.font("tomo.otf"), (name.contains("how to read") ? 22 : 30), FlxColor.WHITE, FlxTextAlign.LEFT, FlxTextBorderStyle.OUTLINE, FlxColor.BLACK);
+	txtName.camera = CameraUtil.lastCamera;
+	txtName.text = '"$name"';
+	txtName.setPosition(icon.x + icon.width + 5, box.y + 45);
+	txtName.fieldWidth = box.width - icon.width - 60;
+	txtName.updateHitbox();
+	grp.add(txtName);
+
+	var txtDesc = new FlxText();
+	txtDesc.setFormat(Paths.font("tomo.otf"), 18, FlxColor.WHITE, FlxTextAlign.LEFT, FlxTextBorderStyle.OUTLINE, FlxColor.BLACK);
+	txtDesc.camera = CameraUtil.lastCamera;
+	txtDesc.text = data.desc;
+	txtDesc.setPosition(txtName.x + 5, txtName.y + txtDesc.height + 5);
+	txtDesc.fieldWidth = txtName.fieldWidth;
+	grp.add(txtDesc);
+
+	grp.y = FlxG.height;
+	FlxTween.tween(grp, {y: FlxG.height - box.height + 5}, 0.9, {ease: FlxEase.quartOut});
+
+	if (doTweenOut) FlxTween.tween(grp, {y: FlxG.height}, 1.1, {ease: FlxEase.quartIn, startDelay: 1.5});
+
+	unlockAchievement(name);
+	return grp;
 }
