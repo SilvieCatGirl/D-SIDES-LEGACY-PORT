@@ -237,6 +237,8 @@ function change(changeAmnt:Int = 0)
 	if (curSelected > dataListLength - 1) curSelected = 0;
 	if (curSelected < 0) curSelected = dataListLength - 1;
 
+	FlxG.sound.play(Paths.sound('scrollMenu'));
+
 	// trace('curSelected: $curSelected');
 
 	for (trophy in trophyGrp.members)
