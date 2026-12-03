@@ -288,3 +288,8 @@ function change(changeAmnt:Int = 0)
 		}
 	}
 }
+
+function onDestroy()
+{
+	Paths.overrideMode = null;
+}
