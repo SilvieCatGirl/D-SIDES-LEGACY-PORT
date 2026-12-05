@@ -22,16 +22,12 @@ import funkin.utils.WindowUtil;
 import funkin.states.MainMenuState;
 import funkin.backend.MusicBeatState;
 import funkin.states.transitions.SwipeTransition;
+import funkin.states.transitions.ScriptedTransition;
+import flixel.addons.transition.FlxTransitionableState;
 
 using StringTools;
 
 var hellYeahJigsaw;
-
-var curStates = [
-	'AchievementsState-D',
-	'MainMenuState-D',
-	'TitleState-D'
-];
 
 /**
  * [onLoad()]
@@ -99,12 +95,11 @@ function getV1Percent()
 	var _songs = 0;
 	var _menus = 0;
 
-	for(i in v1trophies)
+	for (i in v1trophies)
 	{
 		final check = FlxG.save.data.trophyCompletion.get(i);
 
-		if(check != null)
-			if(check) _trophy += 2;
+		if (check != null) if (check) _trophy += 2;
 	}
 
 	for(i in v1songs)
@@ -113,19 +108,17 @@ function getV1Percent()
 
 		final perc = percentMap.get(i);
 
-		if(check) _songs += perc;
+		if (check) _songs += perc;
 	}
 
 	for(i in v1menus)
 	{
 		final check = FlxG.save.data.completedMenuShit.get(i);
 
-		if(check != null)
-			if(check) _menus += 1.4;
+		if (check != null) if (check) _menus += 1.4;
 	}
 
-	if(FlxG.save.data.completedMenuShit.get('funky') != null)
-		if(FlxG.save.data.completedMenuShit.get('funky')) _menus += 7;
+	if (FlxG.save.data.completedMenuShit.get('funky') != null) if (FlxG.save.data.completedMenuShit.get('funky')) _menus += 7;
 
 	return (_trophy + _songs + _menus);
 }
@@ -179,9 +172,8 @@ function fullSave()
 	saveFix();
 
 	FlxG.save.data.completedSongs = [];
-	for(i in v1songs)
-		FlxG.save.data.completedSongs.push(i);
 
+	for(i in v1songs) FlxG.save.data.completedSongs.push(i);
 
 	FlxG.save.data.completedMenuShit.set('funky', true); 
 	FlxG.save.data.completedMenuShit.set('main', true);
@@ -228,16 +220,21 @@ function fullSave()
  * Used in this script to handle mouse graphic issue & click sounds
 */
 var lastSound = 1;
+
 function onUpdate(elapsed)
 {
+	var game = FlxG.state;
+
 	if (hellYeahJigsaw != null)
 	{
 		if (FlxG.mouse.overlaps(hellYeahJigsaw) && FlxG.mouse.justPressed && !game.lockMovement)
 		{
-			trace('it was clicked');
 			game.lockMovement = true;
+			trace('to d-sides we go');
 			Paths.overrideMode = PathsTestMode.LOOSE;
 			FlxG.sound.play(Paths.sound('confirmMenu-d'));
+			FlxTransitionableState.skipNextTransOut = true;
+			ScriptedTransition.setTransition('SimpleSticker');
 			FlxG.switchState(() -> new ScriptedState('TitleState-D'));
 		}
 	}
@@ -248,22 +245,13 @@ function onUpdate(elapsed)
 	{
 		var fuck = FlxG.random.int(1, 9, [6, lastSound]);
 		lastSound = fuck;
-		FlxG.sound.play(Paths.sound('clicks/keyClick' + fuck));
+		FlxG.sound.play(Paths.sound('clicks/keyClick' + fuck, null, PathsTestMode.LOOSE));
 	}
 
 	if (FlxG.keys.justPressed.TAB)
 	{
 		FlxG.mouse.visible = true;
 		setMouseGraphic(false);
-	}
-}
-
-function onStateSwitch(state)
-{
-	if (!curStates.contains(state))
-	{
-		MusicBeatState.transitionInState = new SwipeTransition();
-		MusicBeatState.transitionOutState = new SwipeTransition();
 	}
 }
 

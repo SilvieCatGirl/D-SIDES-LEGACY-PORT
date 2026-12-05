@@ -25,6 +25,8 @@ var canSelect = true;
 var curSelected = 0;
 var controls = Controls.instance;
 
+var xButton;
+
 var buttons:FlxTypedGroup;
 var chars:FlxTypedGroup;
 var ad:FlxSprite;
@@ -105,19 +107,20 @@ function onLoad()
 		button.animation.addByPrefix('selected', option + ' white', 24, true);
 		button.animation.play('idle');
 		button.setPosition(-30, 10 + (( i > 2 ? 130 : 125) * i));
-		button.setScale(0.85, 0.85);
+		button.scale.set(0.85, 0.85);
+		button.updateHitbox();
 		button.ID = i;
 		button.antialiasing = true;
 		buttons.add(button);
 
-		if (i == 3 && !fullAccess)
-		{
-			colorcorrection.setFloat('brightness', 0);
-			colorcorrection.setFloat('contrast', 1);
-			colorcorrection.setFloat('saturation', 0.5);
-			button.shader = colorcorrection;
-			button.color = 0xFF929292;
-		}
+		// if (i == 3 && !fullAccess)
+		// {
+		// 	colorcorrection.setFloat('brightness', 0);
+		// 	colorcorrection.setFloat('contrast', 1);
+		// 	colorcorrection.setFloat('saturation', 0.5);
+		// 	button.shader = colorcorrection;
+		// 	button.color = 0xFF929292;
+		// }
 
 		var hitbox = new FlxSprite(button.x, button.y).makeGraphic(1, 1, FlxColor.RED);
 		hitbox.scale.set(button.width * 0.9, button.height * 0.625);
@@ -149,12 +152,13 @@ function onLoad()
 	xButton = new FlxSprite(1280, 20).loadGraphic(Paths.image('UI/window/x'));
 	xButton.scale.set(0.5, 0.5);
 	xButton.updateHitbox();
-	xButton.x = 1280 - xButton.width - 10;
+	xButton.x = FlxG.width - xButton.width - 10;
 	add(xButton);
 
 	trophy = new FlxSprite().loadGraphic(Paths.image('menus/main/trophy2'));
 	trophy.loadGraphic(Paths.image('menus/main/trophy1'));
-	trophy.setScale(0.65, 0.65);
+	trophy.scale.set(0.65, 0.65);
+	trophy.updateHitbox();
 	trophy.setPosition(10, FlxG.height - trophy.height);
 	accGroup.add(trophy);
 
@@ -163,7 +167,8 @@ function onLoad()
     achievements = new FlxBitmapText(0,0,'', font);
 	achievements.color = FlxColor.WHITE;
     achievements.text = 'ACHIEVEMENTS';
-    achievements.setScale(0.5,0.5);
+    achievements.scale.set(0.5,0.5);
+	achievements.updateHitbox();
 	achievements.centerOnObject(trophy);
 	achievements.x = (trophy.x + trophy.width);
     accGroup.add(achievements);
@@ -178,7 +183,8 @@ function onLoad()
 	add(trophyGrp);
 
 	ad = new FlxSprite().loadGraphic(Paths.image('menus/main/ad'));
-	ad.setScale(0.75,0.75);
+	ad.scale.set(0.75,0.75);
+	ad.updateHitbox();
 	ad.setPosition(FlxG.width - ad.width - 20, FlxG.height - ad.height);
 	add(ad);
 
@@ -903,18 +909,18 @@ function changeSelection(change)
 function selectMenu()
 {
 	// lock freeplay & gallery if you havent beaten weeks 1-3
-	if (options[curSelected] == 'gallery' && !fullAccess)
-	{
-		clicks = 0;
+	// if (options[curSelected] == 'gallery' && !fullAccess)
+	// {
+	// 	clicks = 0;
 
-		FlxG.sound.play(Paths.sound('menus/FLASHING_DISCLAIMER'), 0.4);
-		FlxTween.cancelTweensOf(FlxG.camera);
-		FlxG.camera.zoom = 1.1;
-		FlxG.camera.scrollAngle += 2;
+	// 	FlxG.sound.play(Paths.sound('menus/FLASHING_DISCLAIMER'), 0.4);
+	// 	FlxTween.cancelTweensOf(FlxG.camera);
+	// 	FlxG.camera.zoom = 1.1;
+	// 	FlxG.camera.scrollAngle += 2;
 
-		FlxTween.tween(FlxG.camera, {zoom: 1, scrollAngle: 0}, 0.4, {ease: FlxEase.bounceOut});
-		return;
-	}
+	// 	FlxTween.tween(FlxG.camera, {zoom: 1, scrollAngle: 0}, 0.4, {ease: FlxEase.bounceOut});
+	// 	return;
+	// }
 
 	canSelect = false;
 	FlxG.sound.play(Paths.sound("menus/menu_" + Std.string(curSelected + 1)));
@@ -973,19 +979,17 @@ function selectMenu()
 
 				FlxTimer.wait(0.8, () -> {
 					FlxG.switchState(() -> {
-						new ScriptedState('FreeplayState');
+						new FreeplayState();
 					});
 				});
 
 			case 'credits':
-				FlxG.switchState(() -> {
-					new ScriptedState('Credits');
-				});
+				openSubState(new ScriptedSubstate('CreditsRollSubState'));
 
 			case 'options':
 				OptionsState.onPlayState = false;
 				FlxG.switchState(() -> {
-					new ScriptedState('Options');
+					new OptionsState();
 				});
 
 			case 'gallery':

@@ -237,8 +237,6 @@ function onEnter()
 	titleText.animation.play('press');
 	bg.color = 0xFF1fcd4d;
 	FlxTimer.wait(1.5, () -> {
-		ScriptedTransition.setTransition('SimpleSticker');
-
 		FlxG.switchState(() -> new ScriptedState('MainMenuState-D'));
 	});
 }

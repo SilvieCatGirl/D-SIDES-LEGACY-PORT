@@ -171,8 +171,9 @@ function onUpdate(elapsed)
 		if (controls.BACK)
 		{
 			inputs = false;
-			FlxG.switchState(() -> new AwardsState());
+			Paths.overrideMode = PathsTestMode.LOOSE;
 			FlxG.sound.play(Paths.sound('cancelMenu-d'));
+			FlxG.switchState(() -> new ScriptedState('MainMenuState-D'));
 		}
 
 		for (i in overlaps) 
