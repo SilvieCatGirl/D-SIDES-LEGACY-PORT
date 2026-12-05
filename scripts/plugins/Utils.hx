@@ -19,6 +19,19 @@ import funkin.Mods;
 import funkin.backend.Conductor;
 import funkin.utils.CameraUtil;
 import funkin.utils.WindowUtil;
+import funkin.states.MainMenuState;
+import funkin.backend.MusicBeatState;
+import funkin.states.transitions.SwipeTransition;
+
+using StringTools;
+
+var hellYeahJigsaw;
+
+var curStates = [
+	'AchievementsState-D',
+	'MainMenuState-D',
+	'TitleState-D'
+];
 
 /**
  * [onLoad()]
@@ -215,19 +228,42 @@ function fullSave()
  * Used in this script to handle mouse graphic issue & click sounds
 */
 var lastSound = 1;
-function onUpdate(elapsed) {
-	if (!FlxG.mouse.visible || Mods.currentModDirectory != 'new-dsides')
-		return;
+function onUpdate(elapsed)
+{
+	if (hellYeahJigsaw != null)
+	{
+		if (FlxG.mouse.overlaps(hellYeahJigsaw) && FlxG.mouse.justPressed && !game.lockMovement)
+		{
+			trace('it was clicked');
+			game.lockMovement = true;
+			Paths.overrideMode = PathsTestMode.LOOSE;
+			FlxG.sound.play(Paths.sound('confirmMenu-d'));
+			FlxG.switchState(() -> new ScriptedState('TitleState-D'));
+		}
+	}
 
-	if (FlxG.mouse.justPressed) {
+	if (!FlxG.mouse.visible || Mods.currentModDirectory != modFolder) return;
+
+	if (FlxG.mouse.justPressed)
+	{
 		var fuck = FlxG.random.int(1, 9, [6, lastSound]);
 		lastSound = fuck;
 		FlxG.sound.play(Paths.sound('clicks/keyClick' + fuck));
 	}
 
-	if(FlxG.keys.justPressed.TAB){
+	if (FlxG.keys.justPressed.TAB)
+	{
 		FlxG.mouse.visible = true;
 		setMouseGraphic(false);
+	}
+}
+
+function onStateSwitch(state)
+{
+	if (!curStates.contains(state))
+	{
+		MusicBeatState.transitionInState = new SwipeTransition();
+		MusicBeatState.transitionOutState = new SwipeTransition();
 	}
 }
 
@@ -240,11 +276,29 @@ function onUpdate(elapsed) {
 
  * In this script, it sets the window title based on your state & song
 */
-function onStateSwitchPost(state) {
-	if (Mods.currentModDirectory == 'new-dsides') {
-		if (!Std.isOfType(state, PlayState)) {
+
+function onStateSwitchPost(state)
+{
+	var game = FlxG.state;
+
+	if (Std.isOfType(game, MainMenuState))
+	{
+		hellYeahJigsaw = new FlxSprite(0, 0).loadGraphic(Paths.image('go', null, null, PathsTestMode.LOOSE));
+		hellYeahJigsaw.scale.set(0.25, 0.25);
+		hellYeahJigsaw.updateHitbox();
+		hellYeahJigsaw.x = FlxG.width - hellYeahJigsaw.width - 10;
+		hellYeahJigsaw.y = FlxG.height - hellYeahJigsaw.height - 10;
+		game.add(hellYeahJigsaw);
+	}
+
+	if (Mods.currentModDirectory == modFolder)
+	{
+		if (!Std.isOfType(state, PlayState))
+		{
 			WindowUtil.setTitle('Friday Night Funkin\' D-Sides');
-		} else {
+		}
+		else
+		{
 			var json = loadJson('metadata', PlayState.SONG.song.toLowerCase());
 			var composer = PlayState.SONG.song.toLowerCase() == 'execution' ? 'Unknown' : json.composer;
 

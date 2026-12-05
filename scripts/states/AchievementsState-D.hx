@@ -172,7 +172,7 @@ function onUpdate(elapsed)
 		{
 			inputs = false;
 			FlxG.switchState(() -> new AwardsState());
-			FlxG.sound.play(Paths.sound('cancelMenu'));
+			FlxG.sound.play(Paths.sound('cancelMenu-d'));
 		}
 
 		for (i in overlaps) 
@@ -237,7 +237,7 @@ function change(changeAmnt:Int = 0)
 	if (curSelected > dataListLength - 1) curSelected = 0;
 	if (curSelected < 0) curSelected = dataListLength - 1;
 
-	FlxG.sound.play(Paths.sound('scrollMenu'));
+	FlxG.sound.play(Paths.sound('scrollMenu-d'));
 
 	// trace('curSelected: $curSelected');
 

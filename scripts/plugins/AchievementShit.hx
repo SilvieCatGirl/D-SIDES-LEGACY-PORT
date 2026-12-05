@@ -1,42 +1,6 @@
-import funkin.states.AwardsState;
 import funkin.FunkinAssets;
 
 var path = 'data/AchievementsList';
-
-var hellYeahJigsaw;
-
-function onStateSwitchPost()
-{
-	var game = FlxG.state;
-
-	if (Std.isOfType(game, AwardsState))
-	{
-		hellYeahJigsaw = new FlxSprite(0, 0).loadGraphic(Paths.image('go', null, null, PathsTestMode.LOOSE));
-		hellYeahJigsaw.scale.set(0.25, 0.25);
-		hellYeahJigsaw.x = FlxG.width - 190;
-		hellYeahJigsaw.y = -105;
-		game.add(hellYeahJigsaw);
-	}
-}
-
-function onUpdate()
-{
-	var game = FlxG.state;
-
-	if (Std.isOfType(game, AwardsState))
-	{
-		if (hellYeahJigsaw == null) return;
-
-		if (FlxG.mouse.overlaps(hellYeahJigsaw) && FlxG.mouse.justPressed && !game.lockMovement)
-		{
-			trace('it was clicked');
-			game.lockMovement = true;
-			Paths.overrideMode = PathsTestMode.LOOSE;
-			FlxG.sound.play(Paths.sound('confirmMenu'));
-			FlxG.switchState(() -> new ScriptedState('AchievementsState'));
-		}
-	}
-}
 
 function unlockAchievement(achievement)
 {
